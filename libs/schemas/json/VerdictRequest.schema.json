@@ -1,0 +1,310 @@
+{
+  "$defs": {
+    "Dimension": {
+      "enum": [
+        "demand",
+        "competition",
+        "differentiation",
+        "feasibility",
+        "risk",
+        "learning"
+      ],
+      "title": "Dimension",
+      "type": "string"
+    },
+    "DimensionScore": {
+      "additionalProperties": false,
+      "description": "Output of one scorer. No evidence ids means the scorer abstains.",
+      "properties": {
+        "dimension": {
+          "$ref": "#/$defs/Dimension"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "maximum": 5.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Score"
+        },
+        "confidence": {
+          "default": 0.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "abstained": {
+          "default": false,
+          "title": "Abstained",
+          "type": "boolean"
+        },
+        "rubric_version": {
+          "title": "Rubric Version",
+          "type": "string"
+        },
+        "rationale": {
+          "default": "",
+          "title": "Rationale",
+          "type": "string"
+        }
+      },
+      "required": [
+        "dimension",
+        "rubric_version"
+      ],
+      "title": "DimensionScore",
+      "type": "object"
+    },
+    "GateFacts": {
+      "additionalProperties": false,
+      "description": "Facts the gates need. Computed in code by the validators, not by a model.",
+      "properties": {
+        "source_count": {
+          "minimum": 0,
+          "title": "Source Count",
+          "type": "integer"
+        },
+        "platform_count": {
+          "minimum": 0,
+          "title": "Platform Count",
+          "type": "integer"
+        },
+        "estimated_hours": {
+          "minimum": 0,
+          "title": "Estimated Hours",
+          "type": "number"
+        },
+        "risk_blockers": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Risk Blockers",
+          "type": "array"
+        },
+        "duplicate_product": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Duplicate Product"
+        }
+      },
+      "required": [
+        "source_count",
+        "platform_count",
+        "estimated_hours"
+      ],
+      "title": "GateFacts",
+      "type": "object"
+    },
+    "Goal": {
+      "enum": [
+        "startup",
+        "portfolio",
+        "course"
+      ],
+      "title": "Goal",
+      "type": "string"
+    },
+    "Idea": {
+      "additionalProperties": false,
+      "properties": {
+        "idea_id": {
+          "title": "Idea Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "target_user": {
+          "title": "Target User",
+          "type": "string"
+        },
+        "core_features": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Core Features",
+          "type": "array"
+        },
+        "estimated_hours": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Estimated Hours"
+        }
+      },
+      "required": [
+        "idea_id",
+        "title",
+        "description",
+        "target_user"
+      ],
+      "title": "Idea",
+      "type": "object"
+    },
+    "Objection": {
+      "additionalProperties": false,
+      "description": "A Skeptic objection after the critic has checked it against evidence.",
+      "properties": {
+        "dimension": {
+          "$ref": "#/$defs/Dimension"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "accepted": {
+          "title": "Accepted",
+          "type": "boolean"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "dimension",
+        "text",
+        "accepted"
+      ],
+      "title": "Objection",
+      "type": "object"
+    },
+    "Profile": {
+      "additionalProperties": false,
+      "properties": {
+        "profile_id": {
+          "title": "Profile Id",
+          "type": "string"
+        },
+        "version": {
+          "minimum": 1,
+          "title": "Version",
+          "type": "integer"
+        },
+        "goal": {
+          "$ref": "#/$defs/Goal"
+        },
+        "weekly_hours": {
+          "exclusiveMinimum": 0,
+          "title": "Weekly Hours",
+          "type": "number"
+        },
+        "weeks_available": {
+          "exclusiveMinimum": 0,
+          "title": "Weeks Available",
+          "type": "number"
+        },
+        "skills": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Skills",
+          "type": "array"
+        },
+        "interests": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Interests",
+          "type": "array"
+        },
+        "compute": {
+          "default": "laptop",
+          "title": "Compute",
+          "type": "string"
+        }
+      },
+      "required": [
+        "profile_id",
+        "version",
+        "goal",
+        "weekly_hours",
+        "weeks_available"
+      ],
+      "title": "Profile",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "idea": {
+      "$ref": "#/$defs/Idea"
+    },
+    "profile": {
+      "$ref": "#/$defs/Profile"
+    },
+    "scores": {
+      "items": {
+        "$ref": "#/$defs/DimensionScore"
+      },
+      "title": "Scores",
+      "type": "array"
+    },
+    "gate_facts": {
+      "$ref": "#/$defs/GateFacts"
+    },
+    "objections": {
+      "items": {
+        "$ref": "#/$defs/Objection"
+      },
+      "title": "Objections",
+      "type": "array"
+    },
+    "config_version": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Config Version"
+    }
+  },
+  "required": [
+    "idea",
+    "profile",
+    "scores",
+    "gate_facts"
+  ],
+  "title": "VerdictRequest",
+  "type": "object"
+}

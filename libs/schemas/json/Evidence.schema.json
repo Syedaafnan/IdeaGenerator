@@ -1,0 +1,46 @@
+{
+  "additionalProperties": false,
+  "description": "A cited piece of a card. Every score and claim points at evidence ids.",
+  "properties": {
+    "evidence_id": {
+      "title": "Evidence Id",
+      "type": "string"
+    },
+    "card_id": {
+      "title": "Card Id",
+      "type": "string"
+    },
+    "source": {
+      "title": "Source",
+      "type": "string"
+    },
+    "platform": {
+      "title": "Platform",
+      "type": "string"
+    },
+    "url": {
+      "title": "Url",
+      "type": "string"
+    },
+    "snippet": {
+      "title": "Snippet",
+      "type": "string"
+    },
+    "retrieved_at": {
+      "format": "date-time",
+      "title": "Retrieved At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "evidence_id",
+    "card_id",
+    "source",
+    "platform",
+    "url",
+    "snippet",
+    "retrieved_at"
+  ],
+  "title": "Evidence",
+  "type": "object"
+}

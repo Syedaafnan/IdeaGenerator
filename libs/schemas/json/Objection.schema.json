@@ -1,0 +1,45 @@
+{
+  "$defs": {
+    "Dimension": {
+      "enum": [
+        "demand",
+        "competition",
+        "differentiation",
+        "feasibility",
+        "risk",
+        "learning"
+      ],
+      "title": "Dimension",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "A Skeptic objection after the critic has checked it against evidence.",
+  "properties": {
+    "dimension": {
+      "$ref": "#/$defs/Dimension"
+    },
+    "text": {
+      "title": "Text",
+      "type": "string"
+    },
+    "accepted": {
+      "title": "Accepted",
+      "type": "boolean"
+    },
+    "evidence_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Evidence Ids",
+      "type": "array"
+    }
+  },
+  "required": [
+    "dimension",
+    "text",
+    "accepted"
+  ],
+  "title": "Objection",
+  "type": "object"
+}
