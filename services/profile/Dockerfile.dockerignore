@@ -1,0 +1,9 @@
+**
+!libs/schemas/pyproject.toml
+!libs/schemas/src
+!services/profile/requirements.txt
+!services/profile/profile_service
+!services/profile/alembic
+!services/profile/alembic.ini
+**/__pycache__
+**/*.pyc

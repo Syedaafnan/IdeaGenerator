@@ -1,0 +1,25 @@
+[project]
+name = "idea-profile-service"
+version = "0.1.0"
+description = "M2 Profile, Session and Cache"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["error::DeprecationWarning:profile_service.*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["alembic/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+plugins = ["pydantic.mypy"]
+mypy_path = "../../libs/schemas/src"
+files = ["profile_service", "tests", "alembic/env.py"]
