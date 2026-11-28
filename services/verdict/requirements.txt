@@ -1,0 +1,4 @@
+-r requirements-runtime.txt
+# Test only (FastAPI TestClient and type stubs). Not installed in the image.
+httpx==0.29.0
+types-PyYAML==6.0.12.20261122
