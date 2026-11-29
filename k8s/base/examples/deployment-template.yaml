@@ -1,0 +1,77 @@
+# Copy this file to add a new service. It is validated in CI but not deployed.
+# Replace "example-service" (name, labels, image) and keep the rest:
+#   - readiness on /ready, liveness on /health (every service must serve both)
+#   - requests and limits
+#   - runs as non-root, no privilege escalation, read-only root filesystem
+#   - label "app" is what NetworkPolicies select on. Use app: tools ONLY for
+#     the tool layer (M5): that label is what grants internet egress.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: example-service
+  labels:
+    app: example-service
+    app.kubernetes.io/part-of: idea-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: example-service
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: example-service
+        app.kubernetes.io/part-of: idea-validator
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: example-service
+          image: idea/example-service:dev
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: platform-config
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            initialDelaySeconds: 3
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}

@@ -1,0 +1,12 @@
+# Non-secret settings shared by all services. Thresholds, weights and rubric
+# versions are added here later. Secrets (API keys, DB password) never go in
+# this file: create them with kubectl, see k8s/README.md.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: platform-config
+  labels:
+    app.kubernetes.io/part-of: idea-validator
+data:
+  LOG_LEVEL: "info"
+  TRACE_FORMAT: "jsonl"
