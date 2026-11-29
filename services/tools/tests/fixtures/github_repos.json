@@ -1,0 +1,5 @@
+{"total_count": 2, "items": [
+ {"id": 1, "full_name": "acme/expense-cli", "html_url": "https://github.com/acme/expense-cli", "description": "Track expenses from the terminal", "stargazers_count": 1500, "language": "Go", "topics": ["finance", "cli"], "created_at": "2023-05-01T00:00:00Z"},
+ {"id": 2, "full_name": "bob/notes", "html_url": "https://github.com/bob/notes", "description": null, "stargazers_count": 3, "language": "Python", "topics": [], "created_at": "2024-01-01T00:00:00Z"},
+ {"id": 3, "full_name": null}
+]}

@@ -1,0 +1,5 @@
+-r requirements-runtime.txt
+# Test and lint only. Not installed in the image.
+pytest==9.2.0
+pytest-asyncio==1.5.0
+types-PyYAML==6.0.12.20261122
