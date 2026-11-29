@@ -1,0 +1,49 @@
+# M5 Tool Layer configuration. Override the path with env TOOLS_CONFIG_PATH.
+# No keys or passwords here. Tokens come from env (GITHUB_TOKEN, PRODUCTHUNT_TOKEN, REDDIT_TOKEN).
+user_agent: "IdeaGeneratorBot/1.0 (university course project, read only research)"
+robots_agent: "IdeaGeneratorBot"
+
+# Exact host names. A leading "*." matches subdomains. Everything else is blocked.
+allow_list:
+  - hacker-news.firebaseio.com
+  - hn.algolia.com
+  - api.github.com
+  - github.com
+  - api.producthunt.com
+  - www.reddit.com
+  - oauth.reddit.com
+  - api.stackexchange.com
+
+# Documented API hosts that may skip robots.txt. Web hosts (github.com, www.reddit.com) are checked.
+robots_exempt:
+  - hacker-news.firebaseio.com
+  - hn.algolia.com
+  - api.github.com
+  - api.producthunt.com
+  - oauth.reddit.com
+  - api.stackexchange.com
+
+# Token bucket per domain: rate_per_second refills, burst is the bucket size.
+default_rate_limit:
+  rate_per_second: 2.0
+  burst: 5
+domain_rate_limits:
+  api.github.com:
+    rate_per_second: 0.5
+    burst: 5
+  www.reddit.com:
+    rate_per_second: 0.5
+    burst: 2
+  oauth.reddit.com:
+    rate_per_second: 1.0
+    burst: 5
+max_wait_seconds: 2.0   # longer waits are refused with HTTP 429 and Retry-After
+
+cache_ttl_seconds: 300
+robots_ttl_seconds: 3600
+timeout_seconds: 10.0
+max_retries: 2
+backoff_base_seconds: 0.5
+backoff_max_seconds: 8.0
+max_response_bytes: 1000000
+max_redirects: 3

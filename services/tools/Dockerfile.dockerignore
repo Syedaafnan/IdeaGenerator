@@ -1,0 +1,7 @@
+**
+!libs/schemas/pyproject.toml
+!libs/schemas/src/**
+!services/tools/app/**
+!services/tools/config/**
+!services/tools/requirements-runtime.txt
+**/__pycache__
