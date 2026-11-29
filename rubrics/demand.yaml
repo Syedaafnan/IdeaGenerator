@@ -1,0 +1,31 @@
+dimension: demand
+version: v1
+title: Demand and pain
+five_means: Many independent sources show the same strong, recurring problem.
+scale: 0 to 5, half points allowed. Higher is better for the student.
+computed_features:
+  - source_count: distinct sources that mention the problem
+  - platform_count: distinct platforms among them
+  - recent_share: share of cited cards published in the last 12 months
+  - engagement: total points, stars or votes on the cited cards
+rules:
+  - Cite at least one evidence id for every score. No evidence ids means abstain.
+  - Count independent sources only. Several cards from one thread are one source.
+  - Judge the problem, not the proposed solution.
+anchors:
+  0: No evidence of the problem at all, or evidence shows nobody has it.
+  1: One weak mention, old, with no engagement.
+  2: A few mentions from one source, or several old ones.
+  3: Mentions from two platforms, some engagement, the problem recurs but is mild.
+  4: Three or more independent sources, recent, clear complaints with engagement.
+  5: Many independent sources across platforms, recent, strong and repeated pain, high engagement.
+worked_examples:
+  - idea: Reminder tool for freelancers who invoice late
+    evidence: Five Hacker News threads and eleven Stack Exchange questions in the last year about chasing late payments, one with 300 points.
+    score: 4.5
+    why: Several independent sources on two platforms, recent, high engagement, repeated pain.
+  - idea: Social network for owners of one rare pet breed
+    evidence: A single forum post from 2019 with no replies.
+    score: 1.0
+    why: One old mention, no engagement, no sign the problem recurs.
+output: Return JSON matching DimensionScore with dimension "demand", score, confidence, evidence_ids and a one sentence rationale.

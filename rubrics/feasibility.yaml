@@ -1,0 +1,32 @@
+dimension: feasibility
+version: v1
+title: Feasibility for this student
+five_means: Fits the student's hours, skills and compute with margin.
+scale: 0 to 5, half points allowed. Higher is better for the student.
+computed_features:
+  - estimated_hours: build effort estimate from the idea's feature list
+  - available_hours: weekly hours times weeks from the profile
+  - hours_ratio: estimated_hours divided by available_hours
+  - skill_match: share of required skills found in the profile
+  - compute_ok: whether the profile's compute is enough
+rules:
+  - Use the computed hours ratio as the starting point and adjust by at most 1.0 for skills and compute.
+  - Cite evidence for any claim about how hard a component is, for example similar projects built in a given time.
+  - The feasibility gate (hours) is checked by code. This score still reflects margin and skills.
+anchors:
+  0: Needs far more hours than available, or skills and compute the student cannot get.
+  1: Hours ratio above 1.0 or a missing core skill.
+  2: Hours ratio between 0.8 and 1.0, tight, with skill gaps.
+  3: Hours ratio between 0.6 and 0.8, most skills present.
+  4: Hours ratio between 0.4 and 0.6, skills present, small margin for surprises.
+  5: Hours ratio under 0.4, skills and compute clearly sufficient, comfortable margin.
+worked_examples:
+  - idea: Full social network with video upload
+    evidence: Similar projects took teams several months. The student has 20 hours in total and no video experience.
+    score: 0.5
+    why: Hours far beyond the budget and a missing core skill.
+  - idea: Browser extension that reminds users about unpaid invoices
+    evidence: Student knows JavaScript, has 60 hours, estimate is 20 hours.
+    score: 4.5
+    why: Hours ratio about 0.33 with matching skills.
+output: Return JSON matching DimensionScore with dimension "feasibility", score, confidence, evidence_ids and a one sentence rationale.
