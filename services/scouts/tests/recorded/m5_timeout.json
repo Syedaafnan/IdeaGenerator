@@ -1,0 +1,6 @@
+{
+ "error": {
+  "code": "timeout",
+  "message": "The request to hn.algolia.com timed out."
+ }
+}

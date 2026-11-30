@@ -1,0 +1,10 @@
+{
+ "source": "hackernews",
+ "query": "x",
+ "status": "empty",
+ "reason": null,
+ "count": 0,
+ "cards": [],
+ "removed": [],
+ "injection_suspected": false
+}

@@ -1,0 +1,4 @@
+{"data": {"posts": {"edges": [
+ {"node": {"id": "5001", "name": "Budgetly", "tagline": "Budget tracking for freelancers", "description": "Simple budgets and invoices.", "url": "https://www.producthunt.com/posts/budgetly", "votesCount": 320, "createdAt": "2025-02-10T09:00:00Z", "topics": {"edges": [{"node": {"name": "Fintech"}}]}}},
+ {"node": {"id": "5002", "name": "PhotoMagic", "tagline": "Edit photos", "description": "Filters.", "url": "https://www.producthunt.com/posts/photomagic", "votesCount": 10, "createdAt": "2025-02-11T09:00:00Z", "topics": {"edges": []}}}
+]}}}
