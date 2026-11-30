@@ -18,6 +18,10 @@ fi
 if [ -f "$dir/requirements.txt" ]; then
   python -m pip install -r "$dir/requirements.txt"
 fi
+# Test only extras (for example httpx for the FastAPI test client).
+if [ -f "$dir/requirements-dev.txt" ]; then
+  python -m pip install -r "$dir/requirements-dev.txt"
+fi
 if [ -f "$dir/pyproject.toml" ] && [ "$dir" != "libs/schemas" ]; then
   python -m pip install -e "$dir"
 fi
