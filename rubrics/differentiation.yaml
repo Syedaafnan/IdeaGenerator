@@ -1,0 +1,30 @@
+dimension: differentiation
+version: v1
+title: Differentiation
+five_means: A clear gap that existing products do not address.
+scale: 0 to 5, half points allowed. Higher is better for the student.
+computed_features:
+  - max_similarity: highest similarity between the idea and any existing card
+  - gap_matches: number of listed market gaps (from the trend analyst) the idea addresses
+  - feature_overlap: share of the idea's core features already offered by the closest competitor
+rules:
+  - Name the closest existing product and what it lacks, citing its evidence id.
+  - A different name or a nicer interface is not a gap. A missing capability, audience or price point is.
+  - The duplicate gate passes when this score is 3 or more.
+anchors:
+  0: An existing product has every core feature for the same user.
+  1: Nearly identical to an existing product, only cosmetic differences.
+  2: Some difference, but the closest product covers most of the core features.
+  3: A real but modest gap, such as a different audience or a missing integration.
+  4: A clear gap that users complain about, backed by evidence.
+  5: A strong, evidenced gap that no found product addresses.
+worked_examples:
+  - idea: Meal planner with grocery lists
+    evidence: Dozens of meal planning apps cover the same features for the same users.
+    score: 1.0
+    why: Nothing found that the closest products lack.
+  - idea: Meal planner built around the discount flyers of one local supermarket chain
+    evidence: Complaints that no planner uses local flyers, and none of the found apps support them.
+    score: 4.0
+    why: A specific, evidenced gap that the closest products do not cover.
+output: Return JSON matching DimensionScore with dimension "differentiation", score, confidence, evidence_ids and a one sentence rationale.

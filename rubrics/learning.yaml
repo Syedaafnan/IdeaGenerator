@@ -1,0 +1,31 @@
+dimension: learning
+version: v1
+title: Learning and portfolio value
+five_means: Teaches skills the student wants and shows well on a CV.
+scale: 0 to 5, half points allowed. Higher is better for the student.
+computed_features:
+  - wanted_skill_overlap: share of skills the student wants to learn that the project exercises
+  - new_skill_count: skills in the project that are new to the student
+  - demo_ability: whether the result can be shown live or as a public repository
+  - stack_relevance: how often the project's stack appears in job posts found in the evidence
+rules:
+  - Base the score on the profile's stated interests and skills to learn, not on general prestige.
+  - Cite evidence for market relevance claims, for example job posts that ask for the skill.
+  - A project that repeats what the student already knows scores lower even if it is impressive.
+anchors:
+  0: Teaches nothing the student wants and cannot be shown.
+  1: Repeats skills the student already has, little to show.
+  2: Touches one wanted skill, modest to show.
+  3: Touches several wanted skills or has a good demo, but not both.
+  4: Several wanted skills, a live demo or public repository, relevant stack.
+  5: Hits most wanted skills, strong demo, stack that job posts ask for.
+worked_examples:
+  - idea: Another to-do list app in a framework the student knows well
+    evidence: Student already built three to-do apps.
+    score: 1.0
+    why: Repeats known skills and adds little to a CV.
+  - idea: Retrieval augmented search tool using vector databases
+    evidence: Student wants to learn vector search and Kubernetes. Several job posts ask for both.
+    score: 4.5
+    why: Matches wanted skills, can be demoed, relevant stack.
+output: Return JSON matching DimensionScore with dimension "learning", score, confidence, evidence_ids and a one sentence rationale.

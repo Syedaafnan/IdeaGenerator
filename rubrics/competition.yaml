@@ -1,0 +1,31 @@
+dimension: competition
+version: v1
+title: Competition
+five_means: Few or weak direct competitors, so there is room to enter.
+scale: 0 to 5, half points allowed. Higher is better for the student (fewer or weaker competitors).
+computed_features:
+  - competitor_count: distinct products found that serve the same user with the same core job
+  - strongest_competitor_stars: highest stars or votes among them
+  - competitor_age_years: median age of the competitors
+  - active_share: share of competitors updated in the last 12 months
+rules:
+  - A competitor must be a real product or repository found in the evidence, named by its card.
+  - Only direct competitors count: same user, same core job.
+  - No competitor found is not proof of an empty market. Lower confidence when the search was thin.
+anchors:
+  0: A dominant, free, well funded product already does exactly this.
+  1: Several mature direct competitors, at least one with a very large user base.
+  2: Many direct competitors, a few strong ones.
+  3: A handful of competitors, none dominant, some stale.
+  4: One or two weak or stale competitors.
+  5: No direct competitor found after a proper search, or only abandoned projects.
+worked_examples:
+  - idea: Self hosted invoice generator for small businesses
+    evidence: Three actively maintained open source invoice generators with thousands of stars.
+    score: 1.5
+    why: Several strong, active direct competitors.
+  - idea: Reminder bot for a niche accounting package used by few firms
+    evidence: One abandoned repository with 12 stars, last update four years ago.
+    score: 4.5
+    why: Only a stale, weak competitor.
+output: Return JSON matching DimensionScore with dimension "competition", score, confidence, evidence_ids and a one sentence rationale.

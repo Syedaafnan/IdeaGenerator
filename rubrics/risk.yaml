@@ -1,0 +1,31 @@
+dimension: risk
+version: v1
+title: Risk
+five_means: No legal, privacy, safety or platform-dependency concern.
+scale: 0 to 5, half points allowed. Higher is better for the student (lower risk).
+computed_features:
+  - sensitive_data_flags: whether the idea needs health, financial, children's or location data
+  - platform_dependency: number of third party platforms the idea cannot work without
+  - terms_flags: sources or APIs whose terms limit the use the idea needs
+  - regulated_domain: whether the idea sits in a regulated area (medical, legal advice, payments)
+rules:
+  - A legal or safety blocker is reported as a blocker for the risk gate and scored 0 to 1.
+  - Name the specific concern and cite evidence for it, for example the platform rule or the regulation.
+  - Do not invent legal claims. If unsure, lower confidence and say what is unknown.
+anchors:
+  0: A clear legal or safety blocker.
+  1: A serious concern that would likely stop the project, for example regulated advice.
+  2: Heavy dependence on one platform whose rules or prices can change, or sensitive personal data.
+  3: A manageable concern, for example some personal data with consent or one key API.
+  4: Minor concerns only.
+  5: "No concern found. Public data, no personal data, no single point of platform dependency."
+worked_examples:
+  - idea: App that gives medical diagnoses from photos
+    evidence: Regulators treat diagnostic software as a medical device.
+    score: 0.5
+    why: Regulated medical domain, a blocker for a student project.
+  - idea: Reading list organiser using only the user's own local files
+    evidence: No third party APIs and no personal data leave the device.
+    score: 5.0
+    why: No legal, privacy or platform concern found.
+output: Return JSON matching DimensionScore with dimension "risk", score, confidence, evidence_ids and a one sentence rationale.
