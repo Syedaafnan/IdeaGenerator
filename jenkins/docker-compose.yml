@@ -1,0 +1,38 @@
+# Starts Jenkins next to the kind cluster. Run from this folder: docker compose up -d --build
+services:
+  jenkins:
+    build: .
+    image: idea/jenkins:local
+    container_name: idea-jenkins
+    ports:
+      - "127.0.0.1:8090:8080"
+    # The Docker socket is owned by group 0 on Docker Desktop; Jenkins stays a non-root user.
+    group_add:
+      - "0"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+    secrets:
+      - jenkins_admin_password
+      - kubeconfig
+      - github_user
+      - github_token
+    networks:
+      - kind
+    mem_limit: 1536m
+    cpus: 2
+secrets:
+  jenkins_admin_password:
+    file: ./secrets/jenkins_admin_password
+  kubeconfig:
+    file: ./secrets/kubeconfig
+  github_user:
+    file: ./secrets/github_user
+  github_token:
+    file: ./secrets/github_token
+volumes:
+  jenkins_home:
+networks:
+  # Created by kind; joining it lets Jenkins reach idea-control-plane:6443.
+  kind:
+    external: true
