@@ -55,7 +55,17 @@ jobs:
         with:
           python-version: ${{ env.PYTHON_VERSION }}
       - run: bash .github/scripts/install_deps.sh "${{ matrix.dir }}" mypy==1.13.0
-      - run: mypy --ignore-missing-imports --explicit-package-bases "${{ matrix.dir }}"
+      - name: Run mypy
+        env:
+          CHECK_DIR: ${{ matrix.dir }}
+        run: |
+          # A src layout package is installed, so check it by its import name
+          # to avoid mypy seeing the same file under two module names.
+          if [ -d "$CHECK_DIR/src" ]; then
+            cd "$CHECK_DIR/src" && mypy --ignore-missing-imports --explicit-package-bases .
+          else
+            mypy --ignore-missing-imports --explicit-package-bases "$CHECK_DIR"
+          fi
 
   unit-tests:
     name: unit tests (pytest) ${{ matrix.dir }}
@@ -128,13 +138,10 @@ jobs:
           IMAGE_REF: ${{ steps.img.outputs.ref }}
         run: docker build -f "$SERVICE_DIR/Dockerfile" -t "$IMAGE_REF" .
       - name: Trivy image scan
-        uses: aquasecurity/trivy-action@v0.28.0
-        with:
-          image-ref: ${{ steps.img.outputs.ref }}
-          format: table
-          severity: CRITICAL
-          ignore-unfixed: true
-          exit-code: "1"
+        env:
+          IMAGE_REF: ${{ steps.img.outputs.ref }}
+        run: |
+          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock             aquasec/trivy:0.58.1 image --severity CRITICAL --ignore-unfixed             --exit-code 1 --no-progress "$IMAGE_REF"
 
   manifests:
     name: kubernetes manifest validation
@@ -161,9 +168,13 @@ jobs:
             echo "Validating $f"
             validate < "$f"
           done < <(find k8s -path '*/examples/*.yaml')
+          # Before the kustomization exists, validate every manifest file on its own.
           if [ "$found" -eq 0 ]; then
-            echo "No kustomization.yaml found under k8s/." >&2
-            exit 1
+            echo "No kustomization.yaml yet, validating each manifest file."
+            while IFS= read -r f; do
+              echo "Validating $f"
+              validate < "$f"
+            done < <(find k8s -name '*.yaml' -not -name 'kind-config.yaml' -not -path '*/examples/*')
           fi
 
   all-checks:
