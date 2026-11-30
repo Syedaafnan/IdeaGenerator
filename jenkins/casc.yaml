@@ -1,0 +1,46 @@
+# Jenkins configuration as code. Secrets come from files mounted under /run/secrets,
+# never from this file. See jenkins/README.md.
+jenkins:
+  systemMessage: "Idea Generator delivery to kind"
+  numExecutors: 1
+  securityRealm:
+    local:
+      allowsSignup: false
+      users:
+        - id: "admin"
+          password: "${readFile:/run/secrets/jenkins_admin_password}"
+  authorizationStrategy: loggedInUsersCanDoAnything
+credentials:
+  system:
+    domainCredentials:
+      - credentials:
+          - file:
+              id: "kind-idea-kubeconfig"
+              description: "kubeconfig for the kind cluster idea (internal address)"
+              fileName: "kubeconfig"
+              secretBytes: "${readFileBase64:/run/secrets/kubeconfig}"
+          - usernamePassword:
+              id: "github-repo"
+              description: "Read access to the private GitHub repository"
+              username: "${readFile:/run/secrets/github_user}"
+              password: "${readFile:/run/secrets/github_token}"
+jobs:
+  - script: >
+      pipelineJob('idea-generator-deliver') {
+        description('Build, load into kind, deploy, verify, roll back on failure')
+        triggers { scm('H/2 * * * *') }
+        definition {
+          cpsScm {
+            scm {
+              git {
+                remote {
+                  url('https://github.com/Syedaafnan/IdeaGenerator.git')
+                  credentials('github-repo')
+                }
+                branch('*/main')
+              }
+            }
+            scriptPath('Jenkinsfile')
+          }
+        }
+      }
