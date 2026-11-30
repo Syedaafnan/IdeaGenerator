@@ -1,0 +1,185 @@
+name: pr-checks
+
+# Runs on every pull request. Make the job "all-checks" the single required
+# status check on main (see k8s/README.md, section CI).
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.12"
+  KUBERNETES_VERSION: "1.31.4"
+
+jobs:
+  discover:
+    name: discover
+    runs-on: ubuntu-latest
+    outputs:
+      py_dirs: ${{ steps.find.outputs.py_dirs }}
+      test_dirs: ${{ steps.find.outputs.test_dirs }}
+      docker_dirs: ${{ steps.find.outputs.docker_dirs }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - id: find
+        run: bash .github/scripts/discover.sh
+
+  lint:
+    name: lint (ruff)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.3.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - run: python -m pip install ruff==0.8.4
+      - run: ruff check .
+
+  typecheck:
+    name: typecheck (mypy) ${{ matrix.dir }}
+    needs: discover
+    if: needs.discover.outputs.py_dirs != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        dir: ${{ fromJson(needs.discover.outputs.py_dirs) }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.3.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - run: bash .github/scripts/install_deps.sh "${{ matrix.dir }}" mypy==1.13.0
+      - run: mypy --ignore-missing-imports --explicit-package-bases "${{ matrix.dir }}"
+
+  unit-tests:
+    name: unit tests (pytest) ${{ matrix.dir }}
+    needs: discover
+    # Folders without tests are not in the list, so they are skipped cleanly.
+    if: needs.discover.outputs.test_dirs != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        dir: ${{ fromJson(needs.discover.outputs.test_dirs) }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.3.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - run: bash .github/scripts/install_deps.sh "${{ matrix.dir }}" pytest==8.3.4
+      - name: Run pytest
+        env:
+          TEST_DIR: ${{ matrix.dir }}
+        run: |
+          set +e
+          python -m pytest "$TEST_DIR" -q
+          code=$?
+          # Exit code 5 means no tests were collected: treat as a clean skip.
+          if [ "$code" -eq 5 ]; then
+            echo "No tests collected in $TEST_DIR, skipping."
+            exit 0
+          fi
+          exit "$code"
+
+  retrieval-gate:
+    name: retrieval quality gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.3.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - name: Run eval/retrieval_gate.py if present
+        run: |
+          if [ -f eval/retrieval_gate.py ]; then
+            if [ -f eval/requirements.txt ]; then
+              python -m pip install -r eval/requirements.txt
+            fi
+            python eval/retrieval_gate.py
+          else
+            echo "eval/retrieval_gate.py not found yet: gate passes as a placeholder."
+          fi
+
+  docker:
+    name: docker build and scan ${{ matrix.dir }}
+    needs: discover
+    if: needs.discover.outputs.docker_dirs != '[]'
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        dir: ${{ fromJson(needs.discover.outputs.docker_dirs) }}
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Compute image reference
+        id: img
+        env:
+          SERVICE_DIR: ${{ matrix.dir }}
+        run: echo "ref=idea/$(basename "$SERVICE_DIR"):${{ github.sha }}" >> "$GITHUB_OUTPUT"
+      - name: Build image
+        env:
+          SERVICE_DIR: ${{ matrix.dir }}
+          IMAGE_REF: ${{ steps.img.outputs.ref }}
+        run: docker build -f "$SERVICE_DIR/Dockerfile" -t "$IMAGE_REF" .
+      - name: Trivy image scan
+        uses: aquasecurity/trivy-action@v0.28.0
+        with:
+          image-ref: ${{ steps.img.outputs.ref }}
+          format: table
+          severity: CRITICAL
+          ignore-unfixed: true
+          exit-code: "1"
+
+  manifests:
+    name: kubernetes manifest validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - name: Validate with kubeconform
+        run: |
+          set -euo pipefail
+          validate() {
+            docker run -i --rm ghcr.io/yannh/kubeconform:v0.6.7 \
+              -strict -summary -kubernetes-version "$KUBERNETES_VERSION" -
+          }
+          # Every Kustomize directory is built, then validated against the schemas.
+          found=0
+          while IFS= read -r kfile; do
+            dir=$(dirname "$kfile")
+            echo "Building and validating $dir"
+            kubectl kustomize "$dir" | validate
+            found=1
+          done < <(find k8s -name kustomization.yaml)
+          # Stand-alone example manifests that are not part of a kustomization.
+          while IFS= read -r f; do
+            echo "Validating $f"
+            validate < "$f"
+          done < <(find k8s -path '*/examples/*.yaml')
+          if [ "$found" -eq 0 ]; then
+            echo "No kustomization.yaml found under k8s/." >&2
+            exit 1
+          fi
+
+  all-checks:
+    name: all-checks
+    # Single required check for branch protection. Skipped jobs count as passed.
+    if: always()
+    needs: [discover, lint, typecheck, unit-tests, retrieval-gate, docker, manifests]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail if any job failed or was cancelled
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "Job results: $RESULTS"
+          if echo "$RESULTS" | grep -Eq 'failure|cancelled'; then
+            echo "At least one job did not pass." >&2
+            exit 1
+          fi
+          echo "All checks passed or were skipped cleanly."
