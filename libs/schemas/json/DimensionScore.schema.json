@@ -1,0 +1,71 @@
+{
+  "$defs": {
+    "Dimension": {
+      "enum": [
+        "demand",
+        "competition",
+        "differentiation",
+        "feasibility",
+        "risk",
+        "learning"
+      ],
+      "title": "Dimension",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Output of one scorer. No evidence ids means the scorer abstains.",
+  "properties": {
+    "dimension": {
+      "$ref": "#/$defs/Dimension"
+    },
+    "score": {
+      "anyOf": [
+        {
+          "maximum": 5.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Score"
+    },
+    "confidence": {
+      "default": 0.0,
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "evidence_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Evidence Ids",
+      "type": "array"
+    },
+    "abstained": {
+      "default": false,
+      "title": "Abstained",
+      "type": "boolean"
+    },
+    "rubric_version": {
+      "title": "Rubric Version",
+      "type": "string"
+    },
+    "rationale": {
+      "default": "",
+      "title": "Rationale",
+      "type": "string"
+    }
+  },
+  "required": [
+    "dimension",
+    "rubric_version"
+  ],
+  "title": "DimensionScore",
+  "type": "object"
+}

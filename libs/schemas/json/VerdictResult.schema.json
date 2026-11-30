@@ -1,0 +1,213 @@
+{
+  "$defs": {
+    "Dimension": {
+      "enum": [
+        "demand",
+        "competition",
+        "differentiation",
+        "feasibility",
+        "risk",
+        "learning"
+      ],
+      "title": "Dimension",
+      "type": "string"
+    },
+    "Flip": {
+      "additionalProperties": false,
+      "description": "One sensitivity run that changed the verdict.",
+      "properties": {
+        "change": {
+          "title": "Change",
+          "type": "string"
+        },
+        "verdict": {
+          "$ref": "#/$defs/Verdict"
+        }
+      },
+      "required": [
+        "change",
+        "verdict"
+      ],
+      "title": "Flip",
+      "type": "object"
+    },
+    "GateName": {
+      "enum": [
+        "evidence",
+        "feasibility",
+        "risk",
+        "duplicate"
+      ],
+      "title": "GateName",
+      "type": "string"
+    },
+    "GateResult": {
+      "additionalProperties": false,
+      "properties": {
+        "gate": {
+          "$ref": "#/$defs/GateName"
+        },
+        "passed": {
+          "title": "Passed",
+          "type": "boolean"
+        },
+        "detail": {
+          "default": "",
+          "title": "Detail",
+          "type": "string"
+        }
+      },
+      "required": [
+        "gate",
+        "passed"
+      ],
+      "title": "GateResult",
+      "type": "object"
+    },
+    "Verdict": {
+      "enum": [
+        "GO",
+        "PIVOT",
+        "NO-GO",
+        "INSUFFICIENT EVIDENCE"
+      ],
+      "title": "Verdict",
+      "type": "string"
+    },
+    "WhatIf": {
+      "additionalProperties": false,
+      "description": "Smallest single change that would change the verdict.",
+      "properties": {
+        "dimension": {
+          "$ref": "#/$defs/Dimension"
+        },
+        "from_score": {
+          "maximum": 5.0,
+          "minimum": 0.0,
+          "title": "From Score",
+          "type": "number"
+        },
+        "to_score": {
+          "maximum": 5.0,
+          "minimum": 0.0,
+          "title": "To Score",
+          "type": "number"
+        },
+        "resulting_verdict": {
+          "$ref": "#/$defs/Verdict"
+        },
+        "resulting_score": {
+          "title": "Resulting Score",
+          "type": "number"
+        }
+      },
+      "required": [
+        "dimension",
+        "from_score",
+        "to_score",
+        "resulting_verdict",
+        "resulting_score"
+      ],
+      "title": "WhatIf",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "verdict": {
+      "$ref": "#/$defs/Verdict"
+    },
+    "score": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Score"
+    },
+    "confidence": {
+      "maximum": 1.0,
+      "minimum": 0.0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "gates": {
+      "items": {
+        "$ref": "#/$defs/GateResult"
+      },
+      "title": "Gates",
+      "type": "array"
+    },
+    "weakest_dimension": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Dimension"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "borderline": {
+      "default": false,
+      "title": "Borderline",
+      "type": "boolean"
+    },
+    "flips": {
+      "items": {
+        "$ref": "#/$defs/Flip"
+      },
+      "title": "Flips",
+      "type": "array"
+    },
+    "what_if": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/WhatIf"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "explanation": {
+      "default": "",
+      "title": "Explanation",
+      "type": "string"
+    },
+    "evidence_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Evidence Ids",
+      "type": "array"
+    },
+    "profile_version": {
+      "title": "Profile Version",
+      "type": "integer"
+    },
+    "rubric_version": {
+      "title": "Rubric Version",
+      "type": "string"
+    },
+    "config_version": {
+      "title": "Config Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "verdict",
+    "confidence",
+    "profile_version",
+    "rubric_version",
+    "config_version"
+  ],
+  "title": "VerdictResult",
+  "type": "object"
+}

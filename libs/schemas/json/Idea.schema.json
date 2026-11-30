@@ -1,0 +1,49 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "idea_id": {
+      "title": "Idea Id",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "description": {
+      "title": "Description",
+      "type": "string"
+    },
+    "target_user": {
+      "title": "Target User",
+      "type": "string"
+    },
+    "core_features": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Core Features",
+      "type": "array"
+    },
+    "estimated_hours": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Estimated Hours"
+    }
+  },
+  "required": [
+    "idea_id",
+    "title",
+    "description",
+    "target_user"
+  ],
+  "title": "Idea",
+  "type": "object"
+}

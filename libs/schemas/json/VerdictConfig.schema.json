@@ -1,0 +1,129 @@
+{
+  "$defs": {
+    "Dimension": {
+      "enum": [
+        "demand",
+        "competition",
+        "differentiation",
+        "feasibility",
+        "risk",
+        "learning"
+      ],
+      "title": "Dimension",
+      "type": "string"
+    },
+    "Goal": {
+      "enum": [
+        "startup",
+        "portfolio",
+        "course"
+      ],
+      "title": "Goal",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Rules kept in a ConfigMap and loaded by M11.",
+  "properties": {
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "t_go": {
+      "default": 70.0,
+      "title": "T Go",
+      "type": "number"
+    },
+    "t_no": {
+      "default": 50.0,
+      "title": "T No",
+      "type": "number"
+    },
+    "floor": {
+      "default": 1.5,
+      "title": "Floor",
+      "type": "number"
+    },
+    "abstain_confidence": {
+      "default": 0.5,
+      "title": "Abstain Confidence",
+      "type": "number"
+    },
+    "min_sources": {
+      "default": 3,
+      "title": "Min Sources",
+      "type": "integer"
+    },
+    "min_platforms": {
+      "default": 2,
+      "title": "Min Platforms",
+      "type": "integer"
+    },
+    "duplicate_differentiation_pass": {
+      "default": 3.0,
+      "title": "Duplicate Differentiation Pass",
+      "type": "number"
+    },
+    "confidence_score_weight": {
+      "default": 0.7,
+      "title": "Confidence Score Weight",
+      "type": "number"
+    },
+    "confidence_source_weight": {
+      "default": 0.3,
+      "title": "Confidence Source Weight",
+      "type": "number"
+    },
+    "source_cap": {
+      "default": 5,
+      "title": "Source Cap",
+      "type": "integer"
+    },
+    "objection_score_penalty": {
+      "default": 0.5,
+      "title": "Objection Score Penalty",
+      "type": "number"
+    },
+    "objection_max_penalty": {
+      "default": 1.0,
+      "title": "Objection Max Penalty",
+      "type": "number"
+    },
+    "objection_confidence_penalty": {
+      "default": 0.1,
+      "title": "Objection Confidence Penalty",
+      "type": "number"
+    },
+    "sensitivity_weight_delta": {
+      "default": 0.2,
+      "title": "Sensitivity Weight Delta",
+      "type": "number"
+    },
+    "sensitivity_score_delta": {
+      "default": 1.0,
+      "title": "Sensitivity Score Delta",
+      "type": "number"
+    },
+    "weights": {
+      "additionalProperties": {
+        "additionalProperties": {
+          "type": "number"
+        },
+        "propertyNames": {
+          "$ref": "#/$defs/Dimension"
+        },
+        "type": "object"
+      },
+      "propertyNames": {
+        "$ref": "#/$defs/Goal"
+      },
+      "title": "Weights",
+      "type": "object"
+    }
+  },
+  "required": [
+    "version"
+  ],
+  "title": "VerdictConfig",
+  "type": "object"
+}
