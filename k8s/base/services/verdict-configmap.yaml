@@ -1,0 +1,51 @@
+# Verdict rules as a ConfigMap (M11 reads them from /config/verdict-config.yaml).
+# Source of truth for tuning: services/verdict/config/verdict-config.yaml. Keep both in step.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: verdict-config
+  labels:
+    app: verdict
+data:
+  verdict-config.yaml: |
+    # Verdict rules, version v1. In Kubernetes this file is mounted from a ConfigMap and
+    # VERDICT_CONFIG_PATH points at it. Weights per goal order: demand, competition,
+    # differentiation, feasibility, risk, learning. Each goal adds to 100.
+    version: v1
+    t_go: 70
+    t_no: 50
+    floor: 1.5
+    abstain_confidence: 0.5
+    min_sources: 3
+    min_platforms: 2
+    duplicate_differentiation_pass: 3
+    confidence_score_weight: 0.7
+    confidence_source_weight: 0.3
+    source_cap: 5
+    objection_score_penalty: 0.5
+    objection_max_penalty: 1.0
+    objection_confidence_penalty: 0.1
+    sensitivity_weight_delta: 0.2
+    sensitivity_score_delta: 1.0
+    weights:
+      startup:
+        demand: 25
+        competition: 20
+        differentiation: 20
+        feasibility: 15
+        risk: 15
+        learning: 5
+      portfolio:
+        demand: 15
+        competition: 15
+        differentiation: 15
+        feasibility: 25
+        risk: 10
+        learning: 20
+      course:
+        demand: 10
+        competition: 10
+        differentiation: 15
+        feasibility: 35
+        risk: 10
+        learning: 20
