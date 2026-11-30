@@ -1,0 +1,105 @@
+# agentops: Deployment and Service. Generated pattern, same shape as gateway-deployment.yaml.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: agentops
+  labels:
+    app: agentops
+    app.kubernetes.io/part-of: idea-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: agentops
+  strategy:
+    type: Recreate  # one SQLite writer on a volume, never two pods at once
+  template:
+    metadata:
+      labels:
+        app: agentops
+        app.kubernetes.io/part-of: idea-validator
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: agentops
+          image: idea/agentops:dev
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: platform-config
+          env:
+            - name: AGENTOPS_DB
+              value: /data/agentops.db
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 6
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 15
+            periodSeconds: 10
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: 50m
+              memory: 96Mi
+            limits:
+              cpu: 250m
+              memory: 192Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+            - name: data
+              mountPath: /data
+      volumes:
+        - name: tmp
+          emptyDir: {}
+        - name: data
+          persistentVolumeClaim:
+            claimName: agentops-data
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: agentops
+  labels:
+    app: agentops
+spec:
+  selector:
+    app: agentops
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: agentops-data
+  labels:
+    app: agentops
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
