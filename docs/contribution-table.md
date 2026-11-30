@@ -4,12 +4,12 @@ Template from the project guide, Section 11.2. Names, roll numbers, hours and si
 
 All code was written with AI under the members' direction (see `docs/ai-usage-log.md`). Both members must be able to explain every module listed below, not only their own.
 
-| Area | Member 1 (name: TODO, roll no.: TODO) = Member A | Member 2 (name: TODO, roll no.: TODO) = Member B |
+| Area | Syeda Afnan (roll no.: 24i3089) | Arooj Abrar (roll no.: 24i3170) |
 |---|---|---|
 | Role | GPU, model and platform side | Product, data and services side |
 | Modules owned | Scaffold and kind cluster (decision 0001), shared schemas, CI/CD and Kubernetes base (M14), AgenticOps (M13), scorer service and fine-tuning (M10), validation agents (M9), orchestrator (M3), rubrics, decision records 0002 and 0003, evaluation sets and tuning | Verdict engine (M11), profile and cache (M2), tool layer (M5), scouts and ingestion (M4), knowledge base (M6) and retrieval evaluation, critic (M12), niche analyst (M7), idea generator (M8), gateway and UI (M1), manifests for ideation, ui and scouts, behaviour tests |
 | Pull requests authored | TODO (from git history) | TODO (from git history) |
-| Pull requests reviewed | TODO (reviews of Member B's pull requests) | TODO (reviews of Member A's pull requests) |
+| Pull requests reviewed | TODO (reviews of Arooj Abrar's pull requests) | TODO (reviews of Syeda Afnan's pull requests) |
 | Approximate hours | TODO | TODO |
 | Signature | | |
 

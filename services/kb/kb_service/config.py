@@ -19,7 +19,7 @@ style query, best 10 vector candidates reranked):
 * The cross encoder separates better. At a floor of -7, 1 of 7 thin evidence ideas (demand style
   query) still keeps 3 cards, against 6 of 8 clear GO ideas and 88 percent of the retrieval
   queries. At -6 the thin group drops to 0 but only 3 of 8 clear GO ideas keep 3 cards.
-* The query shape matters (see services/kb/README.md and docs/review-of-member-a.md). A long
+* The query shape matters (see services/kb/README.md and docs/code-review-findings.md). A long
   description in the users' own words keeps cards at -7. A bare idea title keeps few cards at -7
   but separates real from thin ideas at -9 (send min_rerank_score in the request). A keyword
   string with a feature list does worst.
