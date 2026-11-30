@@ -1,0 +1,94 @@
+# scorer: Deployment and Service. Generated pattern, same shape as gateway-deployment.yaml.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: scorer
+  labels:
+    app: scorer
+    app.kubernetes.io/part-of: idea-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: scorer
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: scorer
+        app.kubernetes.io/part-of: idea-validator
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: scorer
+          image: idea/scorer:dev
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: platform-config
+          env:
+            - name: MODEL_URL
+              value: http://scorer-model:8080
+            - name: MODEL_NAME
+              value: scorer
+            - name: HOSTED_URL  # hosted fallback goes through M5, the only pod with internet
+              value: http://tools:8000
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 6
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 15
+            periodSeconds: 10
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: 100m
+              memory: 192Mi
+            limits:
+              cpu: 500m
+              memory: 384Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: scorer
+  labels:
+    app: scorer
+spec:
+  selector:
+    app: scorer
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http

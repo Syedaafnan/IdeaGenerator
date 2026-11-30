@@ -1,0 +1,48 @@
+# The fine-tuned model runs on the host GPU (jobs/finetune/serve.py, port 11500), outside the
+# cluster. A relay container on the kind docker network forwards to the host:
+#   docker run -d --restart unless-stopped --name model-relay --network kind alpine/socat #     tcp-listen:11500,fork,reuseaddr tcp:host.docker.internal:11500
+# Its address is used below (check it with `docker inspect model-relay`). The host address
+# 192.168.65.254 cannot be used directly: it lies inside the Calico pod CIDR 192.168.0.0/16, so
+# pod traffic to it never leaves the cluster. Only the scorer may reach the relay (policy below).
+apiVersion: v1
+kind: Service
+metadata:
+  name: scorer-model
+  labels:
+    app: scorer-model
+spec:
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 11500
+---
+apiVersion: v1
+kind: Endpoints
+metadata:
+  name: scorer-model
+  labels:
+    app: scorer-model
+subsets:
+  - addresses:
+      - ip: 172.18.0.4
+    ports:
+      - name: http
+        port: 11500
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-scorer-to-host-model
+spec:
+  podSelector:
+    matchLabels:
+      app: scorer
+  policyTypes:
+    - Egress
+  egress:
+    - to:
+        - ipBlock:
+            cidr: 172.18.0.4/32
+      ports:
+        - protocol: TCP
+          port: 11500
