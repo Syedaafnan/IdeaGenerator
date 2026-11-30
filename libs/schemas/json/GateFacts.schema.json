@@ -1,0 +1,47 @@
+{
+  "additionalProperties": false,
+  "description": "Facts the gates need. Computed in code by the validators, not by a model.",
+  "properties": {
+    "source_count": {
+      "minimum": 0,
+      "title": "Source Count",
+      "type": "integer"
+    },
+    "platform_count": {
+      "minimum": 0,
+      "title": "Platform Count",
+      "type": "integer"
+    },
+    "estimated_hours": {
+      "minimum": 0,
+      "title": "Estimated Hours",
+      "type": "number"
+    },
+    "risk_blockers": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Risk Blockers",
+      "type": "array"
+    },
+    "duplicate_product": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Duplicate Product"
+    }
+  },
+  "required": [
+    "source_count",
+    "platform_count",
+    "estimated_hours"
+  ],
+  "title": "GateFacts",
+  "type": "object"
+}

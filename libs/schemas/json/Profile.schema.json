@@ -1,0 +1,66 @@
+{
+  "$defs": {
+    "Goal": {
+      "enum": [
+        "startup",
+        "portfolio",
+        "course"
+      ],
+      "title": "Goal",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "profile_id": {
+      "title": "Profile Id",
+      "type": "string"
+    },
+    "version": {
+      "minimum": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "goal": {
+      "$ref": "#/$defs/Goal"
+    },
+    "weekly_hours": {
+      "exclusiveMinimum": 0,
+      "title": "Weekly Hours",
+      "type": "number"
+    },
+    "weeks_available": {
+      "exclusiveMinimum": 0,
+      "title": "Weeks Available",
+      "type": "number"
+    },
+    "skills": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Skills",
+      "type": "array"
+    },
+    "interests": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Interests",
+      "type": "array"
+    },
+    "compute": {
+      "default": "laptop",
+      "title": "Compute",
+      "type": "string"
+    }
+  },
+  "required": [
+    "profile_id",
+    "version",
+    "goal",
+    "weekly_hours",
+    "weeks_available"
+  ],
+  "title": "Profile",
+  "type": "object"
+}
