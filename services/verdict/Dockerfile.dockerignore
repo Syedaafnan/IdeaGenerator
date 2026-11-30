@@ -1,0 +1,8 @@
+# BuildKit reads this file for services/verdict/Dockerfile. Send only what the image needs.
+*
+!libs/schemas/pyproject.toml
+!libs/schemas/src
+!services/verdict/app
+!services/verdict/config
+!services/verdict/requirements-runtime.txt
+**/__pycache__
