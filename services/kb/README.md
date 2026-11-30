@@ -74,7 +74,7 @@ Rules that follow:
 - Do not lower the floor to get cards back for a thin niche. That is exactly what the floor prevents.
 - When a caller needs products (competitors, duplicates), filter the returned cards to product platforms (`github`, Show HN and Launch HN titles) instead of hoping the query returns only products.
 
-`eval/relevance_calibration.py --shapes` prints the full table. The recommendation for each validator agent is in `docs/review-of-member-a.md` (appendix).
+`eval/relevance_calibration.py --shapes` prints the full table. The recommendation for each validator agent is in `docs/code-review-findings.md` (appendix).
 
 A request can set its own limits (`min_vector_score`, `min_rerank_score`) or switch the floor off (`apply_floor: false`). The retrieval evaluation runs without the floor by default so its numbers stay comparable with earlier runs. Add `--floor` to measure with it.
 
