@@ -1,0 +1,129 @@
+# tools: Deployment and Service. Generated pattern, same shape as gateway-deployment.yaml.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tools
+  labels:
+    app: tools
+    app.kubernetes.io/part-of: idea-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: tools
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: tools
+        app.kubernetes.io/part-of: idea-validator
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: tools
+          image: idea/tools:dev
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: platform-config
+          env:
+            - name: REDIS_URL
+              value: redis://redis:6379/1
+            # Only the keys this pod uses, all optional. It is the one pod with internet access,
+            # so it must not receive the database password or the signing secrets.
+            # KEY1 to KEY3: hosted model (POST /llm/chat). Tokens: source connectors.
+            - name: KEY1
+              valueFrom:
+                secretKeyRef:
+                  name: idea-secrets
+                  key: KEY1
+                  optional: true
+            - name: KEY2
+              valueFrom:
+                secretKeyRef:
+                  name: idea-secrets
+                  key: KEY2
+                  optional: true
+            - name: KEY3
+              valueFrom:
+                secretKeyRef:
+                  name: idea-secrets
+                  key: KEY3
+                  optional: true
+            - name: GITHUB_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: idea-secrets
+                  key: GITHUB_TOKEN
+                  optional: true
+            - name: PRODUCTHUNT_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: idea-secrets
+                  key: PRODUCTHUNT_TOKEN
+                  optional: true
+            - name: REDDIT_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: idea-secrets
+                  key: REDDIT_TOKEN
+                  optional: true
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 6
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 15
+            periodSeconds: 10
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: tools
+  labels:
+    app: tools
+spec:
+  selector:
+    app: tools
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http
