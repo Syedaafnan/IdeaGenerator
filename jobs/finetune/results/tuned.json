@@ -1,0 +1,13 @@
+{
+  "model": "fine-tuned Qwen2.5-1.5B (LoRA)",
+  "examples": 90,
+  "hand_checked": 0,
+  "mae": 0.472,
+  "mae_penalised": 0.472,
+  "mae_hand_checked": null,
+  "answered": 1.0,
+  "within_1": 0.844,
+  "valid_json": 1.0,
+  "real_refs": 1.0,
+  "seconds_per_answer": 8.97
+}

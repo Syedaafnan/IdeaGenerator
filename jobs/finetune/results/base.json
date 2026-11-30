@@ -1,0 +1,13 @@
+{
+  "model": "base Qwen2.5-1.5B",
+  "examples": 90,
+  "hand_checked": 0,
+  "mae": 1.044,
+  "mae_penalised": 1.044,
+  "mae_hand_checked": null,
+  "answered": 1.0,
+  "within_1": 0.722,
+  "valid_json": 1.0,
+  "real_refs": 1.0,
+  "seconds_per_answer": 4.83
+}

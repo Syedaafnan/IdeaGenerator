@@ -1,0 +1,5 @@
+# Ollama model definition for the fine-tuned scorer. Create it with:
+#   ollama create scorer -q q4_K_M -f Modelfile
+FROM ../../../models/scorer-merged
+PARAMETER temperature 0
+PARAMETER num_ctx 4096
