@@ -1,0 +1,13 @@
+{
+  "model": "hosted (gemini-3.5-flash-lite)",
+  "examples": 90,
+  "hand_checked": 0,
+  "mae": 1.354,
+  "mae_penalised": 1.394,
+  "mae_hand_checked": null,
+  "answered": 0.989,
+  "within_1": 0.544,
+  "valid_json": 0.989,
+  "real_refs": 0.978,
+  "seconds_per_answer": 3.63
+}
