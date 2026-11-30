@@ -1,0 +1,12 @@
+# Step 1 of the network model: nothing may enter or leave any pod in the
+# namespace. The policies in networkpolicy-allow.yaml then open only what is
+# needed. Calico enforces these rules on the kind cluster.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-all
+spec:
+  podSelector: {}
+  policyTypes:
+    - Ingress
+    - Egress
