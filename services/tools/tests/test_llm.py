@@ -224,7 +224,7 @@ def test_settings_never_print_their_keys() -> None:
 
 
 def api(up: Upstream, **settings: object) -> TestClient:
-    llm, _ = make(up, **settings)
+    llm, _ = make(up, KEYS, **settings)
     fetcher, _, _ = make_fetcher(lambda r: httpx.Response(200))
     return TestClient(create_app(fetcher=fetcher, llm=llm))
 

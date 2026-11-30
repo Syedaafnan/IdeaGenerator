@@ -4,6 +4,10 @@ version = "0.1.0"
 description = "M2 Profile, Session and Cache"
 requires-python = ">=3.12"
 
+[tool.setuptools.packages.find]
+# alembic/ holds migrations, not an importable package.
+include = ["profile_service*"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]

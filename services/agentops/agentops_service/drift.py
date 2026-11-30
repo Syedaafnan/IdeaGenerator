@@ -79,7 +79,9 @@ def drift_report(req: DriftRequest) -> DriftReport:
             )
         )
     order: list[Level] = ["stable", "moderate", "major"]
-    overall = max((d.level for d in dims), key=order.index, default="stable")
+    overall: Level = "stable"
+    if dims:
+        overall = max((d.level for d in dims), key=order.index)
     return DriftReport(
         overall=overall,
         dimensions=dims,
