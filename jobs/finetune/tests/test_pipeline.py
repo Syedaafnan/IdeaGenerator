@@ -227,7 +227,7 @@ def test_all_styles_of_one_topic_share_a_split() -> None:
         for style in ("saturated", "niche", "ambitious")
     ]
     parts = split_rows(rows)
-    where = {}
+    where: dict[str, set[str]] = {}
     for name, items in parts.items():
         for r in items:
             where.setdefault(r["idea_id"].split("-")[2], set()).add(name)

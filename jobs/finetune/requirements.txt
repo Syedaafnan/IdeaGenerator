@@ -1,0 +1,5 @@
+# Light dependencies for the data pipeline, tests and type checks (CI).
+# Training needs requirements-train.txt instead.
+PyYAML==6.0.4
+httpx==0.29.0
+types-PyYAML==6.0.12.20241230
