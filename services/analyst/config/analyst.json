@@ -1,0 +1,30 @@
+{
+  "version": "analyst-config@v1",
+  "seed": 7,
+  "k": 40,
+  "min_cluster_size": 15,
+  "kmeans_iterations": 60,
+  "name_terms": 3,
+  "window_months": 24,
+  "recent_months": 6,
+  "min_window_cards": 12,
+  "min_recent_cards": 5,
+  "rising_growth": 0.3,
+  "saturated_min_launches": 40,
+  "saturated_launch_share": 0.5,
+  "gap_min_demand": 10,
+  "gap_evidence_items": 5,
+  "gap_min_sources": 3,
+  "gap_min_platforms": 2,
+  "gap_max_source_share": 0.8,
+  "rising_gap_bonus": 0.15,
+  "complaint_cues": [
+    "how do i", "how can i", "is there a", "is there any", "looking for", "alternative to",
+    "wish", "frustrat", "annoying", "struggl", "pain", "can't", "cannot", "doesn't", "does not",
+    "no way to", "too expensive", "hate", "problem", "issue", "missing", "need a", "need to"
+  ],
+  "launch_title_prefixes": ["show hn", "launch hn"],
+  "mention_title_prefixes": ["ask hn", "tell hn"],
+  "launch_sources": ["github"],
+  "mention_sources": ["stackexchange"]
+}
