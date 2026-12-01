@@ -204,9 +204,9 @@ Safety behaviour tested with recorded Tool Layer responses (services/scouts/test
   11. NetworkPolicy test: 7 checks, all as expected.
   12. Profile page saved as version 2.
   13. Discover: agent steps and the ideas with their verdicts.
-  14. Verdict card: gates, six scores with confidence and evidence ids.
-  15. Challenge in progress (partial: the final outcome is not in the image).
-  16. Idea saved as version 2 while the critic rechecks the claim (partial: the what-if panel is not in the image).
+  14. Verdict card: PIVOT 55.0, confidence 88 percent, gates, six scores with confidence and evidence ids.
+  15. Challenge: an objection backed by its cited evidence is accepted (1 accepted, 0 discarded) and the score drops from 55.0 to 53.5.
+  16. What-if: raising Feasibility from 1 to 4 gives 70.0 and GO (16a); the edited idea is saved as a new version with its own what-if (16b).
   17. INSUFFICIENT EVIDENCE: the feasibility scorer abstained and the card says what is missing.
   18. Trace and replay of run-7475e06e8a (12 steps).
   19. AgenticOps dashboard: 86 runs, 975 steps, $0 spend.
