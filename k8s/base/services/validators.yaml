@@ -1,0 +1,95 @@
+# validators: Deployment and Service. Generated pattern, same shape as gateway-deployment.yaml.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: validators
+  labels:
+    app: validators
+    app.kubernetes.io/part-of: idea-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: validators
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: validators
+        app.kubernetes.io/part-of: idea-validator
+    spec:
+      terminationGracePeriodSeconds: 150  # let a running validation finish on a rollout
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: validators
+          image: idea/validators:dev
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: platform-config
+          env:
+            - name: KB_URL
+              value: http://kb:8000
+            - name: SCORER_URL
+              value: http://scorer:8000
+            - name: AGENTOPS_URL
+              value: http://agentops:8000
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 6
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 15
+            periodSeconds: 10
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: validators
+  labels:
+    app: validators
+spec:
+  selector:
+    app: validators
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http
