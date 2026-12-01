@@ -1,0 +1,42 @@
+server {
+    listen 8080;
+    server_name _;
+    root /usr/share/nginx/html;
+    index index.html;
+
+    # Same origin for the browser: the UI and the API share one address.
+    location /api/ {
+        proxy_pass ${GATEWAY_URL};
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        proxy_set_header Host $host;
+        proxy_set_header X-Request-ID $request_id;
+        # Progress is streamed as server sent events, so nothing may be buffered.
+        proxy_buffering off;
+        proxy_cache off;
+        proxy_read_timeout 3600s;
+    }
+
+    location = /health {
+        default_type text/plain;
+        return 200 "ok";
+    }
+    location = /ready {
+        default_type text/plain;
+        return 200 "ready";
+    }
+
+    # The runtime settings file is replaced by a ConfigMap, so it must never be cached.
+    location = /config.js {
+        add_header Cache-Control "no-store";
+    }
+
+    location /assets/ {
+        add_header Cache-Control "public, max-age=31536000, immutable";
+    }
+
+    location / {
+        try_files $uri /index.html;
+        add_header Cache-Control "no-cache";
+    }
+}

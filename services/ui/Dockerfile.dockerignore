@@ -1,0 +1,8 @@
+**/node_modules
+**/dist
+**/tests
+**/*.md
+.git
+.venv
+models
+jobs

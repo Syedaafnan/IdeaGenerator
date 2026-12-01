@@ -1,0 +1,87 @@
+# Gateway (M1). This file is also the pattern for every other service: copy it,
+# change the name, the app label, the image and the config. See also
+# examples/deployment-template.yaml for a commented copy.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gateway
+  labels:
+    app: gateway
+    app.kubernetes.io/part-of: idea-validator
+spec:
+  # replicas is left out on purpose: the HorizontalPodAutoscaler owns it
+  # (minReplicas 2), so every kubectl apply does not reset the count.
+  selector:
+    matchLabels:
+      app: gateway
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: gateway
+        app.kubernetes.io/part-of: idea-validator
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: gateway
+          image: idea/gateway:dev
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: platform-config
+            # Created by hand from .env (see k8s/README.md). Optional so the
+            # rollout does not block before the secret exists.
+            - secretRef:
+                name: idea-secrets
+                optional: true
+          env:
+            - name: PROFILE_URL
+              value: http://profile:8000
+            - name: ORCHESTRATOR_URL
+              value: http://orchestrator:8000
+            # RUN_ID_SECRET comes from idea-secrets (needed with 2 or more replicas).
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            initialDelaySeconds: 3
+            periodSeconds: 5
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}
