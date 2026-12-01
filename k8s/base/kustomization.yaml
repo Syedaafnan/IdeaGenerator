@@ -1,0 +1,67 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+# Every resource below is created in this namespace.
+namespace: idea-validator
+
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - networkpolicy-default-deny.yaml
+  - networkpolicy-allow.yaml
+  - gateway-deployment.yaml
+  - gateway-service.yaml
+  - gateway-hpa.yaml
+  - services/postgres.yaml
+  - services/redis.yaml
+  - services/verdict-configmap.yaml
+  - services/verdict.yaml
+  - services/profile.yaml
+  - services/tools.yaml
+  - services/kb.yaml
+  - services/critic.yaml
+  - services/agentops.yaml
+  - services/analyst.yaml
+  - services/orchestrator.yaml
+  - services/validators.yaml
+  - services/scorer.yaml
+  - services/scorer-model.yaml
+  - services/ideation.yaml
+  - services/ui.yaml
+  - services/scouts-cronjob.yaml
+
+# Images are built locally and loaded into kind, so the tag is replaced by the
+# commit SHA at deploy time (see the Jenkinsfile). The name here must match the
+# image name used in the Deployment.
+images:
+  - name: idea/gateway
+    newTag: dev
+  - name: idea/verdict
+    newTag: dev
+  - name: idea/profile
+    newTag: dev
+  - name: idea/tools
+    newTag: dev
+  - name: idea/kb
+    newTag: dev
+  - name: idea/critic
+    newTag: dev
+  - name: idea/agentops
+    newTag: dev
+  - name: idea/analyst
+    newTag: dev
+
+# Standalone patterns that are NOT deployed live in examples/:
+#   examples/deployment-template.yaml
+  - name: idea/scorer
+    newTag: dev
+  - name: idea/validators
+    newTag: dev
+  - name: idea/orchestrator
+    newTag: dev
+  - name: idea/ideation
+    newTag: dev
+  - name: idea/ui
+    newTag: dev
+  - name: idea/scouts
+    newTag: dev
