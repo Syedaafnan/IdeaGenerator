@@ -27,7 +27,7 @@ for path in (ROOT / "libs" / "schemas" / "src", ROOT / "services" / "kb", HERE):
     sys.path.insert(0, str(path))
 os.environ.pop("DATABASE_URL", None)  # the gate never uses a database
 
-import retrieval_eval
+import retrieval_eval  # noqa: E402  (needs the sys.path setup above)
 
 # Offline numbers measured on 2026-11-29, 24 queries, hybrid+rerank: recall at 5 0.174, precision at 5
 # 0.533 (text only 0.210 and 0.633, vector only 0.094 and 0.317, because the hashing embedder is a
