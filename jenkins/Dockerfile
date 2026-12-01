@@ -2,7 +2,7 @@
 # Tools needed by the Jenkinsfile: git (in the base image), docker CLI, kind, kubectl.
 FROM docker:27.4.1-cli AS dockercli
 
-FROM jenkins/jenkins:2.479.3-lts-jdk17
+FROM jenkins/jenkins:2.541.3-lts-jdk17
 USER root
 ARG KIND_VERSION=v0.26.0
 ARG KUBECTL_VERSION=v1.31.4
