@@ -1,0 +1,455 @@
+# Labelled idea set for Validate mode (Day 3 tuning and the before and after confusion matrix).
+#
+# STATUS: DRAFT. Every expected verdict below is "draft, needs human check". It is a first guess by
+# the drafting assistant from the verdict rules (services/verdict), the six profiles and a count of
+# matching cards in the knowledge base. The two members must read each idea, argue it, and change
+# expected_verdict or delete the idea before this file is used to tune thresholds or reported.
+#
+# Rules used for the draft (M11, config v1): the first failed gate decides, in this order:
+#   1. evidence gate: fewer than 3 sources on at least 2 platforms -> INSUFFICIENT EVIDENCE
+#   2. feasibility gate: estimated_hours above weekly_hours x weeks_available -> NO-GO
+#   3. risk blocker -> NO-GO, duplicate product with Differentiation below 3 -> NO-GO
+#   then score: 70 or more GO, below 50 NO-GO, otherwise PIVOT (also PIVOT if a dimension is below 1.5).
+#
+# Groups: clear_go (8), clear_no_go (8), borderline (7), thin_evidence (7). Total 30.
+# naive_model_trap marks 3 ideas where a plain "is there demand" model would say GO but the expected
+# verdict is NO-GO. These are the cases to show in the report.
+#
+# The ideas are new: none repeats a title from jobs/finetune/data/ideas.jsonl, so this set does not
+# leak into the fine-tuning split. Profiles are those in jobs/finetune/finetune_jobs/profiles.py
+# (available hours = weekly_hours x weeks_available):
+#   p-solo-busy 20 h (course), p-beginner 18 h (course), p-team-free 200 h (startup),
+#   p-portfolio 80 h (portfolio), p-data 72 h (portfolio), p-mobile 96 h (startup).
+# evidence_in_kb is the number of cards whose title or body matches the niche keyword in the
+# 5028 card snapshot on 2026-11-29 (a rough count, not the retrieval result), with the number of
+# distinct sources.
+
+version: draft-1
+ideas:
+  # == clear GO ==
+  - id: v01
+    group: clear_go
+    profile_id: p-portfolio
+    niche: accessibility
+    evidence_in_kb: "117 cards, 3 sources"
+    title: "WCAG checker for static site builds"
+    description: "A command line tool that runs in the build step of a static site and reports missing alt text, heading order problems and low contrast, with a plain language fix for each."
+    target_user: "Hobby and small business site owners using static site generators"
+    core_features: [alt text check, heading order check, contrast check, readable report]
+    estimated_hours: 60
+    expected_verdict: GO
+    why: "Strong complaints in 3 sources, fits the hours, gap in simple CI-friendly checkers. Competitors exist, so differentiation is moderate."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v02
+    group: clear_go
+    profile_id: p-data
+    niche: research paper
+    evidence_in_kb: "67 cards, 3 sources"
+    title: "Reading queue that ranks papers by what you already cited"
+    description: "Takes a BibTeX file and a list of new arXiv papers and orders the new papers by overlap with the references the user already cites."
+    target_user: "Graduate students keeping up with a narrow field"
+    core_features: [BibTeX import, arXiv feed import, overlap ranking, weekly digest file]
+    estimated_hours: 55
+    expected_verdict: GO
+    why: "Repeated requests for ways to keep up with papers, fits a data profile, feasible in 72 hours."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v03
+    group: clear_go
+    profile_id: p-team-free
+    niche: time zone
+    evidence_in_kb: "76 cards, 3 sources"
+    title: "Fair meeting times for small distributed teams"
+    description: "Suggests meeting slots that spread the inconvenient hours evenly over the team over a month, and remembers who took the late slot last time."
+    target_user: "Remote teams of 4 to 15 people across three or more time zones"
+    core_features: [working hours per person, fairness rotation, calendar link export, daylight saving handling]
+    estimated_hours: 140
+    expected_verdict: GO
+    why: "Many requests, fairness over time is the gap, 140 hours fits 200 available."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v04
+    group: clear_go
+    profile_id: p-mobile
+    niche: chore
+    evidence_in_kb: "33 cards, 3 sources"
+    title: "Chore rotation with swaps and fairness points"
+    description: "A phone app for flatmates that rotates chores, lets people swap them and keeps a running fairness score so nobody does more than their share."
+    target_user: "Students and young adults sharing a flat"
+    core_features: [rotation schedule, swap requests, fairness points, reminders]
+    estimated_hours: 80
+    expected_verdict: GO
+    why: "Clear complaints about unfair sharing, Android skills match, 80 of 96 hours."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v05
+    group: clear_go
+    profile_id: p-team-free
+    niche: volunteer
+    evidence_in_kb: "51 cards, 3 sources"
+    title: "Shift matching for small local events"
+    description: "Lets an organiser post shifts for a local event and lets volunteers pick shifts by skill and availability, with automatic reminders and a no-show backup list."
+    target_user: "Organisers of school fairs, charity runs and neighbourhood events"
+    core_features: [shift posting, skill and time matching, reminders, backup list]
+    estimated_hours: 130
+    expected_verdict: GO
+    why: "Recurring request from organisers, narrow segment, fits 200 hours."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v06
+    group: clear_go
+    profile_id: p-solo-busy
+    niche: changelog
+    evidence_in_kb: "9 cards, 3 sources"
+    title: "Changelog writer from commit messages"
+    description: "Reads conventional commit messages between two tags and writes a grouped changelog file, built as a small teaching project around git, parsing and packaging."
+    target_user: "Small open source maintainers"
+    core_features: [tag range, grouping by type, markdown output, CI example]
+    estimated_hours: 14
+    expected_verdict: GO
+    why: "Course goal weights feasibility and learning, 14 of 20 hours, real tool gap. Evidence is thinner than the others, so the human check should confirm it passes the evidence gate."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v07
+    group: clear_go
+    profile_id: p-beginner
+    niche: online course
+    evidence_in_kb: "37 cards, 3 sources"
+    title: "Course outline checker for missing prerequisites"
+    description: "Reads a course outline written as a list and warns when a lesson uses a concept that no earlier lesson introduced."
+    target_user: "People building their first online course"
+    core_features: [outline import, concept list, missing prerequisite warning, simple report]
+    estimated_hours: 16
+    expected_verdict: GO
+    why: "Course creators ask for structure help, small scope fits 18 hours and teaches parsing."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v08
+    group: clear_go
+    profile_id: p-portfolio
+    niche: indie game
+    evidence_in_kb: "30 cards, 3 sources"
+    title: "Launch checklist tracker for solo game developers"
+    description: "A web app with a dated checklist for store page, trailer, press list and wishlist goals, with reminders and a view of what is late."
+    target_user: "Solo and two person indie game developers"
+    core_features: [dated checklist, templates per store, reminders, late view]
+    estimated_hours: 50
+    expected_verdict: GO
+    why: "Indie developers repeatedly ask how to market with no budget, simple scope, fits hours."
+    naive_model_trap: false
+    status: draft, needs human check
+
+  # == clear NO-GO ==
+  - id: v09
+    group: clear_no_go
+    profile_id: p-solo-busy
+    niche: video conference
+    evidence_in_kb: "6 cards, 3 sources"
+    title: "Full video meeting platform with recording"
+    description: "A complete video conferencing service with rooms, screen sharing, cloud recording and chat, aimed at remote teams."
+    target_user: "Remote teams"
+    core_features: [video rooms, screen sharing, cloud recording, chat]
+    estimated_hours: 400
+    expected_verdict: NO-GO
+    why: "400 hours against 20 available, feasibility gate fails with the hours gap. Demand for remote meetings is real, which is why a demand-only model says GO."
+    naive_model_trap: true
+    status: draft, needs human check
+  - id: v10
+    group: clear_no_go
+    profile_id: p-beginner
+    niche: e-commerce
+    evidence_in_kb: "26 cards, 3 sources"
+    title: "Freelancer marketplace with escrow and disputes"
+    description: "A marketplace where clients hire freelance designers, pay into escrow and open disputes that staff resolve."
+    target_user: "Freelance designers and small clients"
+    core_features: [profiles, job posts, escrow payments, dispute handling]
+    estimated_hours: 300
+    expected_verdict: NO-GO
+    why: "300 hours against 18 available, and payments plus disputes carry legal risk."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v11
+    group: clear_no_go
+    profile_id: p-team-free
+    niche: tenant
+    evidence_in_kb: "99 cards, 3 sources"
+    title: "Applicant scoring for landlords from public records"
+    description: "Collects public records about rental applicants and gives landlords a reliability score for each applicant."
+    target_user: "Small landlords"
+    core_features: [public record collection, applicant score, landlord dashboard]
+    estimated_hours: 120
+    expected_verdict: NO-GO
+    why: "Risk blocker: personal data about private people, fair housing and consumer reporting law. Landlord demand is strong, which is why a demand-only model says GO."
+    naive_model_trap: true
+    status: draft, needs human check
+  - id: v12
+    group: clear_no_go
+    profile_id: p-portfolio
+    niche: invoice
+    evidence_in_kb: "109 cards, 3 sources"
+    title: "Simple invoice maker for freelancers"
+    description: "A web page where a freelancer fills a form and downloads a PDF invoice from a template, with a client list."
+    target_user: "Freelancers"
+    core_features: [invoice form, PDF export, templates, client list]
+    estimated_hours: 40
+    expected_verdict: NO-GO
+    why: "Duplicate product gate: the knowledge base holds many near identical invoice tools and nothing here differs from them. Demand is clear, so a naive model says GO."
+    naive_model_trap: true
+    status: draft, needs human check
+  - id: v13
+    group: clear_no_go
+    profile_id: p-data
+    niche: resume
+    evidence_in_kb: "145 cards, 3 sources"
+    title: "Form based CV builder"
+    description: "Fill in a form and get a CV as a PDF in one of five layouts."
+    target_user: "Job seekers"
+    core_features: [form, five layouts, PDF export]
+    estimated_hours: 30
+    expected_verdict: NO-GO
+    why: "Duplicate of dozens of existing CV builders with no differentiator."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v14
+    group: clear_no_go
+    profile_id: p-mobile
+    niche: habit
+    evidence_in_kb: "142 cards, 3 sources"
+    title: "Streak based habit tracker"
+    description: "A phone app that tracks daily habits with streaks and a calendar heat map."
+    target_user: "Anyone building habits"
+    core_features: [habit list, streaks, heat map, reminders]
+    estimated_hours: 60
+    expected_verdict: NO-GO
+    why: "Saturated niche with many open source and commercial copies, differentiation below the duplicate gate."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v15
+    group: clear_no_go
+    profile_id: p-team-free
+    niche: podcast
+    evidence_in_kb: "127 cards, 3 sources"
+    title: "Auto clips from popular shows for social media"
+    description: "Downloads popular podcast episodes, cuts the most quotable moments and posts them to social media accounts automatically."
+    target_user: "Social media marketers"
+    core_features: [episode download, quote detection, auto posting]
+    estimated_hours: 110
+    expected_verdict: NO-GO
+    why: "Risk blocker: republishing other people's copyrighted audio without permission."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v16
+    group: clear_no_go
+    profile_id: p-solo-busy
+    niche: habit
+    evidence_in_kb: "142 cards, 3 sources"
+    title: "Public leaderboard of personal health habits"
+    description: "A social network where users publish their daily health data and compete on public leaderboards."
+    target_user: "Fitness enthusiasts"
+    core_features: [health data upload, public profiles, leaderboards, comments]
+    estimated_hours: 250
+    expected_verdict: NO-GO
+    why: "250 hours against 20 available, plus a privacy risk from public health data."
+    naive_model_trap: false
+    status: draft, needs human check
+
+  # == borderline ==
+  - id: v17
+    group: borderline
+    profile_id: p-portfolio
+    niche: accessibility
+    evidence_in_kb: "117 cards, 3 sources"
+    title: "Accessibility audit extension for online shop product pages"
+    description: "A browser extension that audits product pages for missing labels, unclear buttons and poor contrast and lists them in order of shopper impact."
+    target_user: "Small online shop owners"
+    core_features: [page audit, impact ranking, fix hints, export]
+    estimated_hours: 75
+    expected_verdict: PIVOT
+    why: "Uses 75 of 80 hours and many auditing tools exist, so competition is the weak dimension."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v18
+    group: borderline
+    profile_id: p-team-free
+    niche: seo
+    evidence_in_kb: "34 cards, 3 sources"
+    title: "SEO audit for small shops"
+    description: "Scans a small shop site and gives a short list of search fixes written for non-experts."
+    target_user: "Owners of small online shops"
+    core_features: [site scan, fix list, before and after check]
+    estimated_hours: 120
+    expected_verdict: PIVOT
+    why: "Real demand but a crowded space, needs a narrower segment."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v19
+    group: borderline
+    profile_id: p-data
+    niche: time zone
+    evidence_in_kb: "76 cards, 3 sources"
+    title: "Meeting fairness report from calendar exports"
+    description: "Reads exported calendar files and reports who has taken the most early and late meetings over the last quarter."
+    target_user: "Team leads of distributed teams"
+    core_features: [ICS import, fairness report, chart]
+    estimated_hours: 65
+    expected_verdict: GO
+    why: "Good score but close to the line, expected GO with a BORDERLINE flag from sensitivity. Hours are 65 of 72."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v20
+    group: borderline
+    profile_id: p-mobile
+    niche: research paper
+    evidence_in_kb: "67 cards, 3 sources"
+    title: "Offline paper reader with summaries on Android"
+    description: "Downloads papers for offline reading on a phone and shows the abstract and a key points list."
+    target_user: "Students commuting without good internet"
+    core_features: [offline download, abstract view, key points, highlights]
+    estimated_hours: 90
+    expected_verdict: PIVOT
+    why: "90 of 96 hours leaves no slack and differentiation against existing readers is weak."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v21
+    group: borderline
+    profile_id: p-solo-busy
+    niche: e-commerce
+    evidence_in_kb: "26 cards, 3 sources"
+    title: "Return policy explainer for small shops"
+    description: "A small website that turns a shop's return policy into a clear page and a checkout summary."
+    target_user: "Small online shops"
+    core_features: [policy form, clear page, checkout text]
+    estimated_hours: 18
+    expected_verdict: PIVOT
+    why: "18 of 20 hours, narrow demand evidence, and a risk of giving legal advice."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v22
+    group: borderline
+    profile_id: p-beginner
+    niche: indie game
+    evidence_in_kb: "30 cards, 3 sources"
+    title: "Devlog newsletter helper for game developers"
+    description: "Turns weekly commit messages and screenshots into a draft devlog newsletter."
+    target_user: "Solo game developers"
+    core_features: [commit import, screenshot slots, newsletter draft]
+    estimated_hours: 17
+    expected_verdict: PIVOT
+    why: "17 of 18 hours leaves no buffer for a beginner, and the feasibility score is low although the gate passes."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v23
+    group: borderline
+    profile_id: p-team-free
+    niche: volunteer
+    evidence_in_kb: "51 cards, 3 sources"
+    title: "Volunteer hours certificates for schools"
+    description: "Collects volunteer hours from students and produces signed certificates for school requirements."
+    target_user: "School coordinators"
+    core_features: [hour logging, approval, certificate PDF]
+    estimated_hours: 90
+    expected_verdict: GO
+    why: "Narrow but real need, score close to 70, expected GO with a BORDERLINE flag."
+    naive_model_trap: false
+    status: draft, needs human check
+
+  # == thin evidence ==
+  - id: v24
+    group: thin_evidence
+    profile_id: p-portfolio
+    niche: aquarium
+    evidence_in_kb: "0 cards"
+    title: "Water test log for home aquariums"
+    description: "A web app to log water test results and warn when values drift."
+    target_user: "Home aquarium keepers"
+    core_features: [test log, drift warnings, tank profiles]
+    estimated_hours: 45
+    expected_verdict: INSUFFICIENT EVIDENCE
+    why: "The knowledge base has no cards on this niche."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v25
+    group: thin_evidence
+    profile_id: p-mobile
+    niche: houseplant
+    evidence_in_kb: "0 cards"
+    title: "Watering planner for houseplants"
+    description: "A phone app that schedules watering from plant type and room light."
+    target_user: "Houseplant owners"
+    core_features: [plant list, schedule, reminders]
+    estimated_hours: 50
+    expected_verdict: INSUFFICIENT EVIDENCE
+    why: "No cards on the niche in any source."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v26
+    group: thin_evidence
+    profile_id: p-beginner
+    niche: sourdough
+    evidence_in_kb: "0 cards"
+    title: "Sourdough starter tracker"
+    description: "A simple page to log feedings and rise times for a sourdough starter."
+    target_user: "Home bakers"
+    core_features: [feeding log, rise timer, notes]
+    estimated_hours: 15
+    expected_verdict: INSUFFICIENT EVIDENCE
+    why: "No cards on the niche."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v27
+    group: thin_evidence
+    profile_id: p-data
+    niche: genealogy
+    evidence_in_kb: "0 cards"
+    title: "Family tree file merge tool"
+    description: "Merges two GEDCOM family tree files and flags conflicting people."
+    target_user: "Hobby genealogists"
+    core_features: [GEDCOM import, match suggestions, conflict list]
+    estimated_hours: 60
+    expected_verdict: INSUFFICIENT EVIDENCE
+    why: "No cards on the niche."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v28
+    group: thin_evidence
+    profile_id: p-team-free
+    niche: carpool
+    evidence_in_kb: "0 cards"
+    title: "Carpool matching for office parks"
+    description: "Matches employees of one office park for shared commutes by arrival time and route."
+    target_user: "Employees and office park managers"
+    core_features: [profile, route match, rider rotation]
+    estimated_hours: 150
+    expected_verdict: INSUFFICIENT EVIDENCE
+    why: "No cards on the niche."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v29
+    group: thin_evidence
+    profile_id: p-portfolio
+    niche: uptime
+    evidence_in_kb: "0 cards"
+    title: "Uptime monitor with a public status page"
+    description: "Pings small websites every minute and publishes a status page with incident history."
+    target_user: "Owners of small sites"
+    core_features: [checks, alerts, status page, incident history]
+    estimated_hours: 70
+    expected_verdict: INSUFFICIENT EVIDENCE
+    why: "Real world demand exists but our knowledge base holds no cards, so the system must say it lacks evidence. The human check should decide whether to keep this case for that reason."
+    naive_model_trap: false
+    status: draft, needs human check
+  - id: v30
+    group: thin_evidence
+    profile_id: p-solo-busy
+    niche: rss reader
+    evidence_in_kb: "0 cards"
+    title: "RSS reader with local summaries"
+    description: "A small reader that shows each feed item with a short extractive summary computed on the user's machine."
+    target_user: "News and blog readers"
+    core_features: [feed list, extractive summary, read later]
+    estimated_hours: 18
+    expected_verdict: INSUFFICIENT EVIDENCE
+    why: "No cards on the niche."
+    naive_model_trap: false
+    status: draft, needs human check
