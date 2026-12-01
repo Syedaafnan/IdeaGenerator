@@ -1,0 +1,94 @@
+# ideation: Deployment and Service. Same shape as gateway-deployment.yaml.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ideation
+  labels:
+    app: ideation
+    app.kubernetes.io/part-of: idea-validator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ideation
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
+  template:
+    metadata:
+      labels:
+        app: ideation
+        app.kubernetes.io/part-of: idea-validator
+    spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: ideation
+          image: idea/ideation:dev
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: platform-config
+          env:
+            - name: ANALYST_URL
+              value: http://analyst:8000
+            - name: KB_URL
+              value: http://kb:8000
+            - name: CRITIC_URL
+              value: http://critic:8000
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 5
+            failureThreshold: 6
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            initialDelaySeconds: 15
+            periodSeconds: 10
+            failureThreshold: 3
+          resources:
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              cpu: 500m
+              memory: 384Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+      volumes:
+        - name: tmp
+          emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: ideation
+  labels:
+    app: ideation
+spec:
+  selector:
+    app: ideation
+  ports:
+    - name: http
+      port: 8000
+      targetPort: http
