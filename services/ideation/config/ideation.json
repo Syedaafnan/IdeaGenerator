@@ -1,0 +1,13 @@
+{
+  "version": "ideation-config@v1",
+  "max_rounds": 3,
+  "max_gaps": 3,
+  "ideas_per_gap": 3,
+  "base_hours": 20,
+  "hours_per_feature": 25,
+  "max_features": 4,
+  "defeat_competitors": 2,
+  "competitor_overlap": 0.5,
+  "search_k": 12,
+  "min_keyword_len": 4
+}
