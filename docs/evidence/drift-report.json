@@ -1,0 +1,120 @@
+{
+ "baseline": {
+  "demand": {
+   "4": 33,
+   "3": 29,
+   "0": 1
+  },
+  "competition": {
+   "4": 48,
+   "2": 10,
+   "3": 4,
+   "5": 1
+  },
+  "differentiation": {
+   "4": 46,
+   "2": 11,
+   "3": 5,
+   "5": 1
+  },
+  "feasibility": {
+   "1": 31,
+   "2": 24,
+   "3": 6,
+   "4": 1,
+   "0": 1
+  },
+  "risk": {
+   "4": 57,
+   "3": 3,
+   "2": 3
+  },
+  "learning": {
+   "2": 54,
+   "3": 7,
+   "4": 2
+  }
+ },
+ "current": {
+  "demand": {
+   "4": 27,
+   "2": 2,
+   "3": 2
+  },
+  "competition": {
+   "4": 30,
+   "2": 3
+  },
+  "differentiation": {
+   "4": 26,
+   "2": 7
+  },
+  "feasibility": {
+   "2": 25,
+   "3": 6,
+   "1": 2
+  },
+  "learning": {
+   "3": 6,
+   "2": 27
+  },
+  "risk": {
+   "4": 31,
+   "2": 1
+  }
+ },
+ "report": {
+  "overall": "major",
+  "dimensions": [
+   {
+    "dimension": "demand",
+    "psi": 1.4509,
+    "level": "major",
+    "biggest_shift": "3",
+    "baseline_total": 63,
+    "current_total": 31
+   },
+   {
+    "dimension": "competition",
+    "psi": 0.5528,
+    "level": "major",
+    "biggest_shift": "3",
+    "baseline_total": 63,
+    "current_total": 33
+   },
+   {
+    "dimension": "differentiation",
+    "psi": 0.6208,
+    "level": "major",
+    "biggest_shift": "3",
+    "baseline_total": 63,
+    "current_total": 33
+   },
+   {
+    "dimension": "feasibility",
+    "psi": 1.3783,
+    "level": "major",
+    "biggest_shift": "1",
+    "baseline_total": 63,
+    "current_total": 33
+   },
+   {
+    "dimension": "risk",
+    "psi": 0.3043,
+    "level": "major",
+    "biggest_shift": "3",
+    "baseline_total": 63,
+    "current_total": 32
+   },
+   {
+    "dimension": "learning",
+    "psi": 0.2189,
+    "level": "moderate",
+    "biggest_shift": "4",
+    "baseline_total": 63,
+    "current_total": 33
+   }
+  ],
+  "missing_in_current": []
+ }
+}

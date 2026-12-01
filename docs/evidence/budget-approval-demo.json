@@ -1,0 +1,82 @@
+{
+ "submit": {
+  "run_id": "run-08ed8a9723-5def027346ec",
+  "status": "running",
+  "state": "created"
+ },
+ "after_submit": {
+  "state": "awaiting_approval",
+  "result": {
+   "needs_approval": true,
+   "message": "This step would cost about $0.07 and take the run to $0.07, $0.02 over the $0.05 budget. Approve to continue."
+  },
+  "steps": [
+   [
+    "input_rail",
+    "ok",
+    "No problem found."
+   ],
+   [
+    "cache_lookup",
+    "ok",
+    "cache miss"
+   ],
+   [
+    "budget",
+    "waiting",
+    "This step would cost about $0.07 and take the run to $0.07, $0.02 over the $0.05 budget. Approve to continue."
+   ]
+  ]
+ },
+ "after_approval": {
+  "state": "done",
+  "verdict": "PIVOT",
+  "steps": [
+   [
+    "input_rail",
+    "ok",
+    "No problem found."
+   ],
+   [
+    "cache_lookup",
+    "ok",
+    "cache miss"
+   ],
+   [
+    "budget",
+    "waiting",
+    "This step would cost about $0.07 and take the run to $0.07, $0.02 over the $0.05 budget. Approve to continue."
+   ],
+   [
+    "budget",
+    "ok",
+    "Approved by the user: $0.02 over the budget of $0.05."
+   ],
+   [
+    "validators",
+    "ok",
+    "6 scores"
+   ],
+   [
+    "evidence_guard",
+    "ok",
+    "11 screened, 0 blocked"
+   ],
+   [
+    "claim_check",
+    "ok",
+    "6 checked, 6 unsupported"
+   ],
+   [
+    "verdict",
+    "ok",
+    "PIVOT"
+   ],
+   [
+    "cache_store",
+    "ok",
+    "stored"
+   ]
+  ]
+ }
+}

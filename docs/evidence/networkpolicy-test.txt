@@ -1,0 +1,35 @@
+## 1 non-tools pod to internet (expected: timeout)
+wget: download timed out
+pod "np1" deleted from idea-validator namespace
+pod idea-validator/np1 terminated (Error)
+exit=0
+
+## 2 app=tools pod to internet (expected: HTML)
+wget: note: TLS certificate validation not implemented
+<!doctype html><html lang=en><head><meta charset=utf-8><link rel=icon href=data:,><meta name=viewport content="width=device-width,initial-scale=1"><title>Exampl
+pod "np2" deleted from idea-validator namespace
+exit=0
+
+## 3 app=tools pod to private range (expected: timeout)
+wget: download timed out
+pod "np3" deleted from idea-validator namespace
+pod idea-validator/np3 terminated (Error)
+exit=0
+
+## 5 app=scouts pod to internet (expected: timeout)
+wget: download timed out
+pod "np5" deleted from idea-validator namespace
+pod idea-validator/np5 terminated (Error)
+exit=0
+
+## 4 gateway pod reaches profile (expected: 200)
+200
+
+## 6 pod in another namespace to a service (expected: timeout)
+wget: download timed out
+pod "np6" deleted from default namespace
+pod default/np6 terminated (Error)
+
+## 7 outside namespace to the gateway (expected: 200 body)
+{"status":"ok"}pod "np7" deleted from default namespace
+
