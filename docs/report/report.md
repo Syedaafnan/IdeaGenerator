@@ -2,7 +2,7 @@
 
 CS4032 semester project. Group of 2. Syeda Afnan (24i3089) and Arooj Abrar (24i3170).
 
-Length budget: 10 pages exported to PDF, screenshots not counted. Sections marked TODO (Syeda Afnan) are for Syeda Afnan's modules. Everything else is written from Arooj Abrar's modules and must be checked against the final numbers before export. Numbers marked DRAFT are not final.
+Length budget: at most 10 pages as PDF, screenshots not counted. Numbers marked DRAFT come from labels that were not checked by hand (training labels, expected verdicts of the validation set, retrieval relevance labels).
 
 ## 1. Summary and changes from the given architecture
 
