@@ -1,0 +1,51 @@
+# Hand-written retrieval queries (M6). Labels are added by hand in retrieval_labels.yaml.
+# Mix of keyword style, natural language, and vague queries on purpose.
+queries:
+  - id: q01
+    text: freelancers who struggle to get paid on time
+  - id: q02
+    text: tool to plan weekly meals and grocery shopping
+  - id: q03
+    text: app that helps me learn a new language with spaced repetition
+  - id: q04
+    text: how do small businesses keep track of stock levels
+  - id: q05
+    text: reminder system for elderly parents taking medicine
+  - id: q06
+    text: managing time zones across a remote team
+  - id: q07
+    text: keeping a daily habit streak
+  - id: q08
+    text: students taking better notes in lectures
+  - id: q09
+    text: tracking job applications and follow ups
+  - id: q10
+    text: budgeting app for students with irregular income
+  - id: q11
+    text: automating customer support replies
+  - id: q12
+    text: making a website accessible for screen reader users
+  - id: q13
+    text: privacy friendly alternative to Google Analytics
+  - id: q14
+    text: sharing household chores fairly between roommates
+  - id: q15
+    text: scheduling social media posts in advance
+  - id: q16
+    text: onboarding new developers to a large codebase
+  - id: q17
+    text: generating invoices for a one person business
+  - id: q18
+    text: finding volunteers for a local event
+  - id: q19
+    text: creating and selling an online course
+  - id: q20
+    text: summarizing research papers quickly
+  - id: q21
+    text: reducing email overload and inbox clutter
+  - id: q22
+    text: storing passwords safely for a family
+  - id: q23
+    text: marketing an indie game with no budget
+  - id: q24
+    text: documenting a REST API automatically
