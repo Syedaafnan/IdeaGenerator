@@ -1,0 +1,3782 @@
+pool:
+- id: q01
+  text: freelancers who struggle to get paid on time
+  candidates:
+  - card_id: hackernews:24972066
+    title: 'Ask HN: Consultants and freelancers, how do you handle invoicing?'
+    snippet: 'Ask HN: Consultants and freelancers, how do you handle invoicing?
+
+      I''m a relatively new freelancer, and I haven''t found a great way invoice clients.
+      My current strategy depends on the client -- some pe'
+  - card_id: hackernews:19924901
+    title: 'Ask HN: How to charge on first freelance gig'
+    snippet: 'Ask HN: How to charge on first freelance gig
+
+      tldr; I''ve read lots of things about freelancing and how much to charge but
+      all I can think of are excuses for why this circumstance is different.
+
+      I''m thin'
+  - card_id: hackernews:28558021
+    title: 'Show HN: A freelancer invoicing app that includes tracking time/tasks'
+    snippet: 'Show HN: A freelancer invoicing app that includes tracking time/tasks'
+  - card_id: hackernews:1810686
+    title: 7 Online Tools To Create Invoices for Freelancers & Small Businesses
+    snippet: '7 Online Tools To Create Invoices for Freelancers & Small Businesses
+
+      One way for you to ensure that you are working efficiently and productively
+      is if you are billing your clients on time and with eas'
+  - card_id: hackernews:11217183
+    title: 'Ask HN: Freelancers, what do you use to for time management and invoicing?'
+    snippet: 'Ask HN: Freelancers, what do you use to for time management and invoicing?
+
+      I''m doing more and more freelance work and need a better way of invoicing with
+      time tracking + expenses. One that takes an on'
+  - card_id: hackernews:44381839
+    title: 'Show HN: Delfyn, AI Agent to help businesses get paid faster'
+    snippet: 'Show HN: Delfyn, AI Agent to help businesses get paid faster
+
+      Hi HN,
+
+      I''m Junior, founder of Delfyn, and I’ve been building an AI-powered agent that
+      helps finance teams get paid on time. If you''ve ever '
+  - card_id: hackernews:47149560
+    title: 'Show HN: The gap between tracking time and getting paid is frustratingly
+      manual'
+    snippet: 'Show HN: The gap between tracking time and getting paid is frustratingly
+      manual
+
+      I''ve freelanced for 15 years. Every month it''s the same routine: check my
+      time tracker, open Xero, manually create an in'
+  - card_id: hackernews:45707920
+    title: 'Show HN: I Simplified Time Tracking and Invoicing for Freelancer with
+      FacturMe'
+    snippet: 'Show HN: I Simplified Time Tracking and Invoicing for Freelancer with
+      FacturMe
+
+      I''m building this because, as a freelancer myself, I find it hard to manage
+      client billing and track hours manually. Most'
+  - card_id: hackernews:45537969
+    title: Tired of chasing clients for late payments
+    snippet: 'Tired of chasing clients for late payments
+
+      Each month there is at least one client who does not pay my invoice.
+
+      I absolutely despise sending follow up reminders it feels needy, awkward, and
+      just a ref'
+  - card_id: hackernews:404344
+    title: 'Ask HN: How do you invoice - especially you freelancers out there?'
+    snippet: 'Ask HN: How do you invoice - especially you freelancers out there?
+
+      Hi guys, I''m a relatively young bloke who does some freelance web development
+      around my university and part-time job. This mainly mea'
+  - card_id: stackexchange:74829960
+    title: How to handle timezone per user in web application using Quarkus or Spring
+      Boot?
+    snippet: 'How to handle timezone per user in web application using Quarkus or
+      Spring Boot?
+
+      I try to add support for time zones to the web application. User''s time zone
+      will be used to display time and for calcu'
+  - card_id: stackexchange:5400530
+    title: Validation failed for one or more entities while saving changes to SQL
+      Server Database using Entity Framework
+    snippet: 'Validation failed for one or more entities while saving changes to SQL
+      Server Database using Entity Framework
+
+      I want to save my Edit to Database and I am using Entity FrameWork Code-First
+      in ASP.NET M'
+  - card_id: stackexchange:9543580
+    title: JavaScript, time zones, and daylight savings time
+    snippet: 'JavaScript, time zones, and daylight savings time
+
+      Welcome to this week''s episode of Yet Another Time Zone Question:
+
+
+      I''ve done a fair bit of reading on SO, tried to manipulate moment.js and date.js
+      in'
+  - card_id: stackexchange:13885661
+    title: What am I missing in this algorithm to find a TimeOfDay between two TimeSpans
+      that may span separate days?
+    snippet: 'What am I missing in this algorithm to find a TimeOfDay between two
+      TimeSpans that may span separate days?
+
+      I have a List<T> of available times within a 24 hour day, and two TimeSpans,
+      minTime and maxT'
+  - card_id: stackexchange:24174897
+    title: cannot do asqueryable on mongodb collection
+    snippet: 'cannot do asqueryable on mongodb collection
+
+      I got two models, a User and a Team as below:
+
+
+      [BsonRepresentation(BsonType.ObjectId)]
+
+      public ObjectId _id { get; set; }
+
+      [Display(Name = "Password:")]
+
+      publi'
+  - card_id: stackexchange:74135650
+    title: Calculating the min and max timing for going to bed
+    snippet: 'Calculating the min and max timing for going to bed
+
+      I am a novice in using python and pandas so please pardon my ignorance.
+
+
+      I am tracking my sleep habits using a watch to see what time I usually go t'
+  - card_id: stackexchange:15451305
+    title: Android time zone and DST issue
+    snippet: 'Android time zone and DST issue
+
+      I have an application which uses a schedule. The user picks what time the schedule
+      should start/end, and I display that start/end time back to the user. Problem
+      is, the'
+  - card_id: stackexchange:19421616
+    title: 'AlarmManager: how to schedule a daily alarm and deal with time changes'
+    snippet: 'AlarmManager: how to schedule a daily alarm and deal with time changes
+
+      I need to set up an alarm daily at a given hour. I''m programming the alarm
+      using AlarmManager.RTC_WAKEUP, so it uses the system t'
+  - card_id: stackexchange:30357798
+    title: Building an appointment booking system in Rails
+    snippet: 'Building an appointment booking system in Rails
+
+      I am looking to build an appointment booking app with the following characteristics:
+
+      - Users can be service providers or buyers
+
+      - Service providers set '
+  - card_id: stackexchange:48801426
+    title: Create objects based on date and time
+    snippet: 'Create objects based on date and time
+
+      I have an Event model, and each event will have different shows.
+
+
+      class Event(models.Model):
+
+      title = models.CharField(max_length=200)
+
+
+      class Show(models.Model):
+
+      e'
+  - card_id: hackernews:47102030
+    title: 'Show HN: Uaryn – Smart invoicing that learns when your clients pay'
+    snippet: 'Show HN: Uaryn – Smart invoicing that learns when your clients pay
+
+      Hey HN,
+
+      I built Uaryn because I was tired of chasing clients for payment. As a freelancer,
+      I spent more time writing "friendly remind'
+  - card_id: hackernews:46986477
+    title: 'Show HN: Tymr – simple time tracking and invoicing for freelancers'
+    snippet: 'Show HN: Tymr – simple time tracking and invoicing for freelancers
+
+      I freelance part-time and wanted a very simple flow: start timer, stop timer,
+      generate invoice.
+
+      Most tools I tried felt team-oriented'
+- id: q02
+  text: tool to plan weekly meals and grocery shopping
+  candidates:
+  - card_id: hackernews:42432520
+    title: AI Powered Meal Planning and Grocery Shopper
+    snippet: AI Powered Meal Planning and Grocery Shopper
+  - card_id: hackernews:44881701
+    title: 'Show HN: Tool I made for planning meals using produce that is in season
+      near you'
+    snippet: 'Show HN: Tool I made for planning meals using produce that is in season
+      near you'
+  - card_id: hackernews:40055067
+    title: I built a free app to make meal planning easier
+    snippet: I built a free app to make meal planning easier
+  - card_id: hackernews:32316604
+    title: 'Ask HN: Meal Planning App?'
+    snippet: 'Ask HN: Meal Planning App?
+
+      How do you plan meals / food shopping?
+
+      I want to have a list of recipes which I rotate round every 4-6 weeks, which
+      then creates a shopping list each week, minus any ingredi'
+  - card_id: hackernews:21643498
+    title: Calorie Counting × Meal Planning
+    snippet: Calorie Counting × Meal Planning
+  - card_id: hackernews:45724229
+    title: 'Show HN: Meals You Love – AI-powered meal planning and grocery shopping'
+    snippet: 'Show HN: Meals You Love – AI-powered meal planning and grocery shopping
+
+      Meals You Love is a meal planning app that creates weekly meal plans tailored
+      to your tastes and dietary preferences. It integra'
+  - card_id: hackernews:40144711
+    title: 'Show HN: I made an app to make meal planning easy'
+    snippet: 'Show HN: I made an app to make meal planning easy
+
+      My free to use app lets you schedule your favorite recipes with a few clicks'
+  - card_id: hackernews:31013169
+    title: Swedish mealplanning and shoppinglist generator – Reciprepp
+    snippet: Swedish mealplanning and shoppinglist generator – Reciprepp
+  - card_id: hackernews:34237870
+    title: 'Win the Week: Creating a homegrown habit tracking solution'
+    snippet: 'Win the Week: Creating a homegrown habit tracking solution'
+  - card_id: hackernews:42197695
+    title: 'Kingcoo: Simplify Meal Planning and Cooking with Personalized Recipes'
+    snippet: 'Kingcoo: Simplify Meal Planning and Cooking with Personalized Recipes'
+  - card_id: stackexchange:35560641
+    title: Database table design for a customized scenario
+    snippet: 'Database table design for a customized scenario
+
+      I am trying to design a database that will store one (or more) meal plans for
+      different people. There are 2 different scenarios in this question.
+
+
+      First'
+  - card_id: hackernews:42480173
+    title: 'Show HN: PennyMeal – AI-Powered Meal Planner with Real-Time Grocery Prices'
+    snippet: 'Show HN: PennyMeal – AI-Powered Meal Planner with Real-Time Grocery
+      Prices
+
+      Hey HN! I’ve been working on PennyMeal, an AI-driven meal planner that tackles
+      two big hassles: sticking to specific nutritio'
+  - card_id: stackexchange:70850830
+    title: How to approach this Dynamic Programming Meal Plan Problem?
+    snippet: 'How to approach this Dynamic Programming Meal Plan Problem?
+
+      I came across this problem in a practice interview. I don''t want a direct answer,
+      just some help with the intuition of the problem, both you'
+  - card_id: stackexchange:79779707
+    title: 'CrewAI Hierarchical Process: Can manager agents have tools?'
+    snippet: 'CrewAI Hierarchical Process: Can manager agents have tools?
+
+      I''m working with CrewAI version 0.201.1 and trying to implement a hierarchical
+      travel planning process with a manager agent that has tools, '
+  - card_id: hackernews:29392454
+    title: 'Launch HN: Kitchenful (YC S21) – Weekly recipes with integrated shopping'
+    snippet: 'Launch HN: Kitchenful (YC S21) – Weekly recipes with integrated shopping
+
+      Hi HN, I’m Christian and here together with my co-founder Christian (no typo!),
+      we are the founders of Kitchenful (https://www.'
+  - card_id: hackernews:46922729
+    title: 'Show HN: I Hacked My Family''s Meal Planning with an App'
+    snippet: 'Show HN: I Hacked My Family''s Meal Planning with an App
+
+      Me and my wife have been meal planning for the last 5 years. We used google
+      keep. It was working for us, but during the years we needed to strea'
+  - card_id: hackernews:40493614
+    title: 'Show HN: Meal planning – without the mental load'
+    snippet: 'Show HN: Meal planning – without the mental load
+
+      TLDR; I applied the concept of "don''t make me think" to the task of selecting
+      meals, and assembling the shopping list for your grocery run.
+
+      The basic i'
+  - card_id: hackernews:40074322
+    title: 'Show HN: AI Powered Meal Planning App'
+    snippet: 'Show HN: AI Powered Meal Planning App
+
+      Hi HN!
+
+      I''ve been teaching myself to code for the last year or so and am pleased to
+      launch my first (small) product into the world.
+
+      Mealll uses the Anthropic API t'
+  - card_id: stackexchange:31859353
+    title: Counting values of select inputs in ReactJS
+    snippet: 'Counting values of select inputs in ReactJS
+
+      I''m having trouble figuring out/conceptualizing how to create a component in
+      ReactJS. I threw together a little example where I have a top component of a
+      me'
+  - card_id: hackernews:43820687
+    title: 'Show HN: I built a meal planning app for busy parents'
+    snippet: 'Show HN: I built a meal planning app for busy parents
+
+      Hi all,
+
+      I’m a parent and meal planning for my kids always felt overwhelming. I built
+      a web app that would let me create profiles for my children, '
+  - card_id: hackernews:12038072
+    title: Is there a company that sells meal planning?
+    snippet: 'Is there a company that sells meal planning?
+
+      I''m spending so much $ on Munchery, because I am not good at planning my shopping
+      / cooking / eating. I have a small repertoire of cooking recipes, I don''t'
+  - card_id: hackernews:38783731
+    title: 'Show HN: Meal planning app I built after losing 50kg myself in 2022'
+    snippet: 'Show HN: Meal planning app I built after losing 50kg myself in 2022
+
+      1500cals is a calorie and excercise tracking tool that I built after losing
+      50kg myself in 2022 through simply watching what I ate a'
+  - card_id: hackernews:35513800
+    title: 'Show HN: MealPractice – Meal planning with GPT 3.5 generated recipes'
+    snippet: 'Show HN: MealPractice – Meal planning with GPT 3.5 generated recipes
+
+      Hi, I''m Ben Bjurstrom and I''ve been hacking away on a meal planning site called
+      MealPractice for the last couple years. The main go'
+  - card_id: hackernews:3992152
+    title: Meal Planning Tool Food on the Table Reaches 1 Million Users
+    snippet: Meal Planning Tool Food on the Table Reaches 1 Million Users
+- id: q03
+  text: app that helps me learn a new language with spaced repetition
+  candidates:
+  - card_id: hackernews:27420959
+    title: Language learning with Netflix
+    snippet: Language learning with Netflix
+  - card_id: hackernews:22031644
+    title: Language Learning with Netflix extension
+    snippet: Language Learning with Netflix extension
+  - card_id: hackernews:47341970
+    title: 'Show HN: Free audiobooks with synchronized text for language learning'
+    snippet: 'Show HN: Free audiobooks with synchronized text for language learning'
+  - card_id: hackernews:15508003
+    title: My Journey to a Better Language Learning System
+    snippet: My Journey to a Better Language Learning System
+  - card_id: hackernews:7450519
+    title: Readlang – My Bootstrapped Language Learning Web-App
+    snippet: Readlang – My Bootstrapped Language Learning Web-App
+  - card_id: hackernews:15264989
+    title: 'Show HN: Better Bilingual Texts for Language Learning'
+    snippet: 'Show HN: Better Bilingual Texts for Language Learning'
+  - card_id: hackernews:16488241
+    title: Language Learning for the Dispassionate
+    snippet: Language Learning for the Dispassionate
+  - card_id: hackernews:10327975
+    title: 'The chunking express: another approach to foreign-language learning'
+    snippet: 'The chunking express: another approach to foreign-language learning'
+  - card_id: hackernews:14183612
+    title: 'Show HN: Language Learning with Music and Lyrics'
+    snippet: 'Show HN: Language Learning with Music and Lyrics'
+  - card_id: hackernews:34142852
+    title: 'LibreLingo: A community-owned language-learning platform'
+    snippet: 'LibreLingo: A community-owned language-learning platform'
+  - card_id: stackexchange:12333252
+    title: App rejection clarification - HELP on what the actual issue is?
+    snippet: 'App rejection clarification - HELP on what the actual issue is?
+
+      I submitted my fantasy football app for the first time and got rejected for
+      the following reason,
+
+
+      "12.3: Apps that are simply web clipp'
+  - card_id: stackexchange:60423291
+    title: Metadata reverted and I don’t understand why
+    snippet: 'Metadata reverted and I don’t understand why
+
+      It’s the fifth time that’s I send it to review and I get all time only this
+      massage... and I don’t understand this. Any one can helping me..? A German deve'
+  - card_id: hackernews:32558363
+    title: Looking for a co-founder to change language learning forever
+    snippet: 'Looking for a co-founder to change language learning forever
+
+      I’m throwing this out because I’ve gone as far as I can as a solo founder without
+      holding myself back. (More info about me in my profile.)
+
+      '
+  - card_id: stackexchange:39825634
+    title: How override ASP.NET Core Identity's password policy
+    snippet: 'How override ASP.NET Core Identity''s password policy
+
+      By default, ASP.NET Core Identity''s password policy require at least one special
+      character, one uppercase letter, one number, ...
+
+
+      How can I change'
+  - card_id: stackexchange:53106409
+    title: App rejected because of screenshot, what should I do now?
+    snippet: 'App rejected because of screenshot, what should I do now?
+
+      I''ve always used my app''s onboarding pages for screenshots for the previous
+      versions and nothing was wrong. But this time apple rejected it an'
+  - card_id: stackexchange:78163859
+    title: 'ITMS-91053: Missing API declaration - Privacy'
+    snippet: 'ITMS-91053: Missing API declaration - Privacy
+
+      Why am I all of a sudden getting this on successful builds with Apple?
+
+
+      Although submission for App Store review was successful, you may want to correct
+      t'
+  - card_id: hackernews:47260470
+    title: 'Show HN: I built a daily affirmation iOS app solo — what AI actually helped
+      with'
+    snippet: 'Show HN: I built a daily affirmation iOS app solo — what AI actually
+      helped with
+
+      React Native + Expo. No backend. 1–2 hours/day on weekday evenings.
+
+      App: https://apps.apple.com/app/id6758666723
+
+      ## Why'
+  - card_id: stackexchange:22873
+    title: Language Books/Tutorials for popular languages
+    snippet: 'Language Books/Tutorials for popular languages
+
+      It wasn''t that long ago that I was a beginning coder, trying to find good books/tutorials
+      on languages I wanted to learn. Even still, there are times I n'
+  - card_id: stackexchange:45145680
+    title: iOS iBeacon / Bluetooth connectivity when app is dead and gone
+    snippet: 'iOS iBeacon / Bluetooth connectivity when app is dead and gone
+
+      What I need:
+
+
+      A predictable, solid and reliable way of launching iBeacon delegate methods
+      such as didDetermineState, didRangeBeacons, did'
+  - card_id: stackexchange:26500461
+    title: How to access ArrayList from another class
+    snippet: 'How to access ArrayList from another class
+
+      OK i have multiple Java files but only looking at 2 at the moment and i am doing
+      a GUI program.
+
+      I have an arraylist of Landlords in one file with a getLandlo'
+  - card_id: hackernews:41425734
+    title: Show HN:AceVocab - Learn and master the vocabulary featured in the GRE/GMAT
+    snippet: 'Show HN:AceVocab - Learn and master the vocabulary featured in the GRE/GMAT
+
+      Hi HN,
+
+      I''ve created AceVocab, a website designed to help you learn and master the
+      vocabulary featured in the GRE/GMAT exams '
+  - card_id: github:issue:4122482493
+    title: '[DMP 2026]: Building Multilingual Voice Agents to Improve Learning Engagement
+      in Government School Systems'
+    snippet: '[DMP 2026]: Building Multilingual Voice Agents to Improve Learning Engagement
+      in Government School Systems
+
+      ### Ticket Contents
+
+
+      ## Description
+
+      Student drop-off after onboarding is one of the biggest c'
+  - card_id: hackernews:42966942
+    title: 'Show HN: Ricotta – Language Learning to Replace Anki'
+    snippet: 'Show HN: Ricotta – Language Learning to Replace Anki
+
+      I’ve been tinkering with Ricotta for about a year now and I''m happy to announce
+      it’s ready to for others to use officially. Largely the time has be'
+  - card_id: hackernews:42906638
+    title: 'Show HN: Language Learning from YouTube content'
+    snippet: 'Show HN: Language Learning from YouTube content
+
+      Hi!
+
+      I''m living as an expat in France and I had a hard time following the news.
+      So
+
+      I''ve been working on Fluentsubs that turns YouTube content into a lang'
+  - card_id: hackernews:18282075
+    title: 'Ask HN: What are best resources to learn new programming language as senior
+      dev?'
+    snippet: 'Ask HN: What are best resources to learn new programming language as
+      senior dev?
+
+      I am developer with about 10 years of experience in PHP and Linux server administration
+      (basically managing and creatin'
+  - card_id: hackernews:14411658
+    title: 'Ask HN: What''s the Best Language for Learning Core Programming Concepts?'
+    snippet: 'Ask HN: What''s the Best Language for Learning Core Programming Concepts?
+
+      I''ve been a hobbyist programmer for about five or so years now. Since then
+      I''ve dabbled in all sorts of stuff and remain an ete'
+- id: q04
+  text: how do small businesses keep track of stock levels
+  candidates:
+  - card_id: stackexchange:72346053
+    title: 'Google sheet and Appsheet Inventory App: Logic for Logging in remaining
+      stock instead of recording one item sold at a time. App to determine sales'
+    snippet: 'Google sheet and Appsheet Inventory App: Logic for Logging in remaining
+      stock instead of recording one item sold at a time. App to determine sales
+
+      I need to develop logic for an Inventory Management a'
+  - card_id: hackernews:13925327
+    title: Free Inventory Management for small business
+    snippet: Free Inventory Management for small business
+  - card_id: hackernews:22405980
+    title: 'Shopyo: An Open Flask-Based Inventory Management Solution for Small Businesses'
+    snippet: 'Shopyo: An Open Flask-Based Inventory Management Solution for Small
+      Businesses'
+  - card_id: hackernews:9599058
+    title: 'Show HN: Inventory system for small business'
+    snippet: 'Show HN: Inventory system for small business'
+  - card_id: hackernews:47721603
+    title: 'Show HN: Kitted: Local inventory and production management for small businesses'
+    snippet: 'Show HN: Kitted: Local inventory and production management for small
+      businesses
+
+      I started building this for my dad to help track stock for his small manufacturing
+      business, including reorder levels an'
+  - card_id: hackernews:13864295
+    title: 'Ask HN: How do you track your finances at a fledgling startup?'
+    snippet: 'Ask HN: How do you track your finances at a fledgling startup?
+
+      Anyone mind sharing their workflow for managing their personal and small business
+      finances (and keeping the two separate)? Do you just tr'
+  - card_id: hackernews:18038686
+    title: 'Ask HN: How do you track and manage your (personal) investments?'
+    snippet: 'Ask HN: How do you track and manage your (personal) investments?
+
+      With the launch of services like Robinhood, access to investment in the public
+      markets has never been easier. If you are currently inve'
+  - card_id: hackernews:36869260
+    title: 'Ask HN: Inventory Management Software Stack for Small Businesses?'
+    snippet: 'Ask HN: Inventory Management Software Stack for Small Businesses?
+
+      I apologize if this isn''t the typical question here, but I figure at least
+      some people on here have side hustles or are aware of compa'
+  - card_id: hackernews:21742685
+    title: The Only Solution You Need for Small Business Inventory Management
+    snippet: The Only Solution You Need for Small Business Inventory Management
+  - card_id: hackernews:2767193
+    title: Smarter way to track your Time and Expenses
+    snippet: Smarter way to track your Time and Expenses
+  - card_id: stackexchange:29134606
+    title: How to restart level if user checkoffs 3 missed days?
+    snippet: 'How to restart level if user checkoffs 3 missed days?
+
+      I''m creating an app where Users track their positive habits.
+
+
+      To make tracking positive habits more fun I broke it down into levels, specifically '
+  - card_id: hackernews:37819690
+    title: 'Transforming Workflows: How AI Is Streamlining Your Workflow or Business'
+    snippet: 'Transforming Workflows: How AI Is Streamlining Your Workflow or Business
+
+      AI tools and applications have become an indispensable part of organizations,
+      helping them to improve their workflows and busin'
+  - card_id: hackernews:752707
+    title: 'Ask HN: How would you manage an existing software team?'
+    snippet: 'Ask HN: How would you manage an existing software team?
+
+      I''m a 30 year old guy who built a small business selling desktop support and
+      general office IT consulting. I sold this company 3 months ago.
+
+      A v'
+  - card_id: hackernews:42468932
+    title: 'Show HN: Tramann PORT – integrated open source business management system
+      (ERP)'
+    snippet: 'Show HN: Tramann PORT – integrated open source business management system
+      (ERP)
+
+      TL;DR:
+
+      Hi, I have been building an open source business management system (ERP system)
+      to handle orders, payments, custo'
+  - card_id: hackernews:45740441
+    title: 'Show HN: Noodle Seed – Create ChatGPT Apps for businesses to reach 800M
+      users'
+    snippet: 'Show HN: Noodle Seed – Create ChatGPT Apps for businesses to reach 800M
+      users
+
+      Hi HN! I’m Uzair, Founding Engineer of Noodle Seed. We enable businesses to
+      deploy native apps inside ChatGPT conversation'
+  - card_id: hackernews:8957282
+    title: 'Ask HN: Career advice for lifestyle business owner'
+    snippet: 'Ask HN: Career advice for lifestyle business owner
+
+      I''m 29. I have a moderately successful lifestyle business. One day I''d like
+      to either start a startup or become an angel investor. I''d like some advi'
+  - card_id: stackexchange:79922042
+    title: WhatsApp Coexistence Embedded Signup - Cannot select own business portfolio
+      as Tech Provider
+    snippet: 'WhatsApp Coexistence Embedded Signup - Cannot select own business portfolio
+      as Tech Provider
+
+      Problem
+
+
+      I am a registered WhatsApp Tech Provider and I''m trying to onboard my own business
+      phone number us'
+  - card_id: github:repo:167694469
+    title: ConsciousUniverse/simple-stock-management
+    snippet: 'ConsciousUniverse/simple-stock-management
+
+      Simpler Stock Management is a stock & inventory web app. Designed for small
+      businesses, charities and non-profits.
+
+      Topics: charity, database, django, inventor'
+  - card_id: hackernews:17026196
+    title: 'Ask HN: Best practices for keeping various business systems in sync?'
+    snippet: 'Ask HN: Best practices for keeping various business systems in sync?
+
+      https://imgur.com/a/NZvdkL4
+
+      We use these systems for our small business (20 employees, 3 physical locations).
+
+      (A) ERP: Handling Inv'
+  - card_id: hackernews:6040004
+    title: 'Ask HN: Could this work?'
+    snippet: 'Ask HN: Could this work?
+
+      Small business needs 4 things from an app:
+
+      The ability to track inventory, money, sales/work orders, and foo
+
+      Why not make an app for the first three, and just hire a freelance'
+  - card_id: stackexchange:52943641
+    title: How to use an API from wholesalers to populate inventory on small business
+      website?
+    snippet: 'How to use an API from wholesalers to populate inventory on small business
+      website?
+
+      I''ve been building some simple websites with django and am somewhat comfortable
+      with it, enough to use models, templ'
+  - card_id: hackernews:14391270
+    title: Need feedback from small business owners
+    snippet: 'Need feedback from small business owners
+
+      Hi Everyone!
+
+      I have joined this forum a few days ago and found it really useful!
+
+      We have recently launched a new software, called Bookmemate. Bookmemate is an '
+  - card_id: hackernews:43931168
+    title: 'Ask HN: Help us validate our idea of an administrative app for small businesses'
+    snippet: 'Ask HN: Help us validate our idea of an administrative app for small
+      businesses
+
+      We’re developing an administrative app designed to simplify tasks like invoicing,
+      purchases, inventory, and expense trac'
+  - card_id: hackernews:47298755
+    title: 'Show HN: A simpler alternative to BI tools for Excel users'
+    snippet: 'Show HN: A simpler alternative to BI tools for Excel users
+
+      Hi HN,
+
+      Many small businesses run most of their operations in Excel.
+
+      Sales tracking, product lists, inventory, revenue reports — everything of'
+- id: q05
+  text: reminder system for elderly parents taking medicine
+  candidates:
+  - card_id: github:repo:385211458
+    title: bhiwgadejyotsana/ElderlyCare
+    snippet: 'bhiwgadejyotsana/ElderlyCare
+
+      This project is created for sending reminder of daily tablets to persons having
+      age>=65 at home.
+
+      Stars: 1'
+  - card_id: github:repo:1065589768
+    title: sagarvs29/medication-remainder
+    snippet: 'sagarvs29/medication-remainder
+
+      Simple medication reminder app for elderly care
+
+      Stars: 1'
+  - card_id: github:repo:972456087
+    title: halidugur/ElderCare_Reminder_with_Arduino
+    snippet: 'halidugur/ElderCare_Reminder_with_Arduino
+
+      I designed this Arduino-based circuit project to assist elderly individuals
+      in their daily lives and to serve as a reminder system.
+
+      Stars: 3'
+  - card_id: github:repo:1225379509
+    title: feiqiu211/Smart_Elderly_Care_System
+    snippet: 'feiqiu211/Smart_Elderly_Care_System
+
+      AI voice companion for the elderly, with health reminders, medication recognition,
+      and remote family care.
+
+      Stars: 1'
+  - card_id: hackernews:34237870
+    title: 'Win the Week: Creating a homegrown habit tracking solution'
+    snippet: 'Win the Week: Creating a homegrown habit tracking solution'
+  - card_id: github:repo:1175407369
+    title: AungKoMin200/LYFA-Linking-Your-Family-Assistant-
+    snippet: 'AungKoMin200/LYFA-Linking-Your-Family-Assistant-
+
+      A wellness companion app for elderly care — medication reminders with sound
+      alerts, emergency SOS with caregiver email notifications, multi-language su'
+  - card_id: github:repo:961437875
+    title: Vishakars/ElderlyCareSystem
+    snippet: 'Vishakars/ElderlyCareSystem
+
+      Flask-based dashboard for elderly care using multi-agent AI — includes health
+      monitoring, reminders, and safety alerts.
+
+      Stars: 1'
+  - card_id: github:issue:4057292342
+    title: Compatibility for elderly people (some notes on the "alarm+high priority"
+      to achieve that functionality)
+    snippet: 'Compatibility for elderly people (some notes on the "alarm+high priority"
+      to achieve that functionality)
+
+      There could be some kind of compatibility mode or options for elderly people.
+      It''s quite simple'
+  - card_id: hackernews:41721776
+    title: A self-hosted habit tracking web app to save precious moments in fleeting
+      life
+    snippet: A self-hosted habit tracking web app to save precious moments in fleeting
+      life
+  - card_id: github:issue:952627945
+    title: '[Suggestion] - Alarms, Reminders, & To-Do Lists'
+    snippet: "[Suggestion] - Alarms, Reminders, & To-Do Lists\nOverview:\r\nAdding\
+      \ a new tab for utility features that could contain scheduling tasks, such as\
+      \ alarms, reminders, and to-do lists. Many already have this"
+  - card_id: stackexchange:54799118
+    title: How to populating RDF data from RDBMS-based system
+    snippet: 'How to populating RDF data from RDBMS-based system
+
+      I am new to semantic-web and ontology. From few weeks ago I am start reading
+      papers and online course about it. I have an idea to use ontology rule-b'
+  - card_id: hackernews:42468932
+    title: 'Show HN: Tramann PORT – integrated open source business management system
+      (ERP)'
+    snippet: 'Show HN: Tramann PORT – integrated open source business management system
+      (ERP)
+
+      TL;DR:
+
+      Hi, I have been building an open source business management system (ERP system)
+      to handle orders, payments, custo'
+  - card_id: hackernews:8179419
+    title: 'Show HN: VETS – Volunteer Effort Tracking System'
+    snippet: 'Show HN: VETS – Volunteer Effort Tracking System
+
+      About 5 years ago I volunteered to help our local SPCA (Society for the Prevention
+      of Cruelty to Animals) build a computerized system for tracking hour'
+  - card_id: github:issue:4923245878
+    title: Elderly care
+    snippet: 'Elderly care
+
+      ## Situation
+
+
+      CareConnect has no geriatric care model. An elderly patient on a home-care package
+      is currently handled exactly like a post-surgical patient on a two-week dressing
+      plan: a s'
+  - card_id: github:issue:6235516275
+    title: Would a native module for reminders of unpaid invoices suit you ?
+    snippet: 'Would a native module for reminders of unpaid invoices suit you ?
+
+      ### Feature Request
+
+      Dolibarr already has every brick needed to chase unpaid invoices: email templates,
+      the online payment link, the ag'
+  - card_id: stackexchange:17223361
+    title: Homegrown integration system OR ESB?
+    snippet: 'Homegrown integration system OR ESB?
+
+      I just recently started working for a small company which is currently experiencing
+      growing pains. I am not sure what kind of system it is that I am about to descr'
+  - card_id: stackexchange:586349
+    title: What's your favorite way of dealing with cross-platform development?
+    snippet: 'What''s your favorite way of dealing with cross-platform development?
+
+      I''m currently working on cross-platform applications and was just curious as
+      to how other people tackle problems such as:
+
+
+      Endianes'
+  - card_id: stackexchange:7013137
+    title: Automating telnet session using Bash scripts
+    snippet: 'Automating telnet session using Bash scripts
+
+      I am working on automating some telnet related tasks, using Bash scripts.
+
+
+      Once automated, there will be no interaction of the user with telnet (that is,
+      t'
+  - card_id: github:issue:5790579686
+    title: Compatibility for elderly people
+    snippet: 'Compatibility for elderly people
+
+      > Replay fixture: copy of public issue `#1288` from the original repository,
+      opened 2026-03-11. Mentions, links, images, attachments and emails were removed
+      or defused'
+  - card_id: github:repo:969094980
+    title: abuhuraira-73/ResQ
+    snippet: 'abuhuraira-73/ResQ
+
+      ResQ is a full-stack healthcare management system designed to support elderly
+      care. It offers medication reminders, appointment scheduling, medical records,
+      and emergency features l'
+  - card_id: github:repo:953331749
+    title: anika1117/ElderlyHealthAssistant1
+    snippet: 'anika1117/ElderlyHealthAssistant1
+
+      AI-powered chatbot for elderly care, offering medication reminders, appointment
+      booking, and health tips.
+
+      Stars: 1'
+  - card_id: github:repo:1092403209
+    title: roka10/ElderlyCare-
+    snippet: 'roka10/ElderlyCare-
+
+      AI-powered elderly care system using YOLOv8 for real-time detection and MediaPipe
+      for posture analysis to spot falls or abnormal movements. Integrates facial
+      emotion recognition fo'
+- id: q06
+  text: managing time zones across a remote team
+  candidates:
+  - card_id: hackernews:43952546
+    title: A modern scheduling tool with smart timezone handling and event editing
+    snippet: A modern scheduling tool with smart timezone handling and event editing
+  - card_id: hackernews:31037256
+    title: 'Ask HN: Organize meetings across different timezones'
+    snippet: 'Ask HN: Organize meetings across different timezones
+
+      Hi HN community ! This is a question remote companies and remote teams.
+
+      Do you have issues organizing team meetings when participants are spread ac'
+  - card_id: hackernews:23975895
+    title: 'Show HN: Asynchronous meeting software for remote teams'
+    snippet: 'Show HN: Asynchronous meeting software for remote teams'
+  - card_id: hackernews:47565542
+    title: 'Show HN: Timezone App – Visual meeting scheduler for distributed teams'
+    snippet: 'Show HN: Timezone App – Visual meeting scheduler for distributed teams
+
+      Scheduling meetings across multiple time zones has always been painful for me,
+      especially across daylight saving time transitions'
+  - card_id: hackernews:45385799
+    title: Scheduling things in user's time zone
+    snippet: Scheduling things in user's time zone
+  - card_id: hackernews:23977674
+    title: Cloud-Based Asynchronous Meetings for Remote Teams
+    snippet: Cloud-Based Asynchronous Meetings for Remote Teams
+  - card_id: hackernews:21760005
+    title: 'Ask HN: Any good apps for time-zone syncing with remote colleagues?'
+    snippet: 'Ask HN: Any good apps for time-zone syncing with remote colleagues?
+
+      I''m a team lead in a 100% remote team and I have a ton of calls across 20+
+      timezones with customers, team members and partners. Been'
+  - card_id: hackernews:49031869
+    title: 'ZonePlan: A free global meeting planner for remote teams'
+    snippet: 'ZonePlan: A free global meeting planner for remote teams'
+  - card_id: hackernews:33507415
+    title: 'Ask HN: How does DST time change impact your global remote team?'
+    snippet: 'Ask HN: How does DST time change impact your global remote team?
+
+      I just woke up where two different remote teams have requested meeting time
+      changes to adjust for DST changes.
+
+      I am in the US and they '
+  - card_id: hackernews:15283460
+    title: A guide to remote team meetings
+    snippet: A guide to remote team meetings
+  - card_id: github:repo:99376744
+    title: OPTIMUM-LINKUP/Latest-Optimum-School-System
+    snippet: 'OPTIMUM-LINKUP/Latest-Optimum-School-System
+
+      This is the latest school management system. Available for all type of schools.
+      will work on Phone, Laptop, Tabs, monitors - any screen size. It is availabl'
+  - card_id: stackexchange:74829960
+    title: How to handle timezone per user in web application using Quarkus or Spring
+      Boot?
+    snippet: 'How to handle timezone per user in web application using Quarkus or
+      Spring Boot?
+
+      I try to add support for time zones to the web application. User''s time zone
+      will be used to display time and for calcu'
+  - card_id: stackexchange:21415403
+    title: Git-bash (Cygwin) and vagrant-berkshelf
+    snippet: 'Git-bash (Cygwin) and vagrant-berkshelf
+
+      I’m having an issue when using git-bash to run vagrant commands. For example
+      if I run vagrant status I will receive the error message “Failed to load the
+      "vagra'
+  - card_id: stackexchange:9543580
+    title: JavaScript, time zones, and daylight savings time
+    snippet: 'JavaScript, time zones, and daylight savings time
+
+      Welcome to this week''s episode of Yet Another Time Zone Question:
+
+
+      I''ve done a fair bit of reading on SO, tried to manipulate moment.js and date.js
+      in'
+  - card_id: stackexchange:36665889
+    title: Collectstatic error while deploying Django app to Heroku
+    snippet: 'Collectstatic error while deploying Django app to Heroku
+
+      I''m trying to deploy a Django app to Heroku, it starts to build, download and
+      installs everything, but that''s what I get when it comes to colle'
+  - card_id: hackernews:22303519
+    title: 'Looking for feedback – hTime: a new clock for remote workers'
+    snippet: 'Looking for feedback – hTime: a new clock for remote workers
+
+      I''d love to hear your thoughts/feedback on a product I''m working on that helps
+      remote team across the globe.
+
+      I''m building a new clock that '
+  - card_id: stackexchange:59817621
+    title: Vaadin Flow renderer for java.time date-time types beyond just LocalDateTime
+      & LocalDate classes
+    snippet: 'Vaadin Flow renderer for java.time date-time types beyond just LocalDateTime
+      & LocalDate classes
+
+      In Vaadin Flow version 14.1, I find only two implementations of a renderer for
+      date-time types:
+
+
+      LocalD'
+  - card_id: hackernews:36692574
+    title: 'Show HN: HTime, a clock to find the best time to meet and eliminate email
+      tennis'
+    snippet: 'Show HN: HTime, a clock to find the best time to meet and eliminate
+      email tennis
+
+      hTime is a hobby project turned into a product after hearing what people think
+      about it. It started as a clock combinin'
+  - card_id: hackernews:23497303
+    title: Need feedback – A clock to eliminate time zone calculations
+    snippet: 'Need feedback – A clock to eliminate time zone calculations
+
+      I''d love to hear your thoughts/feedback on a product I''m working on (thehtime.com).
+
+      I''m building a new clock to eliminate time zone calculat'
+  - card_id: hackernews:39913058
+    title: 'Show HN: Revolutionize Hybrid-Remote Team Management with UnityHub'
+    snippet: 'Show HN: Revolutionize Hybrid-Remote Team Management with UnityHub
+
+      Hey HN Community,
+
+      Are you grappling with the challenges of managing a hybrid-remote team? Say
+      goodbye to the chaos of coordinating of'
+  - card_id: hackernews:30272213
+    title: 'Ask HN: Best practices for synchronous meetings in distributed/remote
+      teams?'
+    snippet: 'Ask HN: Best practices for synchronous meetings in distributed/remote
+      teams?
+
+      I''m a software engineer working in a team distributed across North American
+      and European time zones. Recently we''ve grown s'
+  - card_id: hackernews:44774780
+    title: 'Show HN: Team Timezone Wall (100% offline, single file)'
+    snippet: 'Show HN: Team Timezone Wall (100% offline, single file)
+
+      I made a self-hosted, single-HTML-file timezone wall for tracking timezone (working
+      hours) for my global team.
+
+      You can grab the file here: https'
+  - card_id: hackernews:46614697
+    title: 'Show HN: Simple time zone converter and world clock for everyone'
+    snippet: 'Show HN: Simple time zone converter and world clock for everyone
+
+      Hi HN! I’m excited to share Tizo, a lightweight web tool that makes time zone
+      conversions and global time tracking friction-free.
+
+      I bui'
+  - card_id: hackernews:26377761
+    title: 'Launch HN: PingPong (YC W21) – Video messaging for remote teams'
+    snippet: 'Launch HN: PingPong (YC W21) – Video messaging for remote teams
+
+      Hi HN,
+
+      I''m Jeff, co-founder and CEO of PingPong (https://getpingpong.com), where we
+      help remote teams collaborate and stay connected by '
+- id: q07
+  text: keeping a daily habit streak
+  candidates:
+  - card_id: hackernews:38176453
+    title: 'Show HN: Guilt-free habit-tracking template (no streaks)'
+    snippet: 'Show HN: Guilt-free habit-tracking template (no streaks)
+
+      I don''t like habit streaks. They backfire as soon as the inevitable happens
+      and I miss a day.
+
+      To solve that, I created a "Momentum" system that'
+  - card_id: hackernews:29215708
+    title: Loop Habit Tracker, an open source mobile app for habit tracking
+    snippet: Loop Habit Tracker, an open source mobile app for habit tracking
+  - card_id: hackernews:39035872
+    title: Simple App for Habit-Tracking
+    snippet: Simple App for Habit-Tracking
+  - card_id: hackernews:41721776
+    title: A self-hosted habit tracking web app to save precious moments in fleeting
+      life
+    snippet: A self-hosted habit tracking web app to save precious moments in fleeting
+      life
+  - card_id: hackernews:34237870
+    title: 'Win the Week: Creating a homegrown habit tracking solution'
+    snippet: 'Win the Week: Creating a homegrown habit tracking solution'
+  - card_id: hackernews:31027680
+    title: One Year of Using a Habit Tracking Journal - What I've Learned
+    snippet: One Year of Using a Habit Tracking Journal - What I've Learned
+  - card_id: hackernews:4649922
+    title: 'Show HN: A habit tracking app for Android'
+    snippet: 'Show HN: A habit tracking app for Android'
+  - card_id: hackernews:37881646
+    title: 'Ask HN: How do you do habit tracking?'
+    snippet: 'Ask HN: How do you do habit tracking?
+
+      As per title... How do you do (if you do) habit tracking?
+
+      I''m looking for help in establishing new (better) habits, and maybe it''d help
+      if i could like, visualize'
+  - card_id: hackernews:49496169
+    title: I Built a Free Printable Habit Tracker Because Most Habit Tracking Tools
+    snippet: I Built a Free Printable Habit Tracker Because Most Habit Tracking Tools
+  - card_id: hackernews:40922867
+    title: A cool underrated habit tracking app
+    snippet: A cool underrated habit tracking app
+  - card_id: stackexchange:38305344
+    title: 'Org-Mode Custom Agenda View: Show Status Of All Current Habits'
+    snippet: 'Org-Mode Custom Agenda View: Show Status Of All Current Habits
+
+      I use org-habit to keep track of some of my recurring tasks in org-mode.
+
+
+      By default the habits show up in my agenda view (along with the'
+  - card_id: stackexchange:65101301
+    title: Node JS - Mongoose - How to properly join the results from two collections
+      by ID
+    snippet: 'Node JS - Mongoose - How to properly join the results from two collections
+      by ID
+
+      I have the following Schemas for tracking Habits, and a user''s progress
+
+
+      HABIT SCHEMA
+
+
+      const HabitSchema = new mongoose'
+  - card_id: hackernews:42457673
+    title: 'Show HN: Habit Rewards – A Gamified Habit Tracking with Clean Design'
+    snippet: 'Show HN: Habit Rewards – A Gamified Habit Tracking with Clean Design
+
+      I built Habit Rewards, a habit tracker app designed to make building habits
+      more enjoyable through gamification and a clean, minima'
+  - card_id: hackernews:46431684
+    title: 'Show HN: Habit Tracking as an RPG in Google Sheets'
+    snippet: 'Show HN: Habit Tracking as an RPG in Google Sheets
+
+      I built this for myself after failing to stick with most habit trackers.
+
+      Instead of streaks, I use RPG mechanics: daily quests, XP, gold, rewards,
+
+      an'
+  - card_id: github:issue:5906016599
+    title: '[Feedback]: PrivacyNotes Wellness, redesigned: daily check-in, habits,
+      year in pixels. Feedback wanted'
+    snippet: '[Feedback]: PrivacyNotes Wellness, redesigned: daily check-in, habits,
+      year in pixels. Feedback wanted
+
+      ### What is on your mind?
+
+
+      We have reworked the mood and wellness side of PrivacyNotes from the g'
+  - card_id: github:repo:1262952417
+    title: InlitX/streak
+    snippet: 'InlitX/streak
+
+      Minimal, private, ad-free habit tracker built with Flutter — track habits, build
+      streaks, all offline.
+
+      Topics: android, dart, fdroid, flutter, google, habit, habit-tracker, habits,
+      kotli'
+  - card_id: hackernews:41623375
+    title: 'Show HN: GitHub-style heatmap for habit tracking'
+    snippet: 'Show HN: GitHub-style heatmap for habit tracking
+
+      I started coding this year. Seeing my GitHub commit chart green daily became
+      addictive.
+
+      So I built a tool which could help me replicate the dopamine hi'
+  - card_id: hackernews:46966399
+    title: 'Show HN: Accountify – habit tracking with visible accountability'
+    snippet: 'Show HN: Accountify – habit tracking with visible accountability
+
+      I built a small MVP because I kept quitting habit apps the same way: silently.
+
+      Most tools optimize for motivation, streaks, or reminder'
+  - card_id: stackexchange:76204614
+    title: Updating Habit Tracker App State in Flutter After Saving Changes
+    snippet: 'Updating Habit Tracker App State in Flutter After Saving Changes
+
+      I''m developing a habit tracker app with Flutter, aiming to help users track
+      and manage their habits effectively. The app allows users t'
+  - card_id: github:repo:26357991
+    title: iSoron/uhabits
+    snippet: 'iSoron/uhabits
+
+      Loop Habit Tracker, a mobile app for creating and maintaining long-term positive
+      habits
+
+      Topics: android, habit-tracker, habits, java, kotlin, streak
+
+      Stars: 10462'
+  - card_id: github:repo:770438418
+    title: daya0576/beaverhabits
+    snippet: 'daya0576/beaverhabits
+
+      A self-hosted habit tracking app without "Goals"
+
+      Topics: habit-tracker, habit-tracking, habits, python, self-hosted, streaks
+
+      Stars: 1867'
+  - card_id: stackexchange:58792409
+    title: How to make a habit in Emacs org-mode that should be performed a set number
+      of times per day
+    snippet: 'How to make a habit in Emacs org-mode that should be performed a set
+      number of times per day
+
+      In org-mode you create habits that repeat daily and so on, but I would like
+      to track a task that must be pe'
+- id: q08
+  text: students taking better notes in lectures
+  candidates:
+  - card_id: hackernews:35940933
+    title: 'Ask HN: Why are students taking handwritten notes? Typing is much more
+      efficient'
+    snippet: 'Ask HN: Why are students taking handwritten notes? Typing is much more
+      efficient'
+  - card_id: hackernews:7690318
+    title: Why students using laptops learn less in class even when really taking
+      notes
+    snippet: Why students using laptops learn less in class even when really taking
+      notes
+  - card_id: hackernews:25407175
+    title: Notes on Learning Languages
+    snippet: Notes on Learning Languages
+  - card_id: hackernews:12381078
+    title: Taking Notes by Hand May Be Better Than Digitally, Researchers Say
+    snippet: Taking Notes by Hand May Be Better Than Digitally, Researchers Say
+  - card_id: hackernews:44840821
+    title: 'FlusterApp: The Note-Taking App for Students and Academics'
+    snippet: 'FlusterApp: The Note-Taking App for Students and Academics'
+  - card_id: hackernews:33627007
+    title: 'Ask HN: Why not have a lecture note taking app that knows what you will
+      write?'
+    snippet: 'Ask HN: Why not have a lecture note taking app that knows what you will
+      write?
+
+      In particular, the app could get the lecture notes in advance and then use them
+      to autocorrect and autocomplete the stude'
+  - card_id: hackernews:19862215
+    title: Taking Notes by Hand May Be Better Than Digitally (2016)
+    snippet: Taking Notes by Hand May Be Better Than Digitally (2016)
+  - card_id: hackernews:11461985
+    title: 'Ask HN: How are you taking notes'
+    snippet: 'Ask HN: How are you taking notes
+
+      Right now there is an article article on the frontpage about note taking, Study:
+      Students who take notes by hand outperform students who type [1].
+
+      So I wanted to see h'
+  - card_id: hackernews:11526507
+    title: Note taking, hand or type?
+    snippet: Note taking, hand or type?
+  - card_id: hackernews:15264989
+    title: 'Show HN: Better Bilingual Texts for Language Learning'
+    snippet: 'Show HN: Better Bilingual Texts for Language Learning'
+  - card_id: stackexchange:63231905
+    title: How to consolidate the attendance list from MS Teams?
+    snippet: 'How to consolidate the attendance list from MS Teams?
+
+      Recently, Microsoft announced the option to download attendance in MS teams
+      to keep track of who is joining and leaving. But, to take attendance i'
+  - card_id: hackernews:45168392
+    title: 'Ask HN: How to take notes and learn from them?'
+    snippet: 'Ask HN: How to take notes and learn from them?
+
+      So I''ve been trying to actually take notes with obsidian and I can''t figure
+      out how. let''s say I am a newcomer to astronomy and I begin to look into the '
+  - card_id: stackexchange:14184657
+    title: Better to store array in localstorage or many variables?
+    snippet: 'Better to store array in localstorage or many variables?
+
+      Take for example a case where I have thousands of students.
+
+
+      So I''d have an array of objects.
+
+
+      students = [
+
+
+      { "name":"mickey", "id","1" },
+
+      { "'
+  - card_id: stackexchange:18943673
+    title: Create a function with four parameters
+    snippet: 'Create a function with four parameters
+
+      Right, so I''m doing a homework assignment and I am asked to do the following:
+
+
+      Create a function called student data, that takes four parameters, a name (a
+      strin'
+  - card_id: hackernews:23432704
+    title: 'Ask HN: What notes do you keep if not a student or a writer?'
+    snippet: 'Ask HN: What notes do you keep if not a student or a writer?
+
+      There has been a recent spike in HN discussions on the best tool for taking
+      notes, as well as different note-taking methodologies. And I ag'
+  - card_id: hackernews:2564495
+    title: Why I Made Answers.md
+    snippet: 'Why I Made Answers.md
+
+      From white board to launch, I’ve spent 100+ hours putting together Answers.MD.
+      It’s been a great learning experience, but I didn’t just do it for the kicks.
+
+      I did it becuase Med '
+  - card_id: stackexchange:14127306
+    title: Relational Algebra - Cartesian Product vs Natural Join?
+    snippet: 'Relational Algebra - Cartesian Product vs Natural Join?
+
+      I am studying for exams and am failing to find a solid criteria by which I can
+      determine if the Cartesian Product x is to be used or if Natural '
+  - card_id: stackexchange:35323950
+    title: Hibernate associations using too much memory
+    snippet: 'Hibernate associations using too much memory
+
+      I have a table "class" which is linked to tables "student" and "teachers".
+
+      A "class" is linked to multiple students and teachers via foriegn key relationsh'
+  - card_id: github:issue:4555032446
+    title: '[FEATURE] AI Notes Summarizer & Practice Question Generator'
+    snippet: '[FEATURE] AI Notes Summarizer & Practice Question Generator
+
+      Description
+
+      Introduce an AI-powered learning assistant that allows students to upload notes,
+      PDFs, or study materials and automatically gene'
+  - card_id: hackernews:17844974
+    title: 'Ask HN: Good alternatives to OneNote?'
+    snippet: 'Ask HN: Good alternatives to OneNote?
+
+      I''m currently a university student and for the past year I''ve been using a
+      Markdown editor (Typora) for taking notes after switching from LibreOffice because
+      it''s'
+  - card_id: hackernews:40468338
+    title: 'Show HN: Turn study notes into exam questions with Zenquiz'
+    snippet: 'Show HN: Turn study notes into exam questions with Zenquiz
+
+      I created a web app that lets you turn your study notes into interactive and
+      engaging exam questions using AI. As a university student and so'
+  - card_id: hackernews:38094393
+    title: 'Show HN: SocratiQ – We are making hierarchical note-taking free and first-class'
+    snippet: 'Show HN: SocratiQ – We are making hierarchical note-taking free and
+      first-class
+
+      Notes have been a big part of SocratiQ (https://socratiq.ai) since the initial
+      release. We have been observing that stud'
+- id: q09
+  text: tracking job applications and follow ups
+  candidates:
+  - card_id: hackernews:40801610
+    title: I developed an app to streamline the process of tracking job applications
+    snippet: I developed an app to streamline the process of tracking job applications
+  - card_id: hackernews:39237564
+    title: An alternative to Excel for job applications tracking
+    snippet: An alternative to Excel for job applications tracking
+  - card_id: hackernews:41708102
+    title: I built a tool to track my job applications
+    snippet: I built a tool to track my job applications
+  - card_id: hackernews:47581830
+    title: Keep Momentum – Android app for tracking job applications
+    snippet: Keep Momentum – Android app for tracking job applications
+  - card_id: hackernews:45001641
+    title: I made a free job tracking application
+    snippet: I made a free job tracking application
+  - card_id: hackernews:46793557
+    title: Semantic job search and application tracking platform, built in the EU
+    snippet: Semantic job search and application tracking platform, built in the EU
+  - card_id: hackernews:40808783
+    title: 'Show HN: JobHunt – An app to streamline the process of tracking job applications'
+    snippet: 'Show HN: JobHunt – An app to streamline the process of tracking job
+      applications
+
+      Hi all, I developed an app designed to streamline and manage the entire process
+      of tracking job applications. With this'
+  - card_id: hackernews:46330770
+    title: 'Show HN: Job Tracker – one-click job application tracking (Chrome extension)'
+    snippet: 'Show HN: Job Tracker – one-click job application tracking (Chrome extension)
+
+      I built Job Tracker, a lightweight Chrome extension to track job applications
+      with a single click, directly from job postin'
+  - card_id: hackernews:39128881
+    title: 'Show HN: Job Application Tracker'
+    snippet: 'Show HN: Job Application Tracker
+
+      After being frustrated with tracking all the jobs I''ve applied to in Excel.
+
+      I decided to build a tool to centralize it all in one place.'
+  - card_id: hackernews:43039847
+    title: 'Show HN: Take the monotony of job applications away from you'
+    snippet: 'Show HN: Take the monotony of job applications away from you
+
+      I built this app out of frustration with the scattered, often clunky tools available
+      for managing a job search.
+
+      The goal is simple: to help'
+  - card_id: stackexchange:51414922
+    title: Sqoop - Import Job failed
+    snippet: 'Sqoop - Import Job failed
+
+      I am trying to import a table of 32 Million records from SQL Server to Hive
+      via Sqoop. The connection is SQL Server is successful. But Map/Reduce job does
+      not successfully ex'
+  - card_id: hackernews:39377083
+    title: 'Show HN: Huntr – GPT resume builder to semantically match your resume
+      to a job'
+    snippet: 'Show HN: Huntr – GPT resume builder to semantically match your resume
+      to a job
+
+      This week we launched an AI powered resume builder for Huntr. For the past 5
+      years we’ve been focused on building a reall'
+  - card_id: stackexchange:33968422
+    title: '/bin/bash: /bin/java: No such file or directory error in Yarn apps in
+      MacOS'
+    snippet: '/bin/bash: /bin/java: No such file or directory error in Yarn apps in
+      MacOS
+
+      I was trying to run a simple wordcount MapReduce Program using Java 1.7 SDK
+      and Hadoop2.7.1 on Mac OS X EL Captain 10.11 and'
+  - card_id: stackexchange:391033
+    title: How can I cut a large Rails application into smaller applications that
+      work together?
+    snippet: 'How can I cut a large Rails application into smaller applications that
+      work together?
+
+      I have worked a bit with Django and I quite like its project/applications model
+      : you can build a Django project b'
+  - card_id: github:repo:804067963
+    title: Gsync/jobsync
+    snippet: 'Gsync/jobsync
+
+      Job application tracker and AI-powered job search assistant. Helps job seekers
+      manage their search journey with AI resume review, job matching, task logging,
+      and application analytics, a'
+  - card_id: hackernews:41796379
+    title: 'Show HN: I Made an AI Resume Maker That Turns Any Job Link into Tailored
+      Resumes'
+    snippet: 'Show HN: I Made an AI Resume Maker That Turns Any Job Link into Tailored
+      Resumes
+
+      Hey HN,
+
+      I am a solopreneur building AI SaaS and mini tools.
+
+      I recently built ResumeSet, an AI resume builder that creat'
+  - card_id: stackexchange:37589279
+    title: Stop Hangfire starting a recurring job if it's already running
+    snippet: 'Stop Hangfire starting a recurring job if it''s already running
+
+      I have a list of recurring jobs set up in Hangfire, all with an interval of
+      20 minutes.
+
+
+      They all call the same method, but with differen'
+  - card_id: stackexchange:38471351
+    title: 'Winforms - MVP Pattern: Using static ApplicationController to coordinate
+      application?'
+    snippet: 'Winforms - MVP Pattern: Using static ApplicationController to coordinate
+      application?
+
+      Background
+
+
+      I''m building a two-tiered C# .net application:
+
+
+      Tier 1: Winforms client application using the MVP (Mod'
+  - card_id: hackernews:49354131
+    title: 'Show HN: ResumeSkip – automatically tailor your resume to jobs'
+    snippet: 'Show HN: ResumeSkip – automatically tailor your resume to jobs
+
+      just gonna make it simple: all job portals scan resumes with AI now, if you
+      aren''t tailoring your resume to each posting you''re already b'
+  - card_id: hackernews:41583256
+    title: 'Show HN: An app for job seekers, recruiters and hiring managers to curb
+      ghosting'
+    snippet: 'Show HN: An app for job seekers, recruiters and hiring managers to curb
+      ghosting
+
+      Hello HN! I posted a year ago [0] about a free job application tracker I built
+      and got very positive response with some'
+  - card_id: hackernews:17193574
+    title: 'Ask HN: Job seekers – How do you track your applications?'
+    snippet: 'Ask HN: Job seekers – How do you track your applications?
+
+      I''ve started applying to jobs and I am finding it daunting to track the applications
+      and schedule interviews. For scheduling, I''ve tried Calen'
+  - card_id: hackernews:43488124
+    title: 'Show HN: Fully Automatic Job Application Tracker via Gmail'
+    snippet: 'Show HN: Fully Automatic Job Application Tracker via Gmail
+
+      Hey HN, I''m a recent grad who''s been unemployed for the past 6 months, spending
+      that time building web apps. During my own job hunt, I got in'
+  - card_id: hackernews:39060558
+    title: 'Show HN: Job Log – Job Application Tracker'
+    snippet: 'Show HN: Job Log – Job Application Tracker
+
+      Happy Friday HN!
+
+      Long time lurker, first time poster here. I, along with many others in recent
+      times, have been affected by the layoffs impacting the tech in'
+  - card_id: hackernews:47721649
+    title: 'Show HN: I got tired, so I built an offline desktop job tracker + resume
+      builder'
+    snippet: 'Show HN: I got tired, so I built an offline desktop job tracker + resume
+      builder
+
+      I built a desktop app to manage my job search because I got tired of juggling
+      Numbers, Notion, and Pages to track appli'
+  - card_id: hackernews:11441673
+    title: 'Apply HN: Moonlighter – Automatically track projects from computer usage'
+    snippet: 'Apply HN: Moonlighter – Automatically track projects from computer usage
+
+      Moonlighter - https://moonlighter.io
+
+      Automatically track projects from computer usage
+
+      Moonlighter frees you from using a manual'
+  - card_id: hackernews:46701961
+    title: 'Show HN: Interview OS, a privacy-first job tracker'
+    snippet: 'Show HN: Interview OS, a privacy-first job tracker
+
+      Hi HN,
+
+      I built Interview OS to solve my own job hunting chaos after applying to 50+
+      roles and losing track of applications, interviews, and follow-up'
+  - card_id: hackernews:37792507
+    title: 'Show HN: A job application tracker with company reviews, recruiter autoresponder'
+    snippet: 'Show HN: A job application tracker with company reviews, recruiter autoresponder
+
+      Hey folks. Rolepad is a product born out of my dissatisfaction with hiring processes
+      - both as a candidate and as a hir'
+- id: q10
+  text: budgeting app for students with irregular income
+  candidates:
+  - card_id: hackernews:21201283
+    title: Personal Finance, Budgeting and Financial Literacy Application
+    snippet: Personal Finance, Budgeting and Financial Literacy Application
+  - card_id: hackernews:41476912
+    title: 'Actual: Open-source personal finance and envelope budgeting app'
+    snippet: 'Actual: Open-source personal finance and envelope budgeting app'
+  - card_id: hackernews:8709415
+    title: 'Show HN: Open Source Personal Budgeting App'
+    snippet: 'Show HN: Open Source Personal Budgeting App'
+  - card_id: github:repo:23752325
+    title: paukiatwee/budgetapp
+    snippet: 'paukiatwee/budgetapp
+
+      Open source personal budgeting application
+
+      Topics: budgeting, personal
+
+      Stars: 319'
+  - card_id: hackernews:20811287
+    title: 'Show HN: Lunch Money, a personal budgeting tool with multi-currency support'
+    snippet: 'Show HN: Lunch Money, a personal budgeting tool with multi-currency
+      support'
+  - card_id: hackernews:31313770
+    title: 'Show HN: Rebudget, Simplify Your Budget'
+    snippet: 'Show HN: Rebudget, Simplify Your Budget
+
+      Hey HN,
+
+      I''ve recently released the MVP version of Rebudget, a personal finance app
+      that I''ve been working on-and-off over the last 2 years.
+
+      Rebudget helps you c'
+  - card_id: hackernews:32417767
+    title: 'Ask HN: Personal finance tool / app for envelope budgeting'
+    snippet: 'Ask HN: Personal finance tool / app for envelope budgeting
+
+      Hi HN,
+
+      TL;DR I''m busy looking for a new budgeting / personal finance app to do envelope
+      budgeting with and wondering what you use / can recom'
+  - card_id: hackernews:41275683
+    title: 'Ask HN: Software for Real-World Budgeting?'
+    snippet: 'Ask HN: Software for Real-World Budgeting?
+
+      This feels like it should be a solved problem, but all of the personal/family
+      budgeting software that I’ve found in the past assumes that incomes and expense'
+  - card_id: hackernews:50619761
+    title: 'Show HN: Budget – an open-source private budgeting app for Mac and Windows'
+    snippet: 'Show HN: Budget – an open-source private budgeting app for Mac and Windows
+
+      Budget is a free, open-source app for Mac and Windows. With the simple mode,
+      it gives you what you''d expect of a budgeting ap'
+  - card_id: hackernews:48188029
+    title: BudgetBites – AI meal planning app that helps you save money on groceries
+    snippet: BudgetBites – AI meal planning app that helps you save money on groceries
+  - card_id: stackexchange:63231905
+    title: How to consolidate the attendance list from MS Teams?
+    snippet: 'How to consolidate the attendance list from MS Teams?
+
+      Recently, Microsoft announced the option to download attendance in MS teams
+      to keep track of who is joining and leaving. But, to take attendance i'
+  - card_id: stackexchange:12333252
+    title: App rejection clarification - HELP on what the actual issue is?
+    snippet: 'App rejection clarification - HELP on what the actual issue is?
+
+      I submitted my fantasy football app for the first time and got rejected for
+      the following reason,
+
+
+      "12.3: Apps that are simply web clipp'
+  - card_id: stackexchange:60423291
+    title: Metadata reverted and I don’t understand why
+    snippet: 'Metadata reverted and I don’t understand why
+
+      It’s the fifth time that’s I send it to review and I get all time only this
+      massage... and I don’t understand this. Any one can helping me..? A German deve'
+  - card_id: stackexchange:14184657
+    title: Better to store array in localstorage or many variables?
+    snippet: 'Better to store array in localstorage or many variables?
+
+      Take for example a case where I have thousands of students.
+
+
+      So I''d have an array of objects.
+
+
+      students = [
+
+
+      { "name":"mickey", "id","1" },
+
+      { "'
+  - card_id: stackexchange:21739487
+    title: Chained Relations on CakePHP
+    snippet: 'Chained Relations on CakePHP
+
+      I''m new to CakePHP and I''m still trying to understand relationships between
+      classes, class names and table names. I''ve tried to find an answer before asking,
+      but I''m afrai'
+  - card_id: stackexchange:53106409
+    title: App rejected because of screenshot, what should I do now?
+    snippet: 'App rejected because of screenshot, what should I do now?
+
+      I''ve always used my app''s onboarding pages for screenshots for the previous
+      versions and nothing was wrong. But this time apple rejected it an'
+  - card_id: stackexchange:9532401
+    title: Optional joins in a query (... or ignoring a join if the main table field
+      is null)
+    snippet: 'Optional joins in a query (... or ignoring a join if the main table
+      field is null)
+
+      I have budgets similar to example below, where:
+
+
+      some budgets are person specific,
+
+
+      some are for the entire team, and'
+  - card_id: hackernews:45537796
+    title: 'Show HN: Budgetist – local-first personal finance app (+budgeting, double-entry)'
+    snippet: 'Show HN: Budgetist – local-first personal finance app (+budgeting, double-entry)
+
+      Hey HN!
+
+      I''m Stan, and I built Budgetist because I couldn''t find a personal finance
+      app that checked all my boxes: own m'
+  - card_id: stackexchange:18943673
+    title: Create a function with four parameters
+    snippet: 'Create a function with four parameters
+
+      Right, so I''m doing a homework assignment and I am asked to do the following:
+
+
+      Create a function called student data, that takes four parameters, a name (a
+      strin'
+  - card_id: hackernews:9738698
+    title: I can build an forever-free and anonymous personal finance web app
+    snippet: 'I can build an forever-free and anonymous personal finance web app
+
+      I''ve always wanted to control my finance, to know where goes my money and one
+      important thing: forecasting. All sites that I''ve found'
+  - card_id: github:issue:1756027401
+    title: '[Feature] Budget Currency and Category Currencies'
+    snippet: '[Feature] Budget Currency and Category Currencies
+
+      ### Verified feature request does not already exist?
+
+
+      - [X] I have searched and found no existing issue
+
+
+      ### 💻
+
+
+      - [X] Would you like to implement this'
+  - card_id: hackernews:50122776
+    title: 'Show HN: Stoke Money – Personal finance app built around a cash flow forecast'
+    snippet: 'Show HN: Stoke Money – Personal finance app built around a cash flow
+      forecast
+
+      Hi HN,
+
+      I''ve been through many finance tracking apps, starting with Personal Capital,
+      then Monarch, and most recently Copil'
+  - card_id: hackernews:49293175
+    title: 'Ask HN: What do you use for budgeting in the business?'
+    snippet: 'Ask HN: What do you use for budgeting in the business?
+
+      My wife and I use one app for personal and she now uses it for her business.
+      I''m incubating a business and using that personal budgeting app is p'
+  - card_id: hackernews:44080837
+    title: 'Show HN: Finanzy – A personal budgeting app with location-based expense
+      tracking'
+    snippet: 'Show HN: Finanzy – A personal budgeting app with location-based expense
+      tracking
+
+      Hi HN!
+
+      I''m a solo developer working on *Finanzy*, a personal finance app that helps
+      people track income and expenses, c'
+  - card_id: hackernews:5317805
+    title: 'Show HN: Improved Personal Budgeting Web App'
+    snippet: 'Show HN: Improved Personal Budgeting Web App
+
+      I created a personal budgeting web app a while ago called the Budgetizer. I
+      made a few changes including a new interface to make data entry easier and adde'
+  - card_id: hackernews:50234412
+    title: 'Show HN: Open Accountant – AI-customizable budgeting app for freelancers'
+    snippet: 'Show HN: Open Accountant – AI-customizable budgeting app for freelancers
+
+      This is my own very opinionated take on personal accounting / budgeting for
+      freelancers and small business owners operating in '
+- id: q11
+  text: automating customer support replies
+  candidates:
+  - card_id: hackernews:19216282
+    title: Alterra Answer Bot – AI-Powered Bot for Customer Support Automation
+    snippet: Alterra Answer Bot – AI-Powered Bot for Customer Support Automation
+  - card_id: hackernews:35075463
+    title: 'Show HN: SupportGPT – Generative AI for customer support automation, w
+      ChatGPT'
+    snippet: 'Show HN: SupportGPT – Generative AI for customer support automation,
+      w ChatGPT
+
+      SupportGPT'
+  - card_id: hackernews:33189240
+    title: The nightmare of customer support automations
+    snippet: The nightmare of customer support automations
+  - card_id: hackernews:17093300
+    title: 5 tiny customer support automations to save your team tons of time
+    snippet: 5 tiny customer support automations to save your team tons of time
+  - card_id: hackernews:33273134
+    title: How can engineers help customer support launch automations?
+    snippet: How can engineers help customer support launch automations?
+  - card_id: github:repo:1323391603
+    title: lucasbraun-dev/Automating-email-replies-with-n8n
+    snippet: 'lucasbraun-dev/Automating-email-replies-with-n8n
+
+      Flow created by me, Automation to automatically reply to emails with AI, and
+      a backup node if the AI is overloaded.
+
+      Stars: 1'
+  - card_id: hackernews:3829109
+    title: An "It Just Works" solution for email overload
+    snippet: An "It Just Works" solution for email overload
+  - card_id: hackernews:14575514
+    title: 'The Email Charter: A campaign to solve email overload'
+    snippet: 'The Email Charter: A campaign to solve email overload'
+  - card_id: hackernews:17886147
+    title: Computer says no – Why my dad hates automation in customer support
+    snippet: Computer says no – Why my dad hates automation in customer support
+  - card_id: hackernews:45704171
+    title: 'Show HN: MailAI – Automate Any Workflow in Plain English with Gmail and
+      Stripe'
+    snippet: 'Show HN: MailAI – Automate Any Workflow in Plain English with Gmail
+      and Stripe
+
+      Hey HN,
+
+      We built MailAI - AI agents that automate workflows in plain English by connecting
+      Gmail and Stripe.
+
+      The Problem:'
+  - card_id: hackernews:41893894
+    title: Zivor Live Chat All-in-One Live Chat and Customer Engagement Platform
+    snippet: 'Zivor Live Chat All-in-One Live Chat and Customer Engagement Platform
+
+      Zivor.io is designed to make customer engagement simple and effective for businesses
+      of any size. With an intuitive interface and '
+  - card_id: hackernews:22812214
+    title: 'Show HN: No-code Browser Automation. RPA so non-coders can automate work'
+    snippet: 'Show HN: No-code Browser Automation. RPA so non-coders can automate
+      work
+
+      Hi all,
+
+      We built a no-code way to automate work in your browser.
+
+      It’s in beta, and we’ve just made it public today:
+
+      https://axi'
+  - card_id: hackernews:47827928
+    title: 'Show HN: Auxx.ai – Customer Support CRM (Mix of Attio and N8n)'
+    snippet: 'Show HN: Auxx.ai – Customer Support CRM (Mix of Attio and N8n)
+
+      Hey HN! Markus here. I have been building a Customer Support CRM for the last
+      12 months to help my dad''s business.
+
+      He was drowning in sup'
+  - card_id: stackexchange:1480292
+    title: UI automation tool for a windows based WPF application with Record and
+      Playback feauture
+    snippet: 'UI automation tool for a windows based WPF application with Record and
+      Playback feauture
+
+      I am in the process of recommending an UI automation tool for a windows based
+      WPF application in a company
+
+      Whic'
+  - card_id: stackexchange:6419248
+    title: Inline-like solution for Django Admin where Admin contains ForeignKey to
+      other model
+    snippet: 'Inline-like solution for Django Admin where Admin contains ForeignKey
+      to other model
+
+      I have several Customers who book Appointments. Each Appointment has exactly
+      one customer, though a customer can be'
+  - card_id: github:repo:813154710
+    title: kaymen99/langgraph-email-automation
+    snippet: 'kaymen99/langgraph-email-automation
+
+      Multi AI agents for customer support email automation built with Langchain &
+      Langgraph
+
+      Topics: ai-agents, ai-automation, ai-customer-service, ai-customer-support,
+      c'
+  - card_id: hackernews:37819690
+    title: 'Transforming Workflows: How AI Is Streamlining Your Workflow or Business'
+    snippet: 'Transforming Workflows: How AI Is Streamlining Your Workflow or Business
+
+      AI tools and applications have become an indispensable part of organizations,
+      helping them to improve their workflows and busin'
+  - card_id: hackernews:46157695
+    title: 'Show HN: Dooza Desk – AI-native customer support for small teams (free
+      pilots)'
+    snippet: 'Show HN: Dooza Desk – AI-native customer support for small teams (free
+      pilots)
+
+      I built Dooza Desk (https://www.doozadesk.com), a very early, AI native helpdesk
+      for small teams. I’m looking for a few t'
+  - card_id: stackexchange:2782343
+    title: Customers angry, fighting unknown DLL dependencies
+    snippet: 'Customers angry, fighting unknown DLL dependencies
+
+      I''m a one man show developing a C++ Windows application for a customer. Over
+      the past several months we''ve been running to the same problems with mis'
+  - card_id: hackernews:42247037
+    title: 'Show HN: Drafting AI – Human-in-the-loop AI automation for ops teams''
+      email'
+    snippet: 'Show HN: Drafting AI – Human-in-the-loop AI automation for ops teams''
+      email
+
+      Hi HN, I''m Jared from Drafting AI (https://getdrafting.com/). We''re a Chrome
+      extension that helps operations and customer su'
+  - card_id: hackernews:10278976
+    title: 'Ask HN: Customer Support Automation?'
+    snippet: 'Ask HN: Customer Support Automation?
+
+      Hey! I am doing research on the Customer Service sector and how to automate
+      it. I''m looking for people that have experience on this area and I want to
+      know what do'
+  - card_id: hackernews:5162599
+    title: Managing Customer Service at fast growing Start-Up
+    snippet: 'Managing Customer Service at fast growing Start-Up
+
+      Hi guys,
+
+      I have been facing the challenge of managing the customer support at my small
+      but growing start-up (300 customers).
+
+      Right now I am working w'
+  - card_id: hackernews:44636200
+    title: 'Show HN: Turn any domain into an ai agents’ inbox'
+    snippet: 'Show HN: Turn any domain into an ai agents’ inbox
+
+      Hey HN! I''ve been working on Inbound (inbound.new) - an email system that lets
+      you programmatically manage email addresses and route them to AI agents'
+  - card_id: hackernews:26327717
+    title: 'Launch HN: Axiom (YC W21) – No-code browser automation a.k.a. RPA for
+      everyone'
+    snippet: 'Launch HN: Axiom (YC W21) – No-code browser automation a.k.a. RPA for
+      everyone
+
+      Hi all! We''re Yaseer, Simon and Alex from Axiom. We''ve built a way for non-technical
+      people to automate work in their bro'
+  - card_id: github:repo:993809709
+    title: zaynkorai/mailflow
+    snippet: 'zaynkorai/mailflow
+
+      Multi Generative AI agents for customer support email automation built with
+      Golang, Google-GenAi and Customgraph solution
+
+      Topics: ai-ag, ai-automation, automation, customer-support,'
+- id: q12
+  text: making a website accessible for screen reader users
+  candidates:
+  - card_id: hackernews:14872059
+    title: Better Websites through Accessibility
+    snippet: Better Websites through Accessibility
+  - card_id: hackernews:1241332
+    title: Tips to improve website accessibility
+    snippet: Tips to improve website accessibility
+  - card_id: hackernews:15062411
+    title: Improve Website Accessibility Using the Ambient Light API
+    snippet: Improve Website Accessibility Using the Ambient Light API
+  - card_id: hackernews:44663002
+    title: 'Ordering Without Barriers: Engineering Our Websites for Accessibility'
+    snippet: 'Ordering Without Barriers: Engineering Our Websites for Accessibility'
+  - card_id: hackernews:495062
+    title: Crowdsourced website accessibility via Herdict
+    snippet: Crowdsourced website accessibility via Herdict
+  - card_id: hackernews:38022721
+    title: Basic website accessibility, and why it matters
+    snippet: Basic website accessibility, and why it matters
+  - card_id: hackernews:6760464
+    title: Automated website accessibility monitoring. At last
+    snippet: Automated website accessibility monitoring. At last
+  - card_id: hackernews:31139986
+    title: Easy ways to improve your websites accessibility and performance
+    snippet: Easy ways to improve your websites accessibility and performance
+  - card_id: hackernews:35536221
+    title: Open source modules to make your website accessible
+    snippet: Open source modules to make your website accessible
+  - card_id: hackernews:22031138
+    title: Ta11y – modern website accessibility as a service
+    snippet: Ta11y – modern website accessibility as a service
+  - card_id: stackexchange:64409305
+    title: 'Rails: Self-referential associations have my head spinning'
+    snippet: 'Rails: Self-referential associations have my head spinning
+
+      I''m currently working on a small school project that utilizes Ruby on Rails
+      and I''m having some trouble getting my self-referential associati'
+  - card_id: stackexchange:43300422
+    title: Simultaneously "Add to Slack" and "Sign in with Slack"
+    snippet: 'Simultaneously "Add to Slack" and "Sign in with Slack"
+
+      I''m working on a Slack app that also links with a web app, which users can
+      log into using Slack. It''s very common for a new user to need to both '
+  - card_id: stackexchange:4623974
+    title: Design for Facebook authentication in an iOS app that also accesses a secured
+      web service
+    snippet: 'Design for Facebook authentication in an iOS app that also accesses
+      a secured web service
+
+      Goal:
+
+      Allow a user to authentication with Facebook into an iOS application which requires
+      access to a protecte'
+  - card_id: stackexchange:66849999
+    title: How to fix "No overload matches this call." error when using passport.serializeUser?
+    snippet: 'How to fix "No overload matches this call." error when using passport.serializeUser?
+
+      I''m developing passport.serializeUser with TypeScript.
+
+
+      passport.serializeUser((user: User, done) => {
+
+      done(null, u'
+  - card_id: hackernews:11446120
+    title: 'Apply HN: 128Highstreet – A Trip Planning App'
+    snippet: 'Apply HN: 128Highstreet – A Trip Planning App
+
+      Problems:
+
+      1. Planning a trip to a new place is usually tiresome, with reading a lot of
+      reviews on TripAdvisor, asking a lot of relatives or friends for su'
+  - card_id: stackexchange:4236279
+    title: Should I learn/use MapReduce, or some other type of parallelization for
+      this task?
+    snippet: 'Should I learn/use MapReduce, or some other type of parallelization
+      for this task?
+
+      After talking with a friend of mine from Google, I''d like to implement some
+      kind of Job/Worker model for updating my '
+  - card_id: stackexchange:67726174
+    title: Passport-local-mongoose serializeUser incorrect type
+    snippet: 'Passport-local-mongoose serializeUser incorrect type
+
+      I''m trying to use Passportjs, and mongoose for authentication but I am having
+      a hard time getting the correct type with typescript.
+
+
+      Passport.use(U'
+  - card_id: stackexchange:14661456
+    title: Modelling an application in Rails - mixing STI and polymorphic associations
+    snippet: 'Modelling an application in Rails - mixing STI and polymorphic associations
+
+      Please forgive me if this has been answered already but I''ve searched a lot
+      and still require some clarification.
+
+
+      I''m build'
+  - card_id: stackexchange:31017105
+    title: How do you set a default root object for subdirectories for a statically
+      hosted website on Cloudfront?
+    snippet: 'How do you set a default root object for subdirectories for a statically
+      hosted website on Cloudfront?
+
+      How do you set a default root object for subdirectories on a statically hosted
+      website on Cloudfr'
+  - card_id: hackernews:42654187
+    title: 'Show HN: Check if your website''s images have alt text'
+    snippet: 'Show HN: Check if your website''s images have alt text
+
+      I want to share something cool that we’ve been working on. If you’ve ever wondered
+      whether your website images have alt text or if you''re struggli'
+  - card_id: hackernews:42192090
+    title: 'Ask HN: What''s your recommended website accessibility tool?'
+    snippet: 'Ask HN: What''s your recommended website accessibility tool?
+
+      I''m looking to enhance my website''s accessibility and make it more inclusive
+      for all users. I''d love to hear from the HN community about you'
+  - card_id: hackernews:26578986
+    title: 'Ask HN: Critique a Council''s website accessibility. Pass or fail?'
+    snippet: 'Ask HN: Critique a Council''s website accessibility. Pass or fail?
+
+      In the UK I believe Councils are obliged by law to make information of public
+      interest as accessible as possible when it''s online. I''d'
+  - card_id: hackernews:22597958
+    title: Things to Improve Your Website Accessibility (Checklist)
+    snippet: Things to Improve Your Website Accessibility (Checklist)
+  - card_id: hackernews:14265486
+    title: A Brief History of Website Accessibility and the Law
+    snippet: A Brief History of Website Accessibility and the Law
+- id: q13
+  text: privacy friendly alternative to Google Analytics
+  candidates:
+  - card_id: hackernews:26843006
+    title: Simple and privacy-friendly alternative to Google Analytics
+    snippet: Simple and privacy-friendly alternative to Google Analytics
+  - card_id: hackernews:22707820
+    title: Privacy Friendly Analytics
+    snippet: Privacy Friendly Analytics
+  - card_id: hackernews:22792859
+    title: 'Plausible: Simple and privacy-friendly alternative to Google Analytics'
+    snippet: 'Plausible: Simple and privacy-friendly alternative to Google Analytics'
+  - card_id: hackernews:27604673
+    title: A list of privacy-friendly Google Analytics alternatives
+    snippet: A list of privacy-friendly Google Analytics alternatives
+  - card_id: hackernews:35576848
+    title: 'Plausible: Privacy-friendly Google Analytics alternative'
+    snippet: 'Plausible: Privacy-friendly Google Analytics alternative'
+  - card_id: hackernews:45654755
+    title: A privacy friendly analytics alternative for WordPress
+    snippet: A privacy friendly analytics alternative for WordPress
+  - card_id: hackernews:49866593
+    title: Visitors – Privacy-friendly Google Analytics alternative
+    snippet: Visitors – Privacy-friendly Google Analytics alternative
+  - card_id: hackernews:33290542
+    title: Free Alternative to Google Analytics
+    snippet: 'Free Alternative to Google Analytics
+
+      Hey Everyone,
+
+      could you recommend a free, privacy friendly, alternative to Google Analytics,
+      preferable in cloud?'
+  - card_id: hackernews:27127967
+    title: Conversion optimization and privacy-friendly alternative to Google Analytics
+    snippet: Conversion optimization and privacy-friendly alternative to Google Analytics
+  - card_id: hackernews:22727519
+    title: Plausible · Simple, privacy-friendly alternative to Google Analytics
+    snippet: Plausible · Simple, privacy-friendly alternative to Google Analytics
+  - card_id: stackexchange:56352560
+    title: If the important changes affect our use of Google Analytics?
+    snippet: 'If the important changes affect our use of Google Analytics?
+
+      I received an email from Google Analytics, but I don''t know if the changes
+      will affect our use of Google Analytics? Can you investigate if '
+  - card_id: hackernews:42840788
+    title: 'Show HN: Looking for a privacy-friendly analytics tool without monthly
+      fees?'
+    snippet: 'Show HN: Looking for a privacy-friendly analytics tool without monthly
+      fees?
+
+      Hey folks!
+
+      I created IndieData to solve a problem I faced: finding an affordable analytics
+      tool that respects user privacy '
+  - card_id: stackexchange:12837748
+    title: 'Analytics Google API Error 403: "User does not have any Google Analytics
+      Account"'
+    snippet: 'Analytics Google API Error 403: "User does not have any Google Analytics
+      Account"
+
+      I''m creating an script, based on Google Analytics step-by-step guide from this
+      page:
+
+
+      https://developers.google.com/an'
+  - card_id: hackernews:23779916
+    title: 'Show HN: Lightweight privacy-friendly alternative to Google Analytics
+      for $1/mo'
+    snippet: 'Show HN: Lightweight privacy-friendly alternative to Google Analytics
+      for $1/mo
+
+      Hello HN, I’m Bartek.
+
+      Nibspace is a lightweight, privacy-oriented alternative to Google Analytics.
+      It doesn’t use cookie'
+  - card_id: stackexchange:6667544
+    title: Why does Google +1 record my mouse movements?
+    snippet: 'Why does Google +1 record my mouse movements?
+
+      This is only on pages with a Google +1 box on my website:
+
+
+      It seems to be firing off an event on every mouse move. Anyone know what it
+      is doing? I searche'
+  - card_id: hackernews:19383941
+    title: 'Launch HN: Travelchime (YC W19) – Doc for travel planning with friends'
+    snippet: 'Launch HN: Travelchime (YC W19) – Doc for travel planning with friends
+
+      We''re Peter and Harry, and we''re building Travelchime (https://travelchime.com).
+
+      Travelchime is like Google Docs for planning vac'
+  - card_id: hackernews:22602714
+    title: 'Show HN: Friendly Analytics – The privacy friendly Google Analytics alternative'
+    snippet: 'Show HN: Friendly Analytics – The privacy friendly Google Analytics
+      alternative'
+  - card_id: stackexchange:21655774
+    title: Can I access other Google User's Calendars through the Google API v3
+    snippet: 'Can I access other Google User''s Calendars through the Google API v3
+
+      I would like to build an application that manages appointments in Google calendar
+      on behalf of my users when they are not logged in'
+  - card_id: github:repo:386039771
+    title: NestieGuilas/Marketing-Platform-
+    snippet: 'NestieGuilas/Marketing-Platform-
+
+      Marketing Platform Google Analytics Terms of Service These Google Analytics
+      Terms of Service (this "Agreement") are entered into by Google LLC ("Google")
+      and the entit'
+  - card_id: hackernews:25471139
+    title: Plausible Analytics – Simple, privacy-friendly alternative to Google Analytics
+    snippet: Plausible Analytics – Simple, privacy-friendly alternative to Google
+      Analytics
+  - card_id: hackernews:46731453
+    title: Plausible Analytics – Simple, privacy-friendly Google Analytics alternative
+    snippet: Plausible Analytics – Simple, privacy-friendly Google Analytics alternative
+  - card_id: github:repo:916747943
+    title: rybbit-io/rybbit
+    snippet: 'rybbit-io/rybbit
+
+      🐸 Rybbit - open-source and privacy-friendly alternative to Google Analytics
+      that is 10x more intuitive.
+
+      Topics: analytics, google-analytics, product-analytics, web-analytics
+
+      Stars: 13'
+  - card_id: hackernews:29483899
+    title: Plausible – Open-sourced privacy-friendly Google Analytics alternative
+    snippet: Plausible – Open-sourced privacy-friendly Google Analytics alternative
+- id: q14
+  text: sharing household chores fairly between roommates
+  candidates:
+  - card_id: hackernews:7817569
+    title: Dads Who Share in Household Chores Bolster Daughters’ Aspirations
+    snippet: Dads Who Share in Household Chores Bolster Daughters’ Aspirations
+  - card_id: github:issue:4490197642
+    title: 'Household / shared mode: multiple users on shared chores'
+    snippet: 'Household / shared mode: multiple users on shared chores
+
+      ## Problem
+
+      Daynest is strictly single-user. Couples and families cannot share a chore list
+      or see who completed what.
+
+
+      ## Proposed solution
+
+
+      **'
+  - card_id: github:repo:24977196
+    title: mpatibandla/FairNShare
+    snippet: 'mpatibandla/FairNShare
+
+      An Application for Fair and Share distribution of household chores
+
+      Stars: 1'
+  - card_id: github:repo:617170351
+    title: jerrydix/chores
+    snippet: 'jerrydix/chores
+
+      A flutter app for managing household chores in shared apartments
+
+      Stars: 2'
+  - card_id: github:issue:3049806683
+    title: research
+    snippet: 'research
+
+      # Home Tracking App Research
+
+
+      ## Idea Overview
+
+      A home tracking app designed to help individuals and families manage chores
+      like cleaning, laundry, and grocery shopping. The app aims to stream'
+  - card_id: github:repo:1422353134
+    title: ChoreStrike/ChoreStrike
+    snippet: 'ChoreStrike/ChoreStrike
+
+      Gamified household task management as a Nextcloud app — shared chores, fair
+      weekly plans, less reminding.
+
+      Topics: chores, family, gamification, household, nextcloud, nextcloud-'
+  - card_id: github:repo:1358931829
+    title: devotuoma/Household-Chores-Tool-
+    snippet: 'devotuoma/Household-Chores-Tool-
+
+      A tool for managing shared household chores.
+
+      Stars: 1'
+  - card_id: github:repo:1033046717
+    title: ts03085781/habit-home
+    snippet: 'ts03085781/habit-home
+
+      HabitHome is a chore-sharing tool designed for couples, roommates, and families,
+      making everyday household tasks feel fair, effortless, and even a little ritualistic.
+
+      Stars: 3'
+  - card_id: github:repo:306750506
+    title: leydere/ChoreApplication
+    snippet: 'leydere/ChoreApplication
+
+      C# WPF project application to track shared household chores
+
+      Stars: 1'
+  - card_id: github:repo:1462160324
+    title: RabbitZ0/our-household
+    snippet: 'RabbitZ0/our-household
+
+      Shared household management app for home, plans, groceries, bills, chores, and
+      notes. Data stored in the repo.
+
+      Stars: 1'
+  - card_id: github:issue:4187474225
+    title: '[REQ] Revert a completed chore back to pending'
+    snippet: '[REQ] Revert a completed chore back to pending
+
+      ### Feature area
+
+
+      Integration logic/state
+
+
+      ### Problem or use case
+
+
+      A chore is accidentally marked as `completed` (especially with `shared_first`
+      + `auto'
+  - card_id: github:issue:2523133686
+    title: Better sharing in Immich (feature freeze)
+    snippet: 'Better sharing in Immich (feature freeze)
+
+      Sharing precious photos and videos is an important part of immich, but right
+      now it is a bit confusing and limiting. There are some technical implications
+      to '
+  - card_id: github:issue:3792578703
+    title: 'Feature Request: Multi-Circle Support - View/Switch Between Circles'
+    snippet: 'Feature Request: Multi-Circle Support - View/Switch Between Circles
+
+      ## Problem
+
+
+      Users who are members of multiple circles (e.g., personal + shared household)
+      can only see tasks from one "active" circl'
+  - card_id: stackexchange:9688200
+    title: Difference between shared objects (.so), static libraries (.a), and DLL's
+      (.so)?
+    snippet: 'Difference between shared objects (.so), static libraries (.a), and
+      DLL''s (.so)?
+
+      I have been involved in some debate with respect to libraries in Linux, and
+      would like to confirm some things.
+
+
+      It is t'
+  - card_id: stackexchange:659013
+    title: Accessing a Shared File (UNC) From a Remote, Non-Trusted Domain With Credentials
+    snippet: 'Accessing a Shared File (UNC) From a Remote, Non-Trusted Domain With
+      Credentials
+
+      We''ve run into an interesting situation that needs solving, and my searches
+      have turned up nill. I therefore appeal to '
+  - card_id: stackexchange:54351852
+    title: accessing "Shared with me" with Colab
+    snippet: 'accessing "Shared with me" with Colab
+
+      I want to get access to the files in the Google Drive''s "Shared with me" directory.
+
+
+      In the Colab python notebook the following commands:
+
+
+      import os
+
+      from google.c'
+  - card_id: stackexchange:59826483
+    title: ASP.NET Core MVC Identity - Make data displayed to users limited depending
+      on what "group" they belong to?
+    snippet: 'ASP.NET Core MVC Identity - Make data displayed to users limited depending
+      on what "group" they belong to?
+
+      I have an application that is essentially a chore manager for households. Admins
+      and users ma'
+  - card_id: hackernews:41867886
+    title: Splito – Divide, Conquer and Enjoy Together
+    snippet: 'Splito – Divide, Conquer and Enjoy Together
+
+      Ever found yourself dreading the awkward moment when the bill arrives and no
+      one’s quite sure how to split it? Or maybe you’ve spent hours trying to figure '
+  - card_id: github:repo:83627775
+    title: Ekta17/ShareChores
+    snippet: 'Ekta17/ShareChores
+
+      This is an Android app which helps the people staying in a shared accommodation
+      to efficiently shared the household chores among themselves.
+
+      Stars: 1'
+  - card_id: github:repo:1039881315
+    title: souravseal99/RoomMate
+    snippet: 'souravseal99/RoomMate
+
+      A full-stack web app that helps roommates manage shared living more easily.
+      Track expenses, assign chores, manage inventory, and see household stats — all
+      in one place.
+
+      Topics: e'
+  - card_id: github:repo:1247037846
+    title: lucasazevedolc/SweepShare
+    snippet: 'lucasazevedolc/SweepShare
+
+      A REST API for distributing household chores in shared apartments (Wohngemeinschaften
+      - WGs).
+
+      Stars: 1'
+  - card_id: github:repo:1328089517
+    title: biancamagistrado/wg-buddy
+    snippet: 'biancamagistrado/wg-buddy
+
+      Shared household app for flatmates and families: shopping lists, chores and
+      a weekly overview.
+
+      Topics: express, fullstack, postgresql, prisma, react, rest-api, tailwindcss,
+      t'
+- id: q15
+  text: scheduling social media posts in advance
+  candidates:
+  - card_id: hackernews:41947986
+    title: Build a social media scheduling tool
+    snippet: Build a social media scheduling tool
+  - card_id: hackernews:49311853
+    title: Socync – Automatic social media posting and scheduling
+    snippet: Socync – Automatic social media posting and scheduling
+  - card_id: hackernews:42361853
+    title: Be careful when scheduling social media posts
+    snippet: Be careful when scheduling social media posts
+  - card_id: hackernews:8943993
+    title: 'Mass Planner: Social Media Scheduling for Facebook, Google , Twitter and
+      Pinterest'
+    snippet: 'Mass Planner: Social Media Scheduling for Facebook, Google , Twitter
+      and Pinterest'
+  - card_id: hackernews:42245494
+    title: Postiz – open-source social media scheduling tool
+    snippet: Postiz – open-source social media scheduling tool
+  - card_id: hackernews:29208263
+    title: Social media scheduling calendar for Twitter, FB and li
+    snippet: Social media scheduling calendar for Twitter, FB and li
+  - card_id: hackernews:42194248
+    title: 'Show HN: Postiz – open-source social media scheduling tool'
+    snippet: 'Show HN: Postiz – open-source social media scheduling tool'
+  - card_id: hackernews:38561511
+    title: 'Ask HN: What tool is the best for scheduling social media posts?'
+    snippet: 'Ask HN: What tool is the best for scheduling social media posts?'
+  - card_id: hackernews:24271513
+    title: Best Social Media Posting and Scheduling APIs of 2020
+    snippet: Best Social Media Posting and Scheduling APIs of 2020
+  - card_id: hackernews:47778368
+    title: 'Show HN: Agent first social media scheduling'
+    snippet: 'Show HN: Agent first social media scheduling'
+  - card_id: hackernews:46135237
+    title: DritalHub – Free Social Media Scheduling Tool for Agencies
+    snippet: 'DritalHub – Free Social Media Scheduling Tool for Agencies
+
+      Try DritalHub – The Best & FREE AI-Powered Social Media Scheduler in India.
+      Create, schedule & auto-post content across platforms with AI cap'
+  - card_id: stackexchange:41516821
+    title: AWS Lambda as a social media post scheduler? Single function with unique
+      data per scheduled event trigger?
+    snippet: 'AWS Lambda as a social media post scheduler? Single function with unique
+      data per scheduled event trigger?
+
+      I would like to use AWS Lambda as a social media post scheduler, but I can''t
+      find an elegant '
+  - card_id: hackernews:20799642
+    title: 'Tell HN: Facebook just deleted 1000s of business''s posts'
+    snippet: 'Tell HN: Facebook just deleted 1000s of business''s posts
+
+      I can''t find any articles about this online, but Facebook just deleted every
+      single post that was posted via Social Report. Social Report is a '
+  - card_id: hackernews:45789033
+    title: 'Show HN: Postflare AI – An AI-Powered Social Media Strategist and Bulk
+      Scheduler'
+    snippet: 'Show HN: Postflare AI – An AI-Powered Social Media Strategist and Bulk
+      Scheduler
+
+      Hi HN,
+
+      I’m Chandan Karn, co-founder of Postflare AI, an AI-powered SaaS that helps
+      creators and professionals automate '
+  - card_id: github:repo:1303996365
+    title: postmill-ai/postmill-app
+    snippet: 'postmill-ai/postmill-app
+
+      Open-source social media management platform with an integrated Creative Suite.
+      Design, publish, schedule, and engage across 45+ channels with AI-powered tools.
+      Self-host or u'
+  - card_id: hackernews:44125014
+    title: 'Show HN: PostLayer – Social media scheduling for startups (postlayer.co)'
+    snippet: 'Show HN: PostLayer – Social media scheduling for startups (postlayer.co)
+
+      Hi HN,
+
+      I''m launching PostLayer, a social media scheduling tool built specifically
+      for startups and solopreneurs. After struggli'
+  - card_id: hackernews:36116710
+    title: 'Show HN: I made a Reddit post scheduler in 83 dev hours'
+    snippet: 'Show HN: I made a Reddit post scheduler in 83 dev hours
+
+      Hey friends!
+
+      I’d like to introduce my latest product, Flashpost, a post scheduling tool for
+      Reddit. The free tier includes 5 free posts per mont'
+  - card_id: stackexchange:79794151
+    title: How to repeat a series of rows, changing their shared date?
+    snippet: 'How to repeat a series of rows, changing their shared date?
+
+      I''m using an app called OneUp to schedule social media posts, and trying to
+      set up a google sheet (here''s their page on that) to bulk schedu'
+  - card_id: hackernews:40316681
+    title: 'Show HN: I Made an AI Social Media Manager to Automate Content Creation'
+    snippet: 'Show HN: I Made an AI Social Media Manager to Automate Content Creation
+
+      Hey HN,
+
+      I am a Solopreneur, and I love building apps to automate boring tasks.
+
+      Over the years, I happened to have launched a cou'
+  - card_id: stackexchange:61617039
+    title: How to create a form for dealing with multiple django model objects
+    snippet: 'How to create a form for dealing with multiple django model objects
+
+      So I have a model Post with the following definition:
+
+
+      class Post(models.Model):
+
+      post_body = models.TextField()
+
+      user = models.Foreig'
+  - card_id: stackexchange:62318588
+    title: creating instagram posts (video and photos) on behalf of users server side
+      Scheduled
+    snippet: 'creating instagram posts (video and photos) on behalf of users server
+      side Scheduled
+
+      I wanted to create video or picture posts on behalf of an authenticated user
+      (i have their access token after they '
+  - card_id: stackexchange:78338582
+    title: How to schedule a facebook post in nextjs?
+    snippet: 'How to schedule a facebook post in nextjs?
+
+      I''m looking to make an app that can schedule and edit the post if needed a
+      scheduled API for posting text and images to social media.
+
+
+      In my application, I w'
+  - card_id: hackernews:12015662
+    title: 'Ask HN: Do you use a social media post scheduler? What for?'
+    snippet: 'Ask HN: Do you use a social media post scheduler? What for?
+
+      Hey HN,
+
+      I''m curious: do you use a social media scheduling tool like Buffer or Hootsuite
+      for your startup? Which one do you use, and what''s t'
+  - card_id: github:repo:1136454470
+    title: trypostit/trypost
+    snippet: 'trypostit/trypost
+
+      Open-source social media scheduler built for AI agents and the teams behind
+      them. Create, schedule and publish posts to every network through MCP or the
+      REST API, or write them yours'
+  - card_id: stackexchange:33269441
+    title: Lots of PHP processes running at the same time
+    snippet: 'Lots of PHP processes running at the same time
+
+      Requirements
+
+
+      I have a web app which allow users schedule some social media tasks like posting
+      on Facebook or Twitter.
+
+
+      Each user can tell the app to pub'
+  - card_id: stackexchange:79615910
+    title: How to request r_liteprofile and w_member_social permissions for LinkedIn
+      API without using Sign In with LinkedIn?
+    snippet: 'How to request r_liteprofile and w_member_social permissions for LinkedIn
+      API without using Sign In with LinkedIn?
+
+      I am developing a social media scheduling platform that enables businesses to
+      manage '
+  - card_id: hackernews:44162556
+    title: 'Show HN: PostPal – AI-powered social media content scheduler with brand
+      voice'
+    snippet: 'Show HN: PostPal – AI-powered social media content scheduler with brand
+      voice
+
+      PostPal is an AI-powered social media content creation and management platform
+      that helps creators and businesses generate'
+- id: q16
+  text: onboarding new developers to a large codebase
+  candidates:
+  - card_id: hackernews:27820840
+    title: 'The Guide to Onboarding New Developers: Industry Best Practices'
+    snippet: 'The Guide to Onboarding New Developers: Industry Best Practices'
+  - card_id: hackernews:29354396
+    title: Optimize local dev environments for better onboarding
+    snippet: Optimize local dev environments for better onboarding
+  - card_id: hackernews:31165542
+    title: Smooth Developer Onboarding Is as Important as Code Readability
+    snippet: Smooth Developer Onboarding Is as Important as Code Readability
+  - card_id: hackernews:27817281
+    title: 'Guide to Onboarding New Developers: Industry Best Practices'
+    snippet: 'Guide to Onboarding New Developers: Industry Best Practices'
+  - card_id: hackernews:13819672
+    title: How to Onboard Your Newly-Hired Developers
+    snippet: How to Onboard Your Newly-Hired Developers
+  - card_id: hackernews:17682178
+    title: 'Breadcrumbs and Carrots: Optimizing Developer Onboarding'
+    snippet: 'Breadcrumbs and Carrots: Optimizing Developer Onboarding'
+  - card_id: hackernews:13813631
+    title: 'Creating maintainable software: easy developer onboarding'
+    snippet: 'Creating maintainable software: easy developer onboarding'
+  - card_id: hackernews:45611761
+    title: 'Changing my mind on developer onboarding: code vs. product'
+    snippet: 'Changing my mind on developer onboarding: code vs. product'
+  - card_id: hackernews:7604408
+    title: 'Stack Overflow: The Importance of Onboarding Developers'
+    snippet: 'Stack Overflow: The Importance of Onboarding Developers'
+  - card_id: hackernews:36060042
+    title: 'Engineering onboarding: a major (and overlooked) way to improve dev productivity'
+    snippet: 'Engineering onboarding: a major (and overlooked) way to improve dev
+      productivity'
+  - card_id: stackexchange:39825634
+    title: How override ASP.NET Core Identity's password policy
+    snippet: 'How override ASP.NET Core Identity''s password policy
+
+      By default, ASP.NET Core Identity''s password policy require at least one special
+      character, one uppercase letter, one number, ...
+
+
+      How can I change'
+  - card_id: hackernews:4009516
+    title: 'Job posting: Columbia Missouri'
+    snippet: 'Job posting: Columbia Missouri
+
+      Senior Java Developer
+
+      Traxia of Columbia, Missouri is Cutting Edge Software Company for the Resale,
+      Consignment and Antique Mall industry. The Company has been in in Bus'
+  - card_id: stackexchange:26500461
+    title: How to access ArrayList from another class
+    snippet: 'How to access ArrayList from another class
+
+      OK i have multiple Java files but only looking at 2 at the moment and i am doing
+      a GUI program.
+
+      I have an arraylist of Landlords in one file with a getLandlo'
+  - card_id: hackernews:43417368
+    title: 'Show HN: AI-Powered Documentation Generator for Legacy Codebases'
+    snippet: 'Show HN: AI-Powered Documentation Generator for Legacy Codebases
+
+      As a former CIO who managed teams working with millions of lines of legacy code
+      (Visual Basic, Sybase, Oracle Forms, and worse), I feel'
+  - card_id: stackexchange:13011234
+    title: Visual Basic Overload resolution failed because no accessible 'New' can
+      be called, error
+    snippet: 'Visual Basic Overload resolution failed because no accessible ''New''
+      can be called, error
+
+      I have this code from this question:
+
+
+      Generate a PDF file as system.net.mail.attachment using Memory Stream
+
+
+      to'
+  - card_id: stackexchange:1556921
+    title: Google Map API v3 — set bounds and center
+    snippet: 'Google Map API v3 — set bounds and center
+
+      I''ve recently switched to Google Maps API V3. I''m working of a simple example
+      which plots markers from an array, however I do not know how to center and zoom '
+  - card_id: stackexchange:66977524
+    title: How to Make a Multiple Choice in Java GUI's
+    snippet: 'How to Make a Multiple Choice in Java GUI''s
+
+      This program is supposed to be for someone who wants to make a reservation for
+      a banquet hall and asks the user to answer some simple questions about the ev'
+  - card_id: github:issue:243674390
+    title: Bookshelf Next - New Project Organisation, call for developers and ideas
+    snippet: "Bookshelf Next - New Project Organisation, call for developers and ideas\n\
+      Hello Developers!\r\n\r\nLast month the project creator and main maintainer\
+      \ @tgriesser has granted administrative power and ownersh"
+  - card_id: hackernews:26389517
+    title: 'Ask HN: Great Developer Onboarding?'
+    snippet: 'Ask HN: Great Developer Onboarding?
+
+      Hello HN,
+
+      At work, I am working on improving new developer onboarding.
+
+      What are the most effective practices that you use or have experienced that
+      let a new develop'
+  - card_id: hackernews:36403014
+    title: 'Show HN: Inngest – Developer platform for background jobs and workflows'
+    snippet: 'Show HN: Inngest – Developer platform for background jobs and workflows
+
+      Hi HN! We’re Dan and Tony - founders of Inngest (https://www.inngest.com/).
+      Inngest is a developer platform and toolchain for de'
+  - card_id: hackernews:46264211
+    title: 'Show HN: CodeContext – Cut developer onboarding time from months to weeks'
+    snippet: 'Show HN: CodeContext – Cut developer onboarding time from months to
+      weeks
+
+      Hey HN!
+
+      I''m Shivansh, and I built CodeContext to solve a problem every growing engineering
+      team faces: new developers taking 2'
+  - card_id: hackernews:17010291
+    title: 'Ask HN: How do you automate developer onboarding?'
+    snippet: 'Ask HN: How do you automate developer onboarding?
+
+      What tools do you use to automate the on boarding of new developers, and the
+      setup of new machines?
+
+      We have a bunch of dependencies that need to be in'
+  - card_id: hackernews:45594964
+    title: 'Show HN: An agent that makes onboarding easy. The MVP we built at BigBerlinHack'
+    snippet: 'Show HN: An agent that makes onboarding easy. The MVP we built at BigBerlinHack
+
+      My cofounder and I (two engineers from France) took part in {Tech: Europe}’s
+      Big Berlin Hackathon this weekend. It was a'
+  - card_id: hackernews:27838128
+    title: 'The Guide to Onboarding New Developers: How to Plan the First 90 Days'
+    snippet: 'The Guide to Onboarding New Developers: How to Plan the First 90 Days'
+  - card_id: stackexchange:748503
+    title: How do you introduce unit testing into a large, legacy (C/C++) codebase?
+    snippet: 'How do you introduce unit testing into a large, legacy (C/C++) codebase?
+
+      We have a large, multi-platform application written in C. (with a small but
+      growing amount of C++) It has evolved over the year'
+- id: q17
+  text: generating invoices for a one person business
+  candidates:
+  - card_id: hackernews:46012153
+    title: 'Workbass: Free Invoice-Generating Software for Modern Businesses'
+    snippet: 'Workbass: Free Invoice-Generating Software for Modern Businesses
+
+      In today’s fast-moving business world, getting paid on time is essential. Whether
+      you’re a freelancer, agency, entrepreneur, or small b'
+  - card_id: hackernews:43973785
+    title: 'Show HN: A tool to simplify invoicing in Stripe'
+    snippet: 'Show HN: A tool to simplify invoicing in Stripe
+
+      I use Stripe a lot and when it comes to invoicing, it can become tedious and
+      expensive when running multiple Stripe accounts. Stripe charges 0.4% often '
+  - card_id: hackernews:404344
+    title: 'Ask HN: How do you invoice - especially you freelancers out there?'
+    snippet: 'Ask HN: How do you invoice - especially you freelancers out there?
+
+      Hi guys, I''m a relatively young bloke who does some freelance web development
+      around my university and part-time job. This mainly mea'
+  - card_id: hackernews:15187532
+    title: Invoicing tool build for freelance web developers
+    snippet: Invoicing tool build for freelance web developers
+  - card_id: hackernews:46135247
+    title: 'Show HN: A $20/year invoicing tool for solo developers (simple, fast,
+      no bloat)'
+    snippet: 'Show HN: A $20/year invoicing tool for solo developers (simple, fast,
+      no bloat)
+
+      Hi HN! I built a super lightweight invoicing platform for solo developers, freelancers,
+      and one-person businesses. Most '
+  - card_id: hackernews:44431761
+    title: 'Show HN: InvoiceFast – Generate clean invoices in seconds for freelancers'
+    snippet: 'Show HN: InvoiceFast – Generate clean invoices in seconds for freelancers
+
+      Hi HN,
+
+      I built InvoiceFast, a minimal tool that helps freelancers generate clean, compliant
+      invoices in seconds without the fr'
+  - card_id: stackexchange:59258757
+    title: Generating invoice from Google Sheets
+    snippet: 'Generating invoice from Google Sheets
+
+      I have a Google spreadsheet in which I record my freelance jobs. I have it set
+      up that each line calculates whether it is paid for. (Payments are pulled from
+      a se'
+  - card_id: github:repo:781006509
+    title: pranavp10/invoice-generator
+    snippet: 'pranavp10/invoice-generator
+
+      This project provides a user-friendly invoice generation tool for freelancers,
+      small businesses, and contractors. Create professional, customized invoices
+      quickly and easil'
+  - card_id: stackexchange:1575875
+    title: how to generate an invoice
+    snippet: 'how to generate an invoice
+
+      I have started freelancing and a client has asked for an invoice.
+
+
+      Do you have a favorite tool for generating invoices? I am after something that
+      I can use from Linux (eithe'
+  - card_id: hackernews:44463431
+    title: 'Show HN: A tool to simplify invoicing in Stripe (invoicelyapp.com)'
+    snippet: 'Show HN: A tool to simplify invoicing in Stripe (invoicelyapp.com)
+
+      I built a Stripe tool that lets your customers generate their own editable invoices
+      for past & new payments, from your connected Stri'
+  - card_id: hackernews:43221364
+    title: 'Show HN: Speedvoice – Effortlessly manage invoices, receipts and stats'
+    snippet: 'Show HN: Speedvoice – Effortlessly manage invoices, receipts and stats
+
+      Hi HN! I’m Abdulah, the founder of Speedvoice. I created this intuitive invoicing
+      tool initially to manage my business billing mo'
+  - card_id: github:issue:228066618
+    title: '[Feature-Request] Compliance with German law for invoicing systems'
+    snippet: '[Feature-Request] Compliance with German law for invoicing systems
+
+      Hi everyone. Just to make sure: **What follows is no legal advice, but my personal
+      opinion based on legal advice I have received myse'
+  - card_id: github:issue:31536483
+    title: Proforma invoicing support
+    snippet: 'Proforma invoicing support
+
+      In America you can to issue an invoice even if you are unsure if someone will
+      pay. This is different in Europe. When you issue an invoice in Europe it has
+      to be paid or else'
+  - card_id: hackernews:44462371
+    title: 'Show HN: InvoiceFast – Generate clean invoices instantly, pay per use'
+    snippet: 'Show HN: InvoiceFast – Generate clean invoices instantly, pay per use
+
+      HN,
+
+      I built InvoiceFast because I was frustrated with bloated invoicing tools for
+      freelancers and small businesses. Most invoicing'
+  - card_id: hackernews:37819690
+    title: 'Transforming Workflows: How AI Is Streamlining Your Workflow or Business'
+    snippet: 'Transforming Workflows: How AI Is Streamlining Your Workflow or Business
+
+      AI tools and applications have become an indispensable part of organizations,
+      helping them to improve their workflows and busin'
+  - card_id: hackernews:44421674
+    title: 'Show HN: InvoiceFast – Generate clean, compliant invoices in seconds'
+    snippet: 'Show HN: InvoiceFast – Generate clean, compliant invoices in seconds
+
+      Hi HN,
+
+      I built InvoiceFast, a minimalist, paid tool that helps freelancers and small
+      businesses generate professional, compliant in'
+  - card_id: hackernews:44645666
+    title: 'Show HN: Invoicebloom.io – Professional Invoicing and CRM'
+    snippet: 'Show HN: Invoicebloom.io – Professional Invoicing and CRM
+
+      Hey Ya''ll!
+
+      My name is Steven and Im launching invoicebloom.io for Professional Invoicing
+      & CRM for Small Businesses & Freelancers. Im a softwa'
+  - card_id: hackernews:45740441
+    title: 'Show HN: Noodle Seed – Create ChatGPT Apps for businesses to reach 800M
+      users'
+    snippet: 'Show HN: Noodle Seed – Create ChatGPT Apps for businesses to reach 800M
+      users
+
+      Hi HN! I’m Uzair, Founding Engineer of Noodle Seed. We enable businesses to
+      deploy native apps inside ChatGPT conversation'
+  - card_id: hackernews:40389017
+    title: 'Show HN: Invoice Master – A Simple Tool for Managing Freelance Invoices'
+    snippet: 'Show HN: Invoice Master – A Simple Tool for Managing Freelance Invoices
+
+      Hi HN,
+
+      I’m excited to share a project I’ve been working on: [Invoice Master](https://www.invoicemaster.org).
+
+      As a freelancer, I '
+- id: q18
+  text: finding volunteers for a local event
+  candidates:
+  - card_id: hackernews:5405637
+    title: Creating an In-person Community around online courses
+    snippet: Creating an In-person Community around online courses
+  - card_id: hackernews:12009400
+    title: Useful daily standup meetings for remote teams
+    snippet: Useful daily standup meetings for remote teams
+  - card_id: hackernews:22655619
+    title: What will help? Coordinating volunteers and people needing help due to
+      Covid-19
+    snippet: What will help? Coordinating volunteers and people needing help due to
+      Covid-19
+  - card_id: hackernews:20635946
+    title: We Started a $1M Event Ticketing Platform from Spain
+    snippet: We Started a $1M Event Ticketing Platform from Spain
+  - card_id: hackernews:7259683
+    title: How to Run a Remote Team Standup Meeting
+    snippet: How to Run a Remote Team Standup Meeting
+  - card_id: hackernews:1541773
+    title: Announcing a distributed widget for event ticketing
+    snippet: Announcing a distributed widget for event ticketing
+  - card_id: hackernews:15283460
+    title: A guide to remote team meetings
+    snippet: A guide to remote team meetings
+  - card_id: hackernews:42756430
+    title: Building an Event Ticketing App for Africa and Beyond
+    snippet: Building an Event Ticketing App for Africa and Beyond
+  - card_id: hackernews:49031869
+    title: 'ZonePlan: A free global meeting planner for remote teams'
+    snippet: 'ZonePlan: A free global meeting planner for remote teams'
+  - card_id: hackernews:15340822
+    title: How to run a remote team meeting
+    snippet: How to run a remote team meeting
+  - card_id: stackexchange:48801426
+    title: Create objects based on date and time
+    snippet: 'Create objects based on date and time
+
+      I have an Event model, and each event will have different shows.
+
+
+      class Event(models.Model):
+
+      title = models.CharField(max_length=200)
+
+
+      class Show(models.Model):
+
+      e'
+  - card_id: stackexchange:30825577
+    title: Volunteer coordination system for modelling natural disaster emergencies
+    snippet: 'Volunteer coordination system for modelling natural disaster emergencies
+
+      This model is a system model of centralized coordination of volunteers for the
+      Response Phase of a volcanic eruption. Agent (Vo'
+  - card_id: hackernews:11477356
+    title: 'Apply HN: Natch – Localized Farmers and Artisans Marketplace'
+    snippet: 'Apply HN: Natch – Localized Farmers and Artisans Marketplace
+
+      An online farmer''s market where individuals can buy and sell the things they
+      produce to people in their local marketplace. Each locality wi'
+  - card_id: stackexchange:3787555
+    title: How to find out which JavaScript events fired?
+    snippet: 'How to find out which JavaScript events fired?
+
+      I have a select list:
+
+
+      <select id="filter">
+
+      <option value="Open" selected="selected">Open</option>
+
+      <option value="Closed">Closed</option>
+
+      </select>
+
+
+      When'
+  - card_id: stackexchange:4801628
+    title: one table or many for many different but interacting events?
+    snippet: 'one table or many for many different but interacting events?
+
+      I''m creating an application that as its core function tracks various data over
+      time (blood glucose levels, insulin dosages, food intake etc'
+  - card_id: stackexchange:35859549
+    title: Saving datetime in UTC isn't accurate sometimes
+    snippet: 'Saving datetime in UTC isn''t accurate sometimes
+
+      In general, best practice when dealing with dates is to store them in UTC and
+      convert back to whatever the user expects within the application layer.
+
+
+      T'
+  - card_id: stackexchange:37283885
+    title: preventing DST shift with moment.js for recurring events
+    snippet: 'preventing DST shift with moment.js for recurring events
+
+      The system I''m building has an events component and part of that is the ability
+      to create recurring events. In my database, I''m storing all eve'
+  - card_id: stackexchange:40802701
+    title: Is there an API method in Slack-Api to set (change) Events API Request
+      URLs so I can do this in code?
+    snippet: 'Is there an API method in Slack-Api to set (change) Events API Request
+      URLs so I can do this in code?
+
+      To use Events API for Slack App development, there is a setting for "Events
+      API Request URLs" as d'
+  - card_id: stackexchange:73443938
+    title: In Event Sourced systems, how do you deal with adding past events. Is ES
+      right choice for such scenario?
+    snippet: 'In Event Sourced systems, how do you deal with adding past events. Is
+      ES right choice for such scenario?
+
+      All of the cases of Event Sourced systems I encountered (both real-world cases
+      and example scen'
+  - card_id: github:issue:1310470032
+    title: '[CAL-130] All CalDav Issues here!'
+    snippet: '[CAL-130] All CalDav Issues here!
+
+      ## An updated CalDAV issue checklist
+
+
+      * [x] Nextcloud not syncing busy times #6756
+
+      * [x] Unclear error forwarding with CalDAV slow servers #6313
+
+      https://github.com/ca'
+  - card_id: hackernews:1167793
+    title: Ask HN:Product Focus Help
+    snippet: 'Ask HN:Product Focus Help
+
+      Hi HN,
+
+      For the past couple of weeks, I''ve been working on a couple products in the
+      event/ticketing market. I need to buckle down and focus on one specific area,
+      and I''m havin'
+  - card_id: hackernews:1330409
+    title: 'Tell HN: Take My Idea - A Social Calendar'
+    snippet: 'Tell HN: Take My Idea - A Social Calendar
+
+      I was just now reading through the comments in the ask HN thread about a Facebook
+      alternative and read a reply saying that there lacks a service that really n'
+  - card_id: hackernews:17770120
+    title: 'Ask HN: Any event organizers here? (Ticketing questions)'
+    snippet: 'Ask HN: Any event organizers here? (Ticketing questions)
+
+      We are a young startup building a ticketing service. At the moment, we are researching
+      the organizing/ticket selling side. Anyone here with exp'
+  - card_id: hackernews:5604281
+    title: 'Wanted: 1 More Awesome Ping Pong Host'
+    snippet: 'Wanted: 1 More Awesome Ping Pong Host
+
+      Silicon Valley Pong - The Basics
+
+      The benefits of hosting are-
+
+      Logo and Link featured in all event promos including event landing page, ticketing
+      page, and other P'
+  - card_id: stackexchange:30156650
+    title: Derive two hours time blocks from start and end time fields
+    snippet: 'Derive two hours time blocks from start and end time fields
+
+      I have a table in Microsoft Access that has a list of volunteers for an event.
+      The table contains fields such as name, phone number, etc. Th'
+  - card_id: hackernews:8179419
+    title: 'Show HN: VETS – Volunteer Effort Tracking System'
+    snippet: 'Show HN: VETS – Volunteer Effort Tracking System
+
+      About 5 years ago I volunteered to help our local SPCA (Society for the Prevention
+      of Cruelty to Animals) build a computerized system for tracking hour'
+  - card_id: hackernews:47373821
+    title: Contribute to an Open-Source Project
+    snippet: 'Contribute to an Open-Source Project
+
+      Hi everyone,
+
+      We are Vanashree Gramvikas Pratishthan, a grassroots NGO in India working in
+      tree plantation, environmental protection, and community welfare initiati'
+  - card_id: github:repo:10598733
+    title: anoopr/flood
+    snippet: 'anoopr/flood
+
+      An SMS based volunteer coordination application built on Foursquare and Twilio
+
+      Stars: 5'
+- id: q19
+  text: creating and selling an online course
+  candidates:
+  - card_id: hackernews:28954899
+    title: How I Made $35k Selling My First Online Course – A Retrospect
+    snippet: How I Made $35k Selling My First Online Course – A Retrospect
+  - card_id: hackernews:29741392
+    title: Choice and opportunity for online course creators
+    snippet: Choice and opportunity for online course creators
+  - card_id: hackernews:29508079
+    title: The all-in-one platform for creating and selling your programming courses
+      online
+    snippet: The all-in-one platform for creating and selling your programming courses
+      online
+  - card_id: hackernews:5405637
+    title: Creating an In-person Community around online courses
+    snippet: Creating an In-person Community around online courses
+  - card_id: hackernews:25893817
+    title: Courses to improve your online presence and learn content creation
+    snippet: Courses to improve your online presence and learn content creation
+  - card_id: hackernews:9559960
+    title: Everything you wanted to know about creating a $100k online course
+    snippet: Everything you wanted to know about creating a $100k online course
+  - card_id: hackernews:28077199
+    title: 'Everything I ever learned about creating online courses. 1: Product Development'
+    snippet: 'Everything I ever learned about creating online courses. 1: Product
+      Development'
+  - card_id: hackernews:42500833
+    title: 'CourseReel AI Max Review: Transform Your Course Creation Effortlessly'
+    snippet: 'CourseReel AI Max Review: Transform Your Course Creation Effortlessly
+
+      The global online course market is growing rapidly, expected to reach $325 billion
+      by 2025. However, creating professional and eng'
+  - card_id: hackernews:6195175
+    title: 'Ask HN: Making a course on development from novice to employable?'
+    snippet: 'Ask HN: Making a course on development from novice to employable?
+
+      I am considering creating an online course that would teach web development,
+      from novice to employable. It would use videos, screencas'
+  - card_id: hackernews:8762563
+    title: 'Show HN: My new online course walks you through creating an entire Laravel
+      app'
+    snippet: 'Show HN: My new online course walks you through creating an entire Laravel
+      app'
+  - card_id: hackernews:28475431
+    title: 'Show HN: Build and sell truly interactive in-browser coding courses'
+    snippet: 'Show HN: Build and sell truly interactive in-browser coding courses
+
+      Hey HN, I''m Mehul, founder of codedamn. I''m glad to release codedamn creator
+      (https://creator.codedamn.com/) in public beta today - '
+  - card_id: hackernews:26308434
+    title: 'Show HN: Tutorpass – Create online courses and build a learning community'
+    snippet: 'Show HN: Tutorpass – Create online courses and build a learning community
+
+      I am working on an course creator and community management platform called Tutorpass.
+
+      I''m taking up beta sign-ups at https://w'
+  - card_id: hackernews:22951747
+    title: 'Ask HN: What are new Tools to help create online course?'
+    snippet: 'Ask HN: What are new Tools to help create online course?
+
+      I have been looking at newer tools that people have posted in Hacker news to
+      use them in creation of online courses. I hope to create an online'
+  - card_id: stackexchange:62679211
+    title: MERN app fails to run "heroku-postbuild" script while being deployed to
+      Heroku
+    snippet: 'MERN app fails to run "heroku-postbuild" script while being deployed
+      to Heroku
+
+      Everything runs just fine until I try to deploy the app to the Heroku. After
+      logging in, these are the terminal commands '
+  - card_id: hackernews:13157306
+    title: 'Ask HN: What online course platforms have you used to *take* courses?'
+    snippet: 'Ask HN: What online course platforms have you used to *take* courses?
+
+      Another thread is asking about platform recommendations for creating a course,
+      but I firmly believe in going to where customers ar'
+  - card_id: stackexchange:13257826
+    title: Efficient scheduling of university courses
+    snippet: 'Efficient scheduling of university courses
+
+      I''m currently working on a website that will allow students from my university
+      to automatically generate valid schedules based on the courses they''d like
+      to '
+  - card_id: hackernews:28346873
+    title: 'Launch HN: KaiPod Learning (YC S21) – A physical place for online schoolers'
+    snippet: 'Launch HN: KaiPod Learning (YC S21) – A physical place for online schoolers
+
+      My name is Amar Kumar and I’m the founder of KaiPod Learning (http://www.kaipodlearning.com).
+      We provide a physical place fo'
+  - card_id: stackexchange:12538510
+    title: Getting 'DatabaseOperations' object has no attribute 'geo_db_type' error
+      when doing a syncdb
+    snippet: 'Getting ''DatabaseOperations'' object has no attribute ''geo_db_type''
+      error when doing a syncdb
+
+      I''m attempting to run heroku run python manage.py syncdb on my GeoDjango app
+      on Heroku, but I get the follo'
+  - card_id: hackernews:13151248
+    title: 'Ask HN: Best platform for creating an online course?'
+    snippet: 'Ask HN: Best platform for creating an online course?
+
+      In terms of quality of participant experience, attracting an audience, ease
+      of course creation, and (of course) fair royalty fees.'
+  - card_id: hackernews:34957061
+    title: 'Show HN: AI course creator for micro-learning'
+    snippet: 'Show HN: AI course creator for micro-learning
+
+      Our team (MCG) has built an AI powered solution that creates a complete, highly
+      accurate & ready-to-share mini-course. We believe this feature is making t'
+  - card_id: hackernews:17883880
+    title: 'Ask HN: How about creating an indie alternative to Udemy?'
+    snippet: 'Ask HN: How about creating an indie alternative to Udemy?
+
+      The landscape for online course creators is not satisfying.
+
+      The most significant player is Udemy. The problem with Udemy is that I can''t
+      build'
+- id: q20
+  text: summarizing research papers quickly
+  candidates:
+  - card_id: hackernews:18213212
+    title: Summary of research papers
+    snippet: Summary of research papers
+  - card_id: hackernews:29066307
+    title: Summary of 28 Research Papers in Natural Language Processing
+    snippet: Summary of 28 Research Papers in Natural Language Processing
+  - card_id: hackernews:11542003
+    title: 'Show HN: A site for sharing short summaries of research papers'
+    snippet: 'Show HN: A site for sharing short summaries of research papers'
+  - card_id: hackernews:16092502
+    title: 'Digests: non-technical summaries of research papers'
+    snippet: 'Digests: non-technical summaries of research papers'
+  - card_id: github:repo:790806677
+    title: Krishna18062005/Research-paper-Summary
+    snippet: 'Krishna18062005/Research-paper-Summary
+
+      The Research Paper Summary Project automates the summarization of research papers
+      using Python and Natural Language Processing (NLP). It extracts key information'
+  - card_id: hackernews:11523467
+    title: Make research accessible Publish, read, and vote on research paper summaries
+    snippet: Make research accessible Publish, read, and vote on research paper summaries
+  - card_id: hackernews:37633024
+    title: AI research papers summaries and highlights (Aug to Sep)
+    snippet: AI research papers summaries and highlights (Aug to Sep)
+  - card_id: hackernews:45737196
+    title: 'Lumi: Using LLMs to annotate ArXiv papers with summaries, refs, and inline
+      Q&A'
+    snippet: 'Lumi: Using LLMs to annotate ArXiv papers with summaries, refs, and
+      inline Q&A'
+  - card_id: hackernews:10416961
+    title: Studies.Show – 140 character summaries of interesting research papers
+    snippet: Studies.Show – 140 character summaries of interesting research papers
+  - card_id: hackernews:30002273
+    title: 'A new use for AI: summarizing scientific research for seven-year-olds'
+    snippet: 'A new use for AI: summarizing scientific research for seven-year-olds'
+  - card_id: hackernews:35547522
+    title: 'Show HN: I’m building an autonomous business run by ChatGPT'
+    snippet: 'Show HN: I’m building an autonomous business run by ChatGPT
+
+      Hey HN!!
+
+      I just shipped a project called Airfeed: https://airfeed.co/
+
+      Here''s how it works:
+
+      1. You tell it the research topics you''re interes'
+  - card_id: hackernews:46119932
+    title: 'Show HN: Doomscrolling Research Papers'
+    snippet: 'Show HN: Doomscrolling Research Papers
+
+      Hi HN,
+
+      Would love your thoughts on Open Paper Digest. It’s a mobile feed that let’s
+      you “doomscroll” through summaries of popular papers that were published rece'
+  - card_id: hackernews:46702372
+    title: 'Show HN: Kerns – Research that compounds instead of resetting'
+    snippet: 'Show HN: Kerns – Research that compounds instead of resetting
+
+      When I do real research — reading papers, books, or trying to understand a complex
+      topic — it never happens in one sitting.
+
+      I explore a bi'
+  - card_id: hackernews:41027669
+    title: 'Show HN: SmartXiv: AI-Powered ArXiv Digest with Personalized Recommendations'
+    snippet: 'Show HN: SmartXiv: AI-Powered ArXiv Digest with Personalized Recommendations
+
+      As a researcher, I created SmartXiv to solve a problem I faced every day: keeping
+      up with the overwhelming number of resear'
+  - card_id: hackernews:44560974
+    title: 'Show HN: SciCrumb – 3-minute podcasts from the latest research papers'
+    snippet: 'Show HN: SciCrumb – 3-minute podcasts from the latest research papers
+
+      Hi HN!
+
+      I’ve been exploring how to make scientific research more accessible.
+
+      Academic papers are powerful but hard for non-speciali'
+  - card_id: hackernews:45891092
+    title: 'Show HN: Project AELLA – Open LLMs for structuring 100M research papers'
+    snippet: 'Show HN: Project AELLA – Open LLMs for structuring 100M research papers
+
+      We''re releasing Project AELLA - an open-science initiative to make scientific
+      knowledge more accessible through AI-generated str'
+  - card_id: hackernews:46769169
+    title: 'Show HN: I built Goodreads for academic papers to help my wife survive
+      her PhD'
+    snippet: 'Show HN: I built Goodreads for academic papers to help my wife survive
+      her PhD
+
+      My wife recently started her PhD and while she uses Zotero as a citation manager,
+      she was really missing a tool for keepi'
+  - card_id: stackexchange:74267227
+    title: What's the best way to provide alternate headings for purposes of screen
+      reader navigation?
+    snippet: 'What''s the best way to provide alternate headings for purposes of screen
+      reader navigation?
+
+      I have been tasked with marking up a document whose visual headings have been
+      authored something like:
+
+
+      Our '
+  - card_id: hackernews:22983723
+    title: 'Ask HN: Which research papers are on your to-read list?'
+    snippet: 'Ask HN: Which research papers are on your to-read list?
+
+      Hi! I built a platform to create interactive summaries of interesting research
+      papers and patents.
+
+      Please share the research papers on your to-r'
+  - card_id: stackexchange:28072231
+    title: 'Text summarization: how to choose the right n-gram size'
+    snippet: 'Text summarization: how to choose the right n-gram size
+
+      I am working on summarizing texts, using nltk library I am able to extract bigrams
+      unigrams and trigrams and order them by frequency
+
+
+      As I am ve'
+  - card_id: hackernews:40780514
+    title: 'Show HN: I''ve been working on an AI driven reference manager for research
+      papers'
+    snippet: 'Show HN: I''ve been working on an AI driven reference manager for research
+      papers
+
+      Been building this for around a year and a half now. Essentially acts as a reference
+      manager similar to Zotero or Mende'
+  - card_id: hackernews:45255975
+    title: 'Show HN: Summarize Any Article, Paper, or Video in 5 Bullet Points'
+    snippet: 'Show HN: Summarize Any Article, Paper, or Video in 5 Bullet Points
+
+      Built a tool that turns long-form content (articles, PDFs, YouTube videos) into
+      5 key points. Quick way to get the gist before diving'
+  - card_id: hackernews:47110774
+    title: 'Show HN: PaiperSwipe – Crowdsourcing AI summaries for 250M+ research papers'
+    snippet: 'Show HN: PaiperSwipe – Crowdsourcing AI summaries for 250M+ research
+      papers
+
+      Put together a tool for quickly browsing and filtering the Openalex library
+      of research papers. Would love to get some feedb'
+  - card_id: hackernews:13751748
+    title: Help Crowdsource Summaries for ICML AI Research Papers
+    snippet: 'Help Crowdsource Summaries for ICML AI Research Papers
+
+      Hey HN!
+
+      We''re working with Jack Clark at OpenAI to try and get the community to crowdsource
+      summaries for the most recent papers for ICML. This w'
+  - card_id: hackernews:39242128
+    title: 'Show HN: Summarywithai.com – Useful, formatted summaries for long PDFs'
+    snippet: 'Show HN: Summarywithai.com – Useful, formatted summaries for long PDFs
+
+      Hey HN!
+
+      I tried a number of AI document summary tools and encountered a few issues
+
+      - summaries fail to capture all the core ideas'
+  - card_id: hackernews:47578962
+    title: 'Show HN: I built a simpler way to follow research papers–AI summaries
+      and emails'
+    snippet: 'Show HN: I built a simpler way to follow research papers–AI summaries
+      and emails
+
+      In 2021, after getting covid, I ended up dealing with lingering symptoms that
+      pushed me into reading PubMed for the fir'
+- id: q21
+  text: reducing email overload and inbox clutter
+  candidates:
+  - card_id: hackernews:11239544
+    title: Dealing with Email Overload
+    snippet: Dealing with Email Overload
+  - card_id: hackernews:7479952
+    title: Effective Tools To Stop Email Overload
+    snippet: Effective Tools To Stop Email Overload
+  - card_id: hackernews:3905781
+    title: Coping with Email Overload
+    snippet: Coping with Email Overload
+  - card_id: hackernews:3628033
+    title: Stop Email Overload - Best Practices
+    snippet: Stop Email Overload - Best Practices
+  - card_id: hackernews:14575514
+    title: 'The Email Charter: A campaign to solve email overload'
+    snippet: 'The Email Charter: A campaign to solve email overload'
+  - card_id: hackernews:5778223
+    title: Inbox Queuing to End Email Overload?
+    snippet: Inbox Queuing to End Email Overload?
+  - card_id: hackernews:1657457
+    title: Solve email overload without Google's Priority
+    snippet: Solve email overload without Google's Priority
+  - card_id: hackernews:5029755
+    title: Get rid of your crushing email overload, once and for all
+    snippet: Get rid of your crushing email overload, once and for all
+  - card_id: hackernews:9100796
+    title: 'Email Overload: Building my own email app to reach Inbox Zero'
+    snippet: 'Email Overload: Building my own email app to reach Inbox Zero'
+  - card_id: hackernews:5717113
+    title: Email Overload, just say NO
+    snippet: Email Overload, just say NO
+  - card_id: stackexchange:58233934
+    title: No overload matches this call. Overload 1 of 2,
+    snippet: 'No overload matches this call. Overload 1 of 2,
+
+      I have store.js file
+
+
+      import { createStore, combineReducers } from "redux";
+
+      import reducerADD from "../reducer/reducerADD"
+
+
+      export const store = createS'
+  - card_id: stackexchange:60384023
+    title: Wrapping an Overloaded Typescript Function
+    snippet: 'Wrapping an Overloaded Typescript Function
+
+      I''m having trouble writing a wrapper for an overloaded function.
+
+
+      The function I''m wrapping is the SendGrid email sending function. That function
+      is overload'
+  - card_id: hackernews:5584089
+    title: 'Show HN: SenderPays Email Service'
+    snippet: 'Show HN: SenderPays Email Service
+
+      This idea has been around for a long time and most recently championed by Esther
+      Dyson with the aim of tackling email overload.
+
+      My initial version is to used as an in'
+  - card_id: github:issue:296659041
+    title: AMPHTML Email
+    snippet: "AMPHTML Email\n# Motivation\r\n\r\nEmail is a cornerstone of many consumer\
+      \ and enterprise workflows. However the content that is sent in an email message\
+      \ is still limited — messages are static, can become "
+  - card_id: hackernews:44636200
+    title: 'Show HN: Turn any domain into an ai agents’ inbox'
+    snippet: 'Show HN: Turn any domain into an ai agents’ inbox
+
+      Hey HN! I''ve been working on Inbound (inbound.new) - an email system that lets
+      you programmatically manage email addresses and route them to AI agents'
+  - card_id: hackernews:47780199
+    title: 'Show HN: Avec – iOS email app that lets you handle your Gmail inbox in
+      seconds'
+    snippet: 'Show HN: Avec – iOS email app that lets you handle your Gmail inbox
+      in seconds
+
+      Hi HN!
+
+      A few friends & I have just spent the past ~2 years building a new kind of email
+      app for iOS. It''s now available i'
+  - card_id: hackernews:38379488
+    title: 'Show HN: Doplac CRM – Your CRM Partner'
+    snippet: 'Show HN: Doplac CRM – Your CRM Partner
+
+      Hello, Awesome HN Community
+
+      This Is Deluar, Marketing Executive at Doplac CRM.
+
+      Today, we are super excited to launch Doplac CRM MVP with the HN community
+
+      Doplac '
+  - card_id: stackexchange:4878251
+    title: Should I queue emails in a database before sending, instead of on the fly?
+    snippet: 'Should I queue emails in a database before sending, instead of on the
+      fly?
+
+      I''m developing a site that sends email notifications to users after certain
+      events/user actions (tagged in a photo, added as '
+  - card_id: stackexchange:13800449
+    title: C++11 how to proxy class function having only its name and parent class?
+    snippet: 'C++11 how to proxy class function having only its name and parent class?
+
+      I wonder if it is possible using boost::mpl/preprocessor or some noce C++11
+      features to create function proxy from class type a'
+  - card_id: github:repo:389569004
+    title: ZulqarnainZilli/-9-Email-Marketing-Tips-For-Content-Marketers
+    snippet: 'ZulqarnainZilli/-9-Email-Marketing-Tips-For-Content-Marketers
+
+      9 Email Marketing Tips For Content Marketers Even “agnostics” regarding email
+      marketing can''t hash out the following evidence - the averag'
+  - card_id: hackernews:3828609
+    title: Taming Email Overload With SaneBox
+    snippet: Taming Email Overload With SaneBox
+  - card_id: hackernews:252965
+    title: Stop Email Overload and Break Silos Using Wikis, Blogs, and IM
+    snippet: Stop Email Overload and Break Silos Using Wikis, Blogs, and IM
+- id: q22
+  text: storing passwords safely for a family
+  candidates:
+  - card_id: hackernews:12343365
+    title: Robust Password Management
+    snippet: Robust Password Management
+  - card_id: stackexchange:2283937
+    title: How should I ethically approach user password storage for later plaintext
+      retrieval?
+    snippet: 'How should I ethically approach user password storage for later plaintext
+      retrieval?
+
+      As I continue to build more and more websites and web applications I am often
+      asked to store user''s passwords in a '
+  - card_id: hackernews:42341013
+    title: Secure and low maintenance password management with pass and Git over network
+    snippet: Secure and low maintenance password management with pass and Git over
+      network
+  - card_id: hackernews:2401794
+    title: Simple, Effective Password Management with Keepass and Dropbox
+    snippet: Simple, Effective Password Management with Keepass and Dropbox
+  - card_id: hackernews:16308414
+    title: Privileged Password Management
+    snippet: Privileged Password Management
+  - card_id: hackernews:20069619
+    title: Cross Platform simple and secure password management from commandline
+    snippet: Cross Platform simple and secure password management from commandline
+  - card_id: hackernews:302145
+    title: Password management finally possible (JoS)
+    snippet: Password management finally possible (JoS)
+  - card_id: hackernews:9325004
+    title: Password management using GNU recutils
+    snippet: Password management using GNU recutils
+  - card_id: hackernews:12489918
+    title: A OpenSource password management system like LetPass based on Laravel5.3
+    snippet: A OpenSource password management system like LetPass based on Laravel5.3
+  - card_id: hackernews:25247211
+    title: Simple Password Management with GPG
+    snippet: Simple Password Management with GPG
+  - card_id: stackexchange:68968536
+    title: What is the optimum way to store passwords in 2021?
+    snippet: 'What is the optimum way to store passwords in 2021?
+
+      I store passwords, if you are a developer then it''s easy to store passwords
+      in which ever way is actually best. So I want to know, in 2021 which is '
+  - card_id: hackernews:27812565
+    title: 'Launch HN: Suplias (YC S21) – B2B inventory for mom and pop stores in
+      Africa'
+    snippet: 'Launch HN: Suplias (YC S21) – B2B inventory for mom and pop stores in
+      Africa
+
+      Hey HN, This is Sefa, Michael and Stephen of Suplias (https://suplias.com/).
+      Suplias is a B2B marketplace where mom and pop'
+  - card_id: hackernews:1034343
+    title: 'Ask HN: Should I trust online password management services like passpack.com?'
+    snippet: 'Ask HN: Should I trust online password management services like passpack.com?
+
+      I''ve recently been looking for a good password management system. Key features
+      being cross-platform and cross-browser impl'
+  - card_id: stackexchange:58233934
+    title: No overload matches this call. Overload 1 of 2,
+    snippet: 'No overload matches this call. Overload 1 of 2,
+
+      I have store.js file
+
+
+      import { createStore, combineReducers } from "redux";
+
+      import reducerADD from "../reducer/reducerADD"
+
+
+      export const store = createS'
+  - card_id: stackexchange:6832445
+    title: How can bcrypt have built-in salts?
+    snippet: 'How can bcrypt have built-in salts?
+
+      Coda Hale''s article "How To Safely Store a Password" claims that:
+
+
+      bcrypt has salts built-in to prevent rainbow table attacks.
+
+
+      He cites this paper, which says that'
+  - card_id: stackexchange:78431167
+    title: Why does a double dash (--) cause this MariaDB clause to evaluate as true?
+    snippet: 'Why does a double dash (--) cause this MariaDB clause to evaluate as
+      true?
+
+      As part of our introduction to computer security course, we have a short unit
+      on SQL injections. One of the homework assignme'
+  - card_id: stackexchange:62634762
+    title: Store Google Places "place_id" and refresh them
+    snippet: 'Store Google Places "place_id" and refresh them
+
+      I''ve just spent a long time reading documentation about the Google API Places,
+      and there''s some information I don''t quite understand.
+
+
+      I need to build a'
+  - card_id: stackexchange:71829621
+    title: How do I ensure Google Password Manager stores the correct field as the
+      username?
+    snippet: 'How do I ensure Google Password Manager stores the correct field as
+      the username?
+
+      Background
+
+
+      I''m a freelance web developer with a client who runs a meal-planning business.
+      I developed a web app for h'
+  - card_id: stackexchange:23667570
+    title: JS string replace with regular expression
+    snippet: 'JS string replace with regular expression
+
+      I have a bit difficult to do a string replace with the following.
+
+
+      I would like to replace the - with – but when encounter - surround with number
+      (either left'
+  - card_id: hackernews:1762522
+    title: 'Ask HN: Client Password Management'
+    snippet: 'Ask HN: Client Password Management
+
+      I work at a small company that interacts with a lot of clients. We frequently
+      have to get on their FTP servers, in their hosting accounts, and more. As such,
+      we have'
+  - card_id: hackernews:27978143
+    title: 'Ask HN: How do you know you can trust your password management app?'
+    snippet: 'Ask HN: How do you know you can trust your password management app?
+
+      I use a version of KeePass on my phone and it''s a life saver. But I read recently
+      about a chrome extension that was purchased by a b'
+  - card_id: hackernews:25017136
+    title: 'Ask HN: Password management strategy for non-profit school?'
+    snippet: 'Ask HN: Password management strategy for non-profit school?
+
+      Hello,
+
+      I''m trying to implement a robust password management strategy for a small non-profit
+      school, and I''d like you suggestions.
+
+      A voluntee'
+  - card_id: hackernews:14513145
+    title: You shouldn't change your passwords regularly – password management has
+      evolved
+    snippet: You shouldn't change your passwords regularly – password management has
+      evolved
+  - card_id: hackernews:40683538
+    title: Local, Secure, Convenient, Shareable Password Management with GPG, Git,
+      TouchID
+    snippet: Local, Secure, Convenient, Shareable Password Management with GPG, Git,
+      TouchID
+- id: q23
+  text: marketing an indie game with no budget
+  candidates:
+  - card_id: hackernews:2552017
+    title: Marketing Ideas for Indie App & Game Developers
+    snippet: Marketing Ideas for Indie App & Game Developers
+  - card_id: hackernews:1010139
+    title: The Idiot’s Guide to Marketing Your Indie Game
+    snippet: The Idiot’s Guide to Marketing Your Indie Game
+  - card_id: hackernews:3005115
+    title: 'Gamasutra: Surviving Indie Game Marketing'
+    snippet: 'Gamasutra: Surviving Indie Game Marketing'
+  - card_id: hackernews:20370793
+    title: The Definitive Guide to Indie Video Game Marketing
+    snippet: The Definitive Guide to Indie Video Game Marketing
+  - card_id: hackernews:3717784
+    title: Effective PR, Marketing, and Community Management in the Indie Games Space
+    snippet: Effective PR, Marketing, and Community Management in the Indie Games
+      Space
+  - card_id: hackernews:4939201
+    title: Online Marketing for Your App with Indie Game Girl
+    snippet: Online Marketing for Your App with Indie Game Girl
+  - card_id: hackernews:3331795
+    title: The Hellish World of Self Promotion for the Indie Game Developer
+    snippet: 'The Hellish World of Self Promotion for the Indie Game Developer
+
+      Hi Everyone,
+
+      We''ve just launched our first game for iOS devices, Dog Park, http://itunes.apple.com/us/app/dog-park-top-dog/id481105799?'
+  - card_id: hackernews:5496566
+    title: The Impossible Mission - Indie Game Marketing
+    snippet: The Impossible Mission - Indie Game Marketing
+  - card_id: hackernews:4953787
+    title: 'Online Marketing for Your App with Indie Game Girl – An #appdevchat Summary'
+    snippet: 'Online Marketing for Your App with Indie Game Girl – An #appdevchat
+      Summary'
+  - card_id: hackernews:2943281
+    title: 'Gamasutra: Indie Game Marketing: ARTICLE I - Social Marketing'
+    snippet: 'Gamasutra: Indie Game Marketing: ARTICLE I - Social Marketing'
+  - card_id: hackernews:34369562
+    title: 'Launch HN: MagnaPlay (YC W23) – Indie gaming subscription service for
+      PC'
+    snippet: 'Launch HN: MagnaPlay (YC W23) – Indie gaming subscription service for
+      PC
+
+      Hey everyone, I’m Pedro, and together with my friend Paulo I co-founded MagnaPlay
+      (https://magnaplay.tech). Basically, we’re a '
+  - card_id: stackexchange:9532401
+    title: Optional joins in a query (... or ignoring a join if the main table field
+      is null)
+    snippet: 'Optional joins in a query (... or ignoring a join if the main table
+      field is null)
+
+      I have budgets similar to example below, where:
+
+
+      some budgets are person specific,
+
+
+      some are for the entire team, and'
+  - card_id: hackernews:2743468
+    title: Going to the market
+    snippet: 'Going to the market
+
+      This is about the first and fourth little piggies. I am sure you all have had
+      all five piggies counted, pulled, wiggled and tickled to that familiar poem
+      we all heard as kids. You '
+  - card_id: hackernews:7195140
+    title: 'Ask HN: Why my game studio failed?'
+    snippet: 'Ask HN: Why my game studio failed?
+
+      URL: http://www.gamodo.eu
+
+      Hello,
+
+      My name is Henry Keller from Germany. Two years ago I started a indie game studio
+      called "Gamodo Games" by myself without any help a'
+  - card_id: stackexchange:21739487
+    title: Chained Relations on CakePHP
+    snippet: 'Chained Relations on CakePHP
+
+      I''m new to CakePHP and I''m still trying to understand relationships between
+      classes, class names and table names. I''ve tried to find an answer before asking,
+      but I''m afrai'
+  - card_id: github:repo:141325060
+    title: NeroLavaska/Project-Matrimony-master
+    snippet: 'NeroLavaska/Project-Matrimony-master
+
+      Single and Multiplayer (LAN/Split/Online) Game that has you either playing a
+      Frantic Husband or an Angry Wife. Gameplay: As you play as the Husband, Your
+      goal is t'
+  - card_id: hackernews:2836429
+    title: 'Ask HN: 3 months in - where should I take this project?'
+    snippet: 'Ask HN: 3 months in - where should I take this project?
+
+      A few months ago I made a prototype HTML5 game called Private Joe. Got tons
+      of great feedback from HN.
+
+      I just released a radically improved face'
+  - card_id: hackernews:43831205
+    title: 'Show HN: I made a tool to help dev find the best streamers to promote
+      their game'
+    snippet: 'Show HN: I made a tool to help dev find the best streamers to promote
+      their game
+
+      I''ve worked with many indie game studios (even been a C-level in one). I''ve
+      seen many of them spending days searching f'
+  - card_id: hackernews:45288573
+    title: 'Show HN: I made it easy to find and contact Streamers who would play your
+      game'
+    snippet: 'Show HN: I made it easy to find and contact Streamers who would play
+      your game
+
+      When releasing my games on Steam I needed to find Streamers that would play
+      my game as a form of marketing before release'
+  - card_id: hackernews:7378705
+    title: 'Ask HN: What software services would you recommend to an indie game dev?'
+    snippet: 'Ask HN: What software services would you recommend to an indie game
+      dev?
+
+      I''m working on a motion controlled fencing game (http://chrisswordguy.itch.io/fencing-sim)
+
+      Besides game development, I have a b'
+  - card_id: hackernews:32610839
+    title: 'Show HN: I released an indie racing game (single dev)'
+    snippet: 'Show HN: I released an indie racing game (single dev)
+
+      It took me 20 months to develop it in my spare time. I used Unity game engine,
+      I did not have any game dev experience before.
+
+      It was more complex '
+  - card_id: hackernews:43519950
+    title: 'Nessie Games: How much their first Indie game made; no marketing [video]'
+    snippet: 'Nessie Games: How much their first Indie game made; no marketing [video]'
+  - card_id: hackernews:23339291
+    title: 'Ask HN: Are indie game devs happy with Apple Arcade 6 months after its
+      launch?'
+    snippet: 'Ask HN: Are indie game devs happy with Apple Arcade 6 months after its
+      launch?
+
+      Hola HN,
+
+      As someone looking to create a mobile game (for iOS and iPadOS, not macOS),
+      I''m curious if any of you have (or k'
+  - card_id: hackernews:43768462
+    title: 'Show HN: Product Hunt Buries Indies. I Built a Platform That Doesn''t'
+    snippet: 'Show HN: Product Hunt Buries Indies. I Built a Platform That Doesn''t
+
+      I’m an indie maker myself. No big network, no marketing budget, just trying
+      to build cool stuff and get it in front of real people.'
+  - card_id: hackernews:10409703
+    title: 'Ask HN: How to promote mobile game?'
+    snippet: 'Ask HN: How to promote mobile game?
+
+      I''ve released my first mobile game for Android and iOS but I''m having a hard
+      time promoting it outside of family and friends.
+
+      Does anyone have any tips for promotin'
+  - card_id: hackernews:4249646
+    title: 'Ask HN: My iOS game is finished, what should i do next? advice please'
+    snippet: 'Ask HN: My iOS game is finished, what should i do next? advice please
+
+      video
+
+      http://www.youtube.com/watch?v=_m_GzP80hDA&feature=plcp
+
+      screenshots
+
+      http://www.chubcheeks.com/screenshots.html
+
+      I haven''t sub'
+  - card_id: hackernews:2980146
+    title: 'Gamasutra: Indie Game Marketing: ARTICLE III - Game Related & Maintenance'
+    snippet: 'Gamasutra: Indie Game Marketing: ARTICLE III - Game Related & Maintenance'
+- id: q24
+  text: documenting a REST API automatically
+  candidates:
+  - card_id: hackernews:47142915
+    title: Improving API Documentation Describing One Parameter at a Time
+    snippet: Improving API Documentation Describing One Parameter at a Time
+  - card_id: hackernews:16659382
+    title: Create Flawless Rest API Documentation
+    snippet: Create Flawless Rest API Documentation
+  - card_id: hackernews:962705
+    title: Got API, an API documentation aggregator
+    snippet: Got API, an API documentation aggregator
+  - card_id: hackernews:1138917
+    title: Example Oriented API Documentation
+    snippet: Example Oriented API Documentation
+  - card_id: hackernews:12777226
+    title: Make API documentation great again
+    snippet: Make API documentation great again
+  - card_id: hackernews:37871577
+    title: 'Scalar: Generate interactive API documentations from Swagger files'
+    snippet: 'Scalar: Generate interactive API documentations from Swagger files'
+  - card_id: hackernews:6046355
+    title: Apiary.io – REST tools for API documentation and testing
+    snippet: Apiary.io – REST tools for API documentation and testing
+  - card_id: hackernews:4301729
+    title: 'API Documentation: Where to Begin'
+    snippet: 'API Documentation: Where to Begin'
+  - card_id: hackernews:5322532
+    title: API Documentation study
+    snippet: API Documentation study
+  - card_id: hackernews:41915365
+    title: Computer Use API Documentation
+    snippet: Computer Use API Documentation
+  - card_id: stackexchange:10941249
+    title: Separate REST JSON API server and client?
+    snippet: 'Separate REST JSON API server and client?
+
+      I''m about to create a bunch of web apps from scratch. (See http://50pop.com/code
+      for overview.) I''d like for them to be able to be accessed from many differen'
+  - card_id: stackexchange:9386930
+    title: REST API Authorization & Authentication (web + mobile)
+    snippet: 'REST API Authorization & Authentication (web + mobile)
+
+      I''ve read about oAuth, Amazon REST API, HTTP Basic/Digest and so on but can''t
+      get it all into "single piece". This is probably the closest situat'
+  - card_id: stackexchange:2346964
+    title: If transactions over REST are unachievable, how can REST ever be really
+      useful?
+    snippet: 'If transactions over REST are unachievable, how can REST ever be really
+      useful?
+
+      There aren''t any transaction semantics defined for REST. Some say this is implicitly
+      against what REST is, whilst others'
+  - card_id: stackexchange:209015
+    title: What is self-documenting code and can it replace well documented code?
+    snippet: 'What is self-documenting code and can it replace well documented code?
+
+      I have a colleague who insists that his code doesn''t need comments, it''s "self
+      documenting."
+
+
+      I''ve reviewed his code, and while i'
+  - card_id: stackexchange:78163859
+    title: 'ITMS-91053: Missing API declaration - Privacy'
+    snippet: 'ITMS-91053: Missing API declaration - Privacy
+
+      Why am I all of a sudden getting this on successful builds with Apple?
+
+
+      Although submission for App Store review was successful, you may want to correct
+      t'
+  - card_id: stackexchange:40802701
+    title: Is there an API method in Slack-Api to set (change) Events API Request
+      URLs so I can do this in code?
+    snippet: 'Is there an API method in Slack-Api to set (change) Events API Request
+      URLs so I can do this in code?
+
+      To use Events API for Slack App development, there is a setting for "Events
+      API Request URLs" as d'
+  - card_id: stackexchange:7551
+    title: Best Practices for securing a REST API / web service
+    snippet: 'Best Practices for securing a REST API / web service
+
+      When designing a REST API or service are there any established best practices
+      for dealing with security (Authentication, Authorization, Identity Ma'
+  - card_id: stackexchange:9802788
+    title: Call a REST API in PHP
+    snippet: 'Call a REST API in PHP
+
+      Our client had given me a REST API to which I need to make a PHP call. But as
+      a matter of fact, the documentation given with the API is very limited, so I
+      don''t really know how '
+  - card_id: hackernews:27466188
+    title: 'Ask HN: Why is there no standard for API documentation?'
+    snippet: 'Ask HN: Why is there no standard for API documentation?
+
+      I''m currently integrating purchase api for google and apple in my app. And
+      it''s quite painful because api documentation is often slightly inaccu'
+  - card_id: stackexchange:37804194
+    title: How do I find relevance between documents while creating multi-document
+      summary?
+    snippet: 'How do I find relevance between documents while creating multi-document
+      summary?
+
+      I want to generate a multi-document summary. I have already generated single
+      document summary of each document. In some'
+  - card_id: hackernews:40481686
+    title: 'Show HN: I generated API documentation for all Java packages'
+    snippet: 'Show HN: I generated API documentation for all Java packages
+
+      Hi HN! I''m excited to share a project I''ve been working on for the past year:
+      Docland. It is an API documentation browser that generates do'
+  - card_id: github:repo:133134007
+    title: OpenAPITools/openapi-generator
+    snippet: 'OpenAPITools/openapi-generator
+
+      OpenAPI Generator allows generation of API client libraries (SDK generation),
+      server stubs, documentation and configuration automatically given an OpenAPI
+      Spec (v2, v3)
+
+      '
+  - card_id: stackexchange:2602043
+    title: 'REST API Best practice: How to accept list of parameter values as input'
+    snippet: 'REST API Best practice: How to accept list of parameter values as input
+
+      We are launching a new REST API and I wanted some community input on best practices
+      around how we should have input parameters f'
+  - card_id: github:repo:9568416
+    title: apidoc/apidoc
+    snippet: 'apidoc/apidoc
+
+      RESTful web API Documentation Generator.
+
+      Stars: 9631'
+  - card_id: stackexchange:55257056
+    title: How to properly handle my routing for a REST API
+    snippet: 'How to properly handle my routing for a REST API
+
+      Apologies if this is a newbie question . How should I go about structuring my
+      REST API (I use Node & Express).
+
+
+      const mongoose = require(''mongoose'');
+
+
+      '
+  - card_id: stackexchange:51667
+    title: Best Tips for documenting code using doxygen?
+    snippet: 'Best Tips for documenting code using doxygen?
+
+      My team is starting to document our C code using doxygen, paying particular
+      attention to our public API headers. There appears to be a lot of flexibility '
