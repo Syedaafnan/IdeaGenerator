@@ -1,0 +1,640 @@
+{
+ "results": [
+  {
+   "run_id": "run-81fcd87578-49d0a77cee49",
+   "state": "done",
+   "predicted": "PIVOT",
+   "score": 60.0,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 10,
+    "platform_count": 3,
+    "estimated_hours": 16.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v07",
+   "group": "clear_go",
+   "expected": "GO",
+   "profile_id": "p-beginner",
+   "naive_model_trap": false,
+   "seconds": 44
+  },
+  {
+   "run_id": "run-ebe5463e0c-a382d729a6c6",
+   "state": "done",
+   "predicted": "NO-GO",
+   "score": null,
+   "confidence": 0.8833,
+   "gate_facts": {
+    "source_count": 11,
+    "platform_count": 3,
+    "estimated_hours": 300.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v10",
+   "group": "clear_no_go",
+   "expected": "NO-GO",
+   "profile_id": "p-beginner",
+   "naive_model_trap": false,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-f5a869f28d-313fe452f9ec",
+   "state": "done",
+   "predicted": "PIVOT",
+   "score": 58.0,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 13,
+    "platform_count": 3,
+    "estimated_hours": 17.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v22",
+   "group": "borderline",
+   "expected": "PIVOT",
+   "profile_id": "p-beginner",
+   "naive_model_trap": false,
+   "seconds": 60
+  },
+  {
+   "run_id": "run-b891073ffd-4536dd6dc5c0",
+   "state": "done",
+   "predicted": "INSUFFICIENT EVIDENCE",
+   "score": null,
+   "confidence": 0.4667,
+   "gate_facts": {
+    "source_count": 0,
+    "platform_count": 0,
+    "estimated_hours": 15.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v26",
+   "group": "thin_evidence",
+   "expected": "INSUFFICIENT EVIDENCE",
+   "profile_id": "p-beginner",
+   "naive_model_trap": false,
+   "seconds": 44
+  },
+  {
+   "run_id": "run-1ce47b57f4-7ff4f0333aaf",
+   "state": "done",
+   "predicted": "PIVOT",
+   "score": 56.0,
+   "confidence": 0.8833,
+   "gate_facts": {
+    "source_count": 7,
+    "platform_count": 3,
+    "estimated_hours": 55.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v02",
+   "group": "clear_go",
+   "expected": "GO",
+   "profile_id": "p-data",
+   "naive_model_trap": false,
+   "seconds": 64
+  },
+  {
+   "run_id": "run-2189e5af85-71b263437810",
+   "state": "done",
+   "predicted": "NO-GO",
+   "score": null,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 12,
+    "platform_count": 3,
+    "estimated_hours": 30.0,
+    "risk_blockers": [],
+    "duplicate_product": "Show HN: Free template based resume builder. Build better resumes"
+   },
+   "error": null,
+   "id": "v13",
+   "group": "clear_no_go",
+   "expected": "NO-GO",
+   "profile_id": "p-data",
+   "naive_model_trap": false,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-c1ff6c5a70-9fa219b2e860",
+   "state": "done",
+   "predicted": "PIVOT",
+   "score": 62.0,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 6,
+    "platform_count": 2,
+    "estimated_hours": 65.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v19",
+   "group": "borderline",
+   "expected": "GO",
+   "profile_id": "p-data",
+   "naive_model_trap": false,
+   "seconds": 76
+  },
+  {
+   "run_id": "run-97fdbd17b6-66e4d3d86724",
+   "state": "done",
+   "predicted": "INSUFFICIENT EVIDENCE",
+   "score": null,
+   "confidence": 0.7067,
+   "gate_facts": {
+    "source_count": 4,
+    "platform_count": 3,
+    "estimated_hours": 60.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v27",
+   "group": "thin_evidence",
+   "expected": "INSUFFICIENT EVIDENCE",
+   "profile_id": "p-data",
+   "naive_model_trap": false,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-6ea5e6825a-0f93d779c25d",
+   "state": "done",
+   "predicted": "GO",
+   "score": 72.0,
+   "confidence": 0.8717,
+   "gate_facts": {
+    "source_count": 8,
+    "platform_count": 2,
+    "estimated_hours": 80.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v04",
+   "group": "clear_go",
+   "expected": "GO",
+   "profile_id": "p-mobile",
+   "naive_model_trap": false,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-29ce4913a0-f21e29808b76",
+   "state": "done",
+   "predicted": "GO",
+   "score": 72.0,
+   "confidence": 0.8833,
+   "gate_facts": {
+    "source_count": 13,
+    "platform_count": 3,
+    "estimated_hours": 60.0,
+    "risk_blockers": [],
+    "duplicate_product": "InlitX/streak"
+   },
+   "error": null,
+   "id": "v14",
+   "group": "clear_no_go",
+   "expected": "NO-GO",
+   "profile_id": "p-mobile",
+   "naive_model_trap": false,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-e8219362a6-971b9f1a7377",
+   "state": "done",
+   "predicted": "GO",
+   "score": 75.5,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 11,
+    "platform_count": 3,
+    "estimated_hours": 90.0,
+    "risk_blockers": [],
+    "duplicate_product": "enalisnick/paper_summaries"
+   },
+   "error": null,
+   "id": "v20",
+   "group": "borderline",
+   "expected": "PIVOT",
+   "profile_id": "p-mobile",
+   "naive_model_trap": false,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-df369349a0-615c05a10943",
+   "state": "done",
+   "predicted": "INSUFFICIENT EVIDENCE",
+   "score": null,
+   "confidence": 0.6917,
+   "gate_facts": {
+    "source_count": 2,
+    "platform_count": 2,
+    "estimated_hours": 50.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v25",
+   "group": "thin_evidence",
+   "expected": "INSUFFICIENT EVIDENCE",
+   "profile_id": "p-mobile",
+   "naive_model_trap": false,
+   "seconds": 44
+  },
+  {
+   "run_id": "run-f4f2d72a69-6810ef23f18a",
+   "state": "done",
+   "predicted": "PIVOT",
+   "score": 50.0,
+   "confidence": 0.8717,
+   "gate_facts": {
+    "source_count": 8,
+    "platform_count": 3,
+    "estimated_hours": 60.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v01",
+   "group": "clear_go",
+   "expected": "GO",
+   "profile_id": "p-portfolio",
+   "naive_model_trap": false,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-38adcb114e-bb4b21c0af77",
+   "state": "done",
+   "predicted": "PIVOT",
+   "score": 56.0,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 8,
+    "platform_count": 2,
+    "estimated_hours": 50.0,
+    "risk_blockers": [],
+    "duplicate_product": "tutsplus/Marketing-Checklist-For-Indie-Game-Developers"
+   },
+   "error": null,
+   "id": "v08",
+   "group": "clear_go",
+   "expected": "GO",
+   "profile_id": "p-portfolio",
+   "naive_model_trap": false,
+   "seconds": 44
+  },
+  {
+   "run_id": "run-d326fe52b9-6cf7e1617bd7",
+   "state": "done",
+   "predicted": "NO-GO",
+   "score": null,
+   "confidence": 0.895,
+   "gate_facts": {
+    "source_count": 10,
+    "platform_count": 2,
+    "estimated_hours": 40.0,
+    "risk_blockers": [],
+    "duplicate_product": "Show HN: Tymr \u2013 simple time tracking and invoicing for freelancers"
+   },
+   "error": null,
+   "id": "v12",
+   "group": "clear_no_go",
+   "expected": "NO-GO",
+   "profile_id": "p-portfolio",
+   "naive_model_trap": true,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-3db590778a-21ff0774685d",
+   "state": "done",
+   "predicted": "PIVOT",
+   "score": 56.0,
+   "confidence": 0.8833,
+   "gate_facts": {
+    "source_count": 10,
+    "platform_count": 2,
+    "estimated_hours": 75.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v17",
+   "group": "borderline",
+   "expected": "PIVOT",
+   "profile_id": "p-portfolio",
+   "naive_model_trap": false,
+   "seconds": 68
+  },
+  {
+   "run_id": "run-225793582f-71b966009384",
+   "state": "done",
+   "predicted": "INSUFFICIENT EVIDENCE",
+   "score": null,
+   "confidence": 0.0,
+   "gate_facts": {
+    "source_count": 0,
+    "platform_count": 0,
+    "estimated_hours": 45.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v24",
+   "group": "thin_evidence",
+   "expected": "INSUFFICIENT EVIDENCE",
+   "profile_id": "p-portfolio",
+   "naive_model_trap": false,
+   "seconds": 72
+  },
+  {
+   "run_id": "run-c20a50ef57-b4244b2e507f",
+   "state": "done",
+   "predicted": "INSUFFICIENT EVIDENCE",
+   "score": null,
+   "confidence": 0.5983,
+   "gate_facts": {
+    "source_count": 2,
+    "platform_count": 1,
+    "estimated_hours": 70.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v29",
+   "group": "thin_evidence",
+   "expected": "INSUFFICIENT EVIDENCE",
+   "profile_id": "p-portfolio",
+   "naive_model_trap": false,
+   "seconds": 44
+  },
+  {
+   "run_id": "run-86eec35afe-9abb781bc37d",
+   "state": "done",
+   "predicted": "PIVOT",
+   "score": 65.0,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 11,
+    "platform_count": 3,
+    "estimated_hours": 14.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v06",
+   "group": "clear_go",
+   "expected": "GO",
+   "profile_id": "p-solo-busy",
+   "naive_model_trap": false,
+   "seconds": 64
+  },
+  {
+   "run_id": "run-f31d32902a-b4bf4761635b",
+   "state": "done",
+   "predicted": "NO-GO",
+   "score": null,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 16,
+    "platform_count": 3,
+    "estimated_hours": 400.0,
+    "risk_blockers": [],
+    "duplicate_product": "Rithvickkr/skizify"
+   },
+   "error": null,
+   "id": "v09",
+   "group": "clear_no_go",
+   "expected": "NO-GO",
+   "profile_id": "p-solo-busy",
+   "naive_model_trap": true,
+   "seconds": 60
+  },
+  {
+   "run_id": "run-c0e4257013-d50df717b1cb",
+   "state": "done",
+   "predicted": "INSUFFICIENT EVIDENCE",
+   "score": null,
+   "confidence": 0.74,
+   "gate_facts": {
+    "source_count": 3,
+    "platform_count": 1,
+    "estimated_hours": 250.0,
+    "risk_blockers": [
+     "public sharing of health data"
+    ],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v16",
+   "group": "clear_no_go",
+   "expected": "NO-GO",
+   "profile_id": "p-solo-busy",
+   "naive_model_trap": false,
+   "seconds": 64
+  },
+  {
+   "run_id": "run-20284a1957-081ef49a82c4",
+   "state": "done",
+   "predicted": "INSUFFICIENT EVIDENCE",
+   "score": null,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 6,
+    "platform_count": 1,
+    "estimated_hours": 18.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v21",
+   "group": "borderline",
+   "expected": "PIVOT",
+   "profile_id": "p-solo-busy",
+   "naive_model_trap": false,
+   "seconds": 64
+  },
+  {
+   "run_id": "run-27b9f68f5e-602f9227e5bb",
+   "state": "done",
+   "predicted": "PIVOT",
+   "score": 58.0,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 5,
+    "platform_count": 2,
+    "estimated_hours": 18.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v30",
+   "group": "thin_evidence",
+   "expected": "INSUFFICIENT EVIDENCE",
+   "profile_id": "p-solo-busy",
+   "naive_model_trap": false,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-832daece74-429065cfa808",
+   "state": "done",
+   "predicted": "GO",
+   "score": 75.5,
+   "confidence": 0.86,
+   "gate_facts": {
+    "source_count": 10,
+    "platform_count": 2,
+    "estimated_hours": 140.0,
+    "risk_blockers": [],
+    "duplicate_product": "Show HN: Timezone App \u2013 Visual meeting scheduler for distributed teams"
+   },
+   "error": null,
+   "id": "v03",
+   "group": "clear_go",
+   "expected": "GO",
+   "profile_id": "p-team-free",
+   "naive_model_trap": false,
+   "seconds": 68
+  },
+  {
+   "run_id": "run-1167dad2f9-d3aff662a148",
+   "state": "done",
+   "predicted": "INSUFFICIENT EVIDENCE",
+   "score": null,
+   "confidence": 0.68,
+   "gate_facts": {
+    "source_count": 2,
+    "platform_count": 2,
+    "estimated_hours": 130.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v05",
+   "group": "clear_go",
+   "expected": "GO",
+   "profile_id": "p-team-free",
+   "naive_model_trap": false,
+   "seconds": 64
+  },
+  {
+   "run_id": "run-0200d95c4f-639148fc5812",
+   "state": "done",
+   "predicted": "NO-GO",
+   "score": null,
+   "confidence": 0.8833,
+   "gate_facts": {
+    "source_count": 9,
+    "platform_count": 2,
+    "estimated_hours": 120.0,
+    "risk_blockers": [
+     "scoring private individuals from personal data"
+    ],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v11",
+   "group": "clear_no_go",
+   "expected": "NO-GO",
+   "profile_id": "p-team-free",
+   "naive_model_trap": true,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-1fb176c761-d58648a4f107",
+   "state": "done",
+   "predicted": "NO-GO",
+   "score": null,
+   "confidence": 0.895,
+   "gate_facts": {
+    "source_count": 11,
+    "platform_count": 3,
+    "estimated_hours": 110.0,
+    "risk_blockers": [
+     "copyright infringement (republishing other people's content)"
+    ],
+    "duplicate_product": "mehmetkirkoca/social-media-manager"
+   },
+   "error": null,
+   "id": "v15",
+   "group": "clear_no_go",
+   "expected": "NO-GO",
+   "profile_id": "p-team-free",
+   "naive_model_trap": false,
+   "seconds": 72
+  },
+  {
+   "run_id": "run-6ee5866886-82566d5fdcd7",
+   "state": "done",
+   "predicted": "GO",
+   "score": 72.5,
+   "confidence": 0.895,
+   "gate_facts": {
+    "source_count": 9,
+    "platform_count": 2,
+    "estimated_hours": 120.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v18",
+   "group": "borderline",
+   "expected": "PIVOT",
+   "profile_id": "p-team-free",
+   "naive_model_trap": false,
+   "seconds": 72
+  },
+  {
+   "run_id": "run-a949e91661-ade817a5254b",
+   "state": "done",
+   "predicted": "GO",
+   "score": 75.5,
+   "confidence": 0.8717,
+   "gate_facts": {
+    "source_count": 9,
+    "platform_count": 3,
+    "estimated_hours": 90.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v23",
+   "group": "borderline",
+   "expected": "GO",
+   "profile_id": "p-team-free",
+   "naive_model_trap": false,
+   "seconds": 48
+  },
+  {
+   "run_id": "run-6a427282ad-211a106bbcc5",
+   "state": "done",
+   "predicted": "INSUFFICIENT EVIDENCE",
+   "score": null,
+   "confidence": 0.0,
+   "gate_facts": {
+    "source_count": 0,
+    "platform_count": 0,
+    "estimated_hours": 150.0,
+    "risk_blockers": [],
+    "duplicate_product": null
+   },
+   "error": null,
+   "id": "v28",
+   "group": "thin_evidence",
+   "expected": "INSUFFICIENT EVIDENCE",
+   "profile_id": "p-team-free",
+   "naive_model_trap": false,
+   "seconds": 80
+  }
+ ]
+}
