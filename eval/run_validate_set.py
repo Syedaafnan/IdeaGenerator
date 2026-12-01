@@ -25,7 +25,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "jobs" / "finetune"))
 
-from finetune_jobs.profiles import PROFILES
+from finetune_jobs.profiles import PROFILES  # noqa: E402  (needs the sys.path setup above)
 
 EMAIL = "validate.set@example.com"
 PASSWORD = "validate-set-pw-123"
