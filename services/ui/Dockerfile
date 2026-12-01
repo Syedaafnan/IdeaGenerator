@@ -12,6 +12,11 @@ COPY services/ui/src ./src
 RUN npx vite build
 
 FROM nginxinc/nginx-unprivileged:1.27-alpine
+# Pull the patched Alpine packages (the base image can lag behind security fixes),
+# then drop back to the unprivileged nginx user.
+USER root
+RUN apk upgrade --no-cache
+USER 101
 ENV GATEWAY_URL=http://gateway:8000 NGINX_ENVSUBST_FILTER=GATEWAY_URL
 COPY services/ui/nginx.conf.template /etc/nginx/templates/default.conf.template
 COPY --from=build /build/dist /usr/share/nginx/html
