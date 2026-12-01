@@ -73,7 +73,7 @@ spec:
               memory: 2Gi
             limits:
               cpu: 2000m
-              memory: 4Gi
+              memory: 6Gi
           securityContext:
             allowPrivilegeEscalation: false
             readOnlyRootFilesystem: true
