@@ -1,0 +1,40 @@
+## kubectl top pods (idle, after the smoke test) Sun Nov 29 17:54:51 PST 2026
+NAME                            CPU(cores)   MEMORY(bytes)   
+agentops-7566d6574c-5cz25       2m           35Mi            
+analyst-6587b959cc-7gzk6        3m           55Mi            
+critic-56cdf6b745-c847s         3m           41Mi            
+gateway-57996cf575-4f86p        3m           45Mi            
+gateway-57996cf575-t6jr9        3m           48Mi            
+ideation-7f995d4b75-w265r       3m           43Mi            
+kb-5fd6584df5-mbfqx             4m           2154Mi          
+orchestrator-59447bd5df-ph9mx   3m           53Mi            
+postgres-0                      13m          77Mi            
+profile-74dfd6f486-gv56n        3m           73Mi            
+redis-59578d8b74-44mjv          10m          8Mi             
+scorer-564c49bdc7-lnm6c         3m           45Mi            
+tools-74b5c454d7-x44fl          2m           48Mi            
+ui-7f96bf6f74-22j9j             1m           16Mi            
+validators-64b84f9675-csvqc     3m           38Mi            
+verdict-6db7c897bb-sz6fs        3m           37Mi            
+
+## HPA
+NAME      REFERENCE            TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+gateway   Deployment/gateway   cpu: 2%/70%   2         5         2          30m
+
+## requests and limits per deployment
+NAME           CPU_REQ   MEM_REQ   CPU_LIM   MEM_LIM
+agentops       50m       96Mi      250m      192Mi
+analyst        100m      384Mi     500m      768Mi
+critic         50m       96Mi      250m      192Mi
+gateway        100m      128Mi     500m      256Mi
+ideation       100m      128Mi     500m      384Mi
+kb             250m      2Gi       2         4Gi
+orchestrator   100m      128Mi     500m      256Mi
+profile        100m      192Mi     500m      384Mi
+redis          50m       64Mi      250m      192Mi
+scorer         100m      192Mi     500m      384Mi
+tools          100m      128Mi     500m      256Mi
+ui             50m       64Mi      250m      128Mi
+validators     100m      128Mi     500m      256Mi
+verdict        100m      128Mi     500m      256Mi
+postgres       100m      256Mi     1         1Gi
